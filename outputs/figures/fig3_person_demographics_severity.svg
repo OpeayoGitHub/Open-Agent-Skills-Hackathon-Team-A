@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="620" viewBox="0 0 1220 620">
+<style>
+  text { font-family: "Segoe UI", Arial, Helvetica, sans-serif; fill: #1F2933; }
+  .title { font-size: 19px; font-weight: 700; }
+  .subtitle { font-size: 12px; fill: #52606D; }
+  .panel-title { font-size: 13px; font-weight: 700; }
+  .axis-label { font-size: 11px; fill: #3E4C59; font-weight: 600; }
+  .tick { font-size: 10px; fill: #52606D; }
+  .legend { font-size: 10.5px; fill: #3E4C59; }
+  .footnote { font-size: 10px; fill: #616E7C; }
+</style>
+<rect x="0" y="0" width="1220" height="620" fill="#FFFFFF"/>
+<text x="64" y="30" class="title">Kentrovirus Outbreak — Ante District — Person Profile: Age–Sex Distribution, Age Attack Rates &amp; Censoring-Aware CFR</text>
+<text x="64" y="50" class="subtitle">Active cases (C+S): N = 799 | Data cutoff: 2027-01-08 | Uncensored CFR cohort: onset ≤ 2026-12-06 (≥33d follow-up)</text>
+<text x="64" y="84" class="panel-title">A. Age–Sex Pyramid (Active C+S)</text>
+<text x="64" y="100" class="tick">Plotted: n = 645 (excluded for missing age/sex: n = 154)</text>
+<rect x="64" y="112" width="330" height="420" fill="#FAFBFD" stroke="#CBD2D9" stroke-width="1"/>
+<line x1="179.2" y1="112" x2="179.2" y2="532" stroke="#E4E7EB" stroke-width="0.9"/>
+<text x="179.2" y="547" text-anchor="middle" class="tick">20</text>
+<line x1="278.8" y1="112" x2="278.8" y2="532" stroke="#E4E7EB" stroke-width="0.9"/>
+<text x="278.8" y="547" text-anchor="middle" class="tick">20</text>
+<line x1="153.4" y1="112" x2="153.4" y2="532" stroke="#E4E7EB" stroke-width="0.9"/>
+<text x="153.4" y="547" text-anchor="middle" class="tick">40</text>
+<line x1="304.6" y1="112" x2="304.6" y2="532" stroke="#E4E7EB" stroke-width="0.9"/>
+<text x="304.6" y="547" text-anchor="middle" class="tick">40</text>
+<line x1="127.6" y1="112" x2="127.6" y2="532" stroke="#E4E7EB" stroke-width="0.9"/>
+<text x="127.6" y="547" text-anchor="middle" class="tick">60</text>
+<line x1="330.4" y1="112" x2="330.4" y2="532" stroke="#E4E7EB" stroke-width="0.9"/>
+<text x="330.4" y="547" text-anchor="middle" class="tick">60</text>
+<line x1="101.8" y1="112" x2="101.8" y2="532" stroke="#E4E7EB" stroke-width="0.9"/>
+<text x="101.8" y="547" text-anchor="middle" class="tick">80</text>
+<line x1="356.2" y1="112" x2="356.2" y2="532" stroke="#E4E7EB" stroke-width="0.9"/>
+<text x="356.2" y="547" text-anchor="middle" class="tick">80</text>
+<line x1="76.0" y1="112" x2="76.0" y2="532" stroke="#E4E7EB" stroke-width="0.9"/>
+<text x="76.0" y="547" text-anchor="middle" class="tick">100</text>
+<line x1="382.0" y1="112" x2="382.0" y2="532" stroke="#E4E7EB" stroke-width="0.9"/>
+<text x="382.0" y="547" text-anchor="middle" class="tick">100</text>
+<text x="229.0" y="547" text-anchor="middle" class="tick">0</text>
+<text x="154.0" y="128" text-anchor="middle" class="legend" font-weight="700" fill="#0072B2">← Male</text>
+<text x="304.0" y="128" text-anchor="middle" class="legend" font-weight="700" fill="#D55E00">Female →</text>
+<rect x="146.9" y="491.9" width="58.1" height="33.6" fill="#0072B2"/>
+<rect x="253.0" y="491.9" width="74.8" height="33.6" fill="#D55E00"/>
+<text x="229.0" y="516.1" text-anchor="middle" class="tick" font-weight="600">0-9</text>
+<rect x="112.1" y="445.2" width="92.9" height="33.6" fill="#0072B2"/>
+<rect x="253.0" y="445.2" width="72.2" height="33.6" fill="#D55E00"/>
+<text x="229.0" y="469.4" text-anchor="middle" class="tick" font-weight="600">10-19</text>
+<rect x="97.9" y="398.5" width="107.1" height="33.6" fill="#0072B2"/>
+<rect x="253.0" y="398.5" width="100.6" height="33.6" fill="#D55E00"/>
+<text x="229.0" y="422.7" text-anchor="middle" class="tick" font-weight="600">20-29</text>
+<rect x="135.3" y="351.9" width="69.7" height="33.6" fill="#0072B2"/>
+<rect x="253.0" y="351.9" width="56.8" height="33.6" fill="#D55E00"/>
+<text x="229.0" y="376.1" text-anchor="middle" class="tick" font-weight="600">30-39</text>
+<rect x="157.3" y="305.2" width="47.7" height="33.6" fill="#0072B2"/>
+<rect x="253.0" y="305.2" width="52.9" height="33.6" fill="#D55E00"/>
+<text x="229.0" y="329.4" text-anchor="middle" class="tick" font-weight="600">40-49</text>
+<rect x="176.6" y="258.5" width="28.4" height="33.6" fill="#0072B2"/>
+<rect x="253.0" y="258.5" width="25.8" height="33.6" fill="#D55E00"/>
+<text x="229.0" y="282.7" text-anchor="middle" class="tick" font-weight="600">50-59</text>
+<rect x="192.1" y="211.9" width="12.9" height="33.6" fill="#0072B2"/>
+<rect x="253.0" y="211.9" width="15.5" height="33.6" fill="#D55E00"/>
+<text x="229.0" y="236.1" text-anchor="middle" class="tick" font-weight="600">60-69</text>
+<rect x="201.1" y="165.2" width="3.9" height="33.6" fill="#0072B2"/>
+<rect x="253.0" y="165.2" width="3.9" height="33.6" fill="#D55E00"/>
+<text x="229.0" y="189.4" text-anchor="middle" class="tick" font-weight="600">70-79</text>
+<rect x="199.8" y="118.5" width="5.2" height="33.6" fill="#0072B2"/>
+<rect x="253.0" y="118.5" width="3.9" height="33.6" fill="#D55E00"/>
+<text x="229.0" y="142.7" text-anchor="middle" class="tick" font-weight="600">80+</text>
+<text x="229.0" y="566" text-anchor="middle" class="axis-label">Active cases (n)</text>
+<text x="450" y="84" class="panel-title">B. Age-Specific Attack Rate (per 10,000)</text>
+<text x="450" y="100" class="tick">Missing age: n = 77 (9.6%) causes downward bias</text>
+<rect x="450" y="112" width="330" height="420" fill="#FAFBFD" stroke="#CBD2D9" stroke-width="1"/>
+<text x="443" y="535.5" text-anchor="end" class="tick">0</text>
+<line x1="450" y1="448.0" x2="780" y2="448.0" stroke="#E4E7EB" stroke-width="1"/>
+<text x="443" y="451.5" text-anchor="end" class="tick">10</text>
+<line x1="450" y1="364.0" x2="780" y2="364.0" stroke="#E4E7EB" stroke-width="1"/>
+<text x="443" y="367.5" text-anchor="end" class="tick">20</text>
+<line x1="450" y1="280.0" x2="780" y2="280.0" stroke="#E4E7EB" stroke-width="1"/>
+<text x="443" y="283.5" text-anchor="end" class="tick">30</text>
+<line x1="450" y1="196.0" x2="780" y2="196.0" stroke="#E4E7EB" stroke-width="1"/>
+<text x="443" y="199.5" text-anchor="end" class="tick">40</text>
+<line x1="450" y1="112.0" x2="780" y2="112.0" stroke="#E4E7EB" stroke-width="1"/>
+<text x="443" y="115.5" text-anchor="end" class="tick">50</text>
+<rect x="460" y="122" width="11" height="9" fill="#0072B2"/>
+<text x="475" y="130" class="legend">Observed AR (95% Poisson CI)</text>
+<rect x="460" y="137" width="11" height="9" fill="#E69F00"/>
+<text x="475" y="145" class="legend">MCAR missing-age adjusted AR</text>
+<rect x="464.5" y="436.2" width="24.8" height="95.8" fill="#0072B2"/>
+<line x1="476.9" y1="458.7" x2="476.9" y2="408.9" stroke="#1F2933" stroke-width="1.4"/>
+<line x1="472.9" y1="458.7" x2="480.9" y2="458.7" stroke="#1F2933" stroke-width="1.4"/>
+<line x1="472.9" y1="408.9" x2="480.9" y2="408.9" stroke="#1F2933" stroke-width="1.4"/>
+<rect x="493.2" y="425.9" width="24.8" height="106.1" fill="#E69F00"/>
+<line x1="505.6" y1="450.9" x2="505.6" y2="395.8" stroke="#7C2D12" stroke-width="1.3"/>
+<line x1="501.6" y1="450.9" x2="509.6" y2="450.9" stroke="#7C2D12" stroke-width="1.3"/>
+<line x1="501.6" y1="395.8" x2="509.6" y2="395.8" stroke="#7C2D12" stroke-width="1.3"/>
+<text x="491.2" y="547" text-anchor="middle" class="tick" font-weight="600">0-4</text>
+<text x="491.2" y="559" text-anchor="middle" class="tick">n=61</text>
+<rect x="547.0" y="442.2" width="24.8" height="89.8" fill="#0072B2"/>
+<line x1="559.4" y1="458.3" x2="559.4" y2="423.6" stroke="#1F2933" stroke-width="1.4"/>
+<line x1="555.4" y1="458.3" x2="563.4" y2="458.3" stroke="#1F2933" stroke-width="1.4"/>
+<line x1="555.4" y1="423.6" x2="563.4" y2="423.6" stroke="#1F2933" stroke-width="1.4"/>
+<rect x="575.8" y="432.6" width="24.8" height="99.4" fill="#E69F00"/>
+<line x1="588.1" y1="450.5" x2="588.1" y2="412.0" stroke="#7C2D12" stroke-width="1.3"/>
+<line x1="584.1" y1="450.5" x2="592.1" y2="450.5" stroke="#7C2D12" stroke-width="1.3"/>
+<line x1="584.1" y1="412.0" x2="592.1" y2="412.0" stroke="#7C2D12" stroke-width="1.3"/>
+<text x="573.8" y="547" text-anchor="middle" class="tick" font-weight="600">5-14</text>
+<text x="573.8" y="559" text-anchor="middle" class="tick">n=108</text>
+<rect x="629.5" y="280.4" width="24.8" height="251.6" fill="#0072B2"/>
+<line x1="641.9" y1="301.3" x2="641.9" y2="258.1" stroke="#1F2933" stroke-width="1.4"/>
+<line x1="637.9" y1="301.3" x2="645.9" y2="301.3" stroke="#1F2933" stroke-width="1.4"/>
+<line x1="637.9" y1="258.1" x2="645.9" y2="258.1" stroke="#1F2933" stroke-width="1.4"/>
+<rect x="658.2" y="253.5" width="24.8" height="278.5" fill="#E69F00"/>
+<line x1="670.6" y1="276.7" x2="670.6" y2="228.8" stroke="#7C2D12" stroke-width="1.3"/>
+<line x1="666.6" y1="276.7" x2="674.6" y2="276.7" stroke="#7C2D12" stroke-width="1.3"/>
+<line x1="666.6" y1="228.8" x2="674.6" y2="228.8" stroke="#7C2D12" stroke-width="1.3"/>
+<text x="656.2" y="547" text-anchor="middle" class="tick" font-weight="600">15-64</text>
+<text x="656.2" y="559" text-anchor="middle" class="tick">n=532</text>
+<rect x="712.0" y="433.5" width="24.8" height="98.5" fill="#0072B2"/>
+<line x1="724.4" y1="471.0" x2="724.4" y2="381.5" stroke="#1F2933" stroke-width="1.4"/>
+<line x1="720.4" y1="471.0" x2="728.4" y2="471.0" stroke="#1F2933" stroke-width="1.4"/>
+<line x1="720.4" y1="381.5" x2="728.4" y2="381.5" stroke="#1F2933" stroke-width="1.4"/>
+<rect x="740.8" y="423.0" width="24.8" height="109.0" fill="#E69F00"/>
+<line x1="753.1" y1="464.5" x2="753.1" y2="365.4" stroke="#7C2D12" stroke-width="1.3"/>
+<line x1="749.1" y1="464.5" x2="757.1" y2="464.5" stroke="#7C2D12" stroke-width="1.3"/>
+<line x1="749.1" y1="365.4" x2="757.1" y2="365.4" stroke="#7C2D12" stroke-width="1.3"/>
+<text x="738.8" y="547" text-anchor="middle" class="tick" font-weight="600">65+</text>
+<text x="738.8" y="559" text-anchor="middle" class="tick">n=21</text>
+<text x="414" y="322.0" text-anchor="middle" class="axis-label" transform="rotate(-90 414 322.0)">Attack rate per 10,000</text>
+<text x="836" y="84" class="panel-title">C. Censoring-Aware CFR (95% Wilson CI)</text>
+<text x="836" y="100" class="tick">Naive (lower) vs. Uncensored vs. Known (upper-biased)</text>
+<rect x="836" y="112" width="350" height="420" fill="#FAFBFD" stroke="#CBD2D9" stroke-width="1"/>
+<text x="836.0" y="547" text-anchor="middle" class="tick">0%</text>
+<line x1="906.0" y1="112" x2="906.0" y2="532" stroke="#E4E7EB" stroke-width="1"/>
+<text x="906.0" y="547" text-anchor="middle" class="tick">20%</text>
+<line x1="976.0" y1="112" x2="976.0" y2="532" stroke="#E4E7EB" stroke-width="1"/>
+<text x="976.0" y="547" text-anchor="middle" class="tick">40%</text>
+<line x1="1046.0" y1="112" x2="1046.0" y2="532" stroke="#E4E7EB" stroke-width="1"/>
+<text x="1046.0" y="547" text-anchor="middle" class="tick">60%</text>
+<line x1="1116.0" y1="112" x2="1116.0" y2="532" stroke="#E4E7EB" stroke-width="1"/>
+<text x="1116.0" y="547" text-anchor="middle" class="tick">80%</text>
+<text x="1186.0" y="547" text-anchor="middle" class="tick">100%</text>
+<circle cx="850" cy="126" r="4" fill="#5C6B73"/>
+<text x="859" y="130" class="legend">Naive CFR (deaths / all C+S)</text>
+<circle cx="850" cy="142" r="4.5" fill="#009E73"/>
+<text x="859" y="146" class="legend">Uncensored cohort CFR (≥33d follow-up)</text>
+<circle cx="850" cy="158" r="4" fill="#D55E00"/>
+<text x="859" y="162" class="legend">Known-outcome CFR (deaths / resolved)</text>
+<text x="829" y="212.7" text-anchor="end" class="tick" font-weight="700">Overall</text>
+<line x1="986.5" y1="196.2" x2="1010.6" y2="196.2" stroke="#5C6B73" stroke-width="1.8"/>
+<circle cx="998.5" cy="196.2" r="3.8" fill="#5C6B73"/>
+<line x1="1024.3" y1="209.2" x2="1063.8" y2="209.2" stroke="#009E73" stroke-width="1.8"/>
+<circle cx="1044.5" cy="209.2" r="4.6" fill="#009E73"/>
+<line x1="1051.4" y1="222.2" x2="1078.7" y2="222.2" stroke="#D55E00" stroke-width="1.8"/>
+<circle cx="1065.4" cy="222.2" r="3.8" fill="#D55E00"/>
+<line x1="836" y1="244.4" x2="1186" y2="244.4" stroke="#9AA5B1" stroke-width="1"/>
+<text x="829" y="283.1" text-anchor="end" class="tick" font-weight="600">0-4</text>
+<line x1="924.1" y1="266.6" x2="1006.1" y2="266.6" stroke="#5C6B73" stroke-width="1.8"/>
+<circle cx="962.2" cy="266.6" r="3.8" fill="#5C6B73"/>
+<line x1="960.3" y1="279.6" x2="1124.0" y2="279.6" stroke="#009E73" stroke-width="1.8"/>
+<circle cx="1051.4" cy="279.6" r="4.6" fill="#009E73"/>
+<line x1="993.0" y1="292.6" x2="1099.3" y2="292.6" stroke="#D55E00" stroke-width="1.8"/>
+<circle cx="1049.9" cy="292.6" r="3.8" fill="#D55E00"/>
+<line x1="836" y1="314.8" x2="1186" y2="314.8" stroke="#E4E7EB" stroke-width="1"/>
+<text x="829" y="353.5" text-anchor="end" class="tick" font-weight="600">5-14</text>
+<line x1="941.8" y1="337.0" x2="1005.1" y2="337.0" stroke="#5C6B73" stroke-width="1.8"/>
+<circle cx="972.1" cy="337.0" r="3.8" fill="#5C6B73"/>
+<line x1="992.1" y1="350.0" x2="1093.8" y2="350.0" stroke="#009E73" stroke-width="1.8"/>
+<circle cx="1046.0" cy="350.0" r="4.6" fill="#009E73"/>
+<line x1="1010.6" y1="363.0" x2="1089.4" y2="363.0" stroke="#D55E00" stroke-width="1.8"/>
+<circle cx="1052.2" cy="363.0" r="3.8" fill="#D55E00"/>
+<line x1="836" y1="385.2" x2="1186" y2="385.2" stroke="#E4E7EB" stroke-width="1"/>
+<text x="829" y="423.9" text-anchor="end" class="tick" font-weight="600">15-64</text>
+<line x1="992.9" y1="407.4" x2="1022.5" y2="407.4" stroke="#5C6B73" stroke-width="1.8"/>
+<circle cx="1007.7" cy="407.4" r="3.8" fill="#5C6B73"/>
+<line x1="1019.8" y1="420.4" x2="1066.8" y2="420.4" stroke="#009E73" stroke-width="1.8"/>
+<circle cx="1043.9" cy="420.4" r="4.6" fill="#009E73"/>
+<line x1="1051.0" y1="433.4" x2="1083.6" y2="433.4" stroke="#D55E00" stroke-width="1.8"/>
+<circle cx="1067.9" cy="433.4" r="3.8" fill="#D55E00"/>
+<line x1="836" y1="455.6" x2="1186" y2="455.6" stroke="#E4E7EB" stroke-width="1"/>
+<text x="829" y="494.3" text-anchor="end" class="tick" font-weight="600">65+</text>
+<line x1="896.2" y1="477.8" x2="1027.2" y2="477.8" stroke="#5C6B73" stroke-width="1.8"/>
+<circle cx="952.7" cy="477.8" r="3.8" fill="#5C6B73"/>
+<line x1="938.0" y1="503.8" x2="1104.8" y2="503.8" stroke="#D55E00" stroke-width="1.8"/>
+<circle cx="1024.5" cy="503.8" r="3.8" fill="#D55E00"/>
+<text x="1011.0" y="566" text-anchor="middle" class="axis-label">Case Fatality Ratio (%)</text>
+<text x="64" y="604" class="footnote">Note: Known-outcome CFR is upward-biased during growth (onset→death &lt; onset→recovery). Strata with &lt;10 resolved outcomes in the uncensored cohort omit that estimate.</text>
+</svg>

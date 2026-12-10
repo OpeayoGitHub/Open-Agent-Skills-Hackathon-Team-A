@@ -1,0 +1,101 @@
+section,stratum,metric,n,denominator,pct,notes
+deduplication,all_records,raw_linelist_rows,1801,1801,100.0,Before deduplication
+deduplication,all_records,exact_duplicate_rows_removed,41,1801,2.2765,Identical across all columns
+deduplication,all_records,near_duplicate_missing_id_removed,43,1801,2.3876,Identical on all non-ID columns; retained record with non-null ID
+deduplication,all_records,conflicting_id_duplicates,0,1801,0.0,Different non-null IDs with identical non-ID fields
+deduplication,all_records,deduplicated_linelist_rows,1717,1801,95.3359,Remaining dup IDs=0; dup names=0
+chronology,all_records,onset_le_reporting,0,1418,0.0,Violations where earlier date > later date
+chronology,all_records,reporting_le_test,0,1455,0.0,Violations where earlier date > later date
+chronology,all_records,onset_le_admission,0,554,0.0,Violations where earlier date > later date
+chronology,all_records,onset_le_outcome,0,1196,0.0,Violations where earlier date > later date
+chronology,all_records,admission_le_outcome,0,479,0.0,Violations where earlier date > later date
+chronology,all_records,first_contact_le_last_contact,0,258,0.0,Violations where earlier date > later date
+chronology,all_records,first_contact_le_onset,0,258,0.0,Violations where earlier date > later date
+bounds,all_records,dates_after_cutoff,0,1717,0.0,Inferred cutoff date = 2027-01-08
+bounds,all_records,negative_ages,0,1717,0.0,Age < 0 years
+discrepancies,all_records,outcome_present_date_outcome_blank,153,1717,8.9109,Among active C+S: 54
+discrepancies,all_records,date_outcome_present_outcome_blank,131,1717,7.6296,Among active C+S: 58
+discrepancies,all_records,hospital_present_date_admission_blank,60,1717,3.4945,Among active C+S: 48; date_admission without hospital=0
+alignment,denominators,unmatched_area_keys_linelist_vs_pop,0,5,0.0,1:1 match
+alignment,denominators,unmatched_area_keys_linelist_vs_geojson,0,5,0.0,1:1 match
+alignment,denominators,census_has_sex_breakdown,0,1,,Sex-specific attack rates omitted when 0
+missingness_overall,all_records,missing_date_onset,164,1717,9.5515,
+missingness_overall,all_records,missing_date_reporting,150,1717,8.7362,
+missingness_overall,all_records,missing_age,182,1717,10.5999,
+missingness_overall,all_records,missing_sex,166,1717,9.668,
+missingness_overall,all_records,missing_sub_county,0,1717,0.0,
+missingness_overall,all_records,missing_outcome,380,1717,22.1316,
+missingness_overall,all_records,missing_date_outcome,402,1717,23.4129,
+missingness_overall,all_records,missing_date_admission,1115,1717,64.9388,
+missingness_overall,active_C+S,missing_date_onset,81,799,10.1377,
+missingness_overall,active_C+S,missing_date_reporting,68,799,8.5106,
+missingness_overall,active_C+S,missing_age,77,799,9.637,
+missingness_overall,active_C+S,missing_sex,87,799,10.8886,
+missingness_overall,active_C+S,missing_sub_county,0,799,0.0,
+missingness_overall,active_C+S,missing_outcome,233,799,29.1615,
+missingness_overall,active_C+S,missing_date_outcome,229,799,28.6608,
+missingness_overall,active_C+S,missing_date_admission,355,799,44.4305,
+missingness_by_area,active_Bartebar,missing_date_onset,4,84,4.7619,
+missingness_by_area,active_Bartebar,missing_date_reporting,4,84,4.7619,
+missingness_by_area,active_Bartebar,missing_age,8,84,9.5238,
+missingness_by_area,active_Bartebar,missing_sex,7,84,8.3333,
+missingness_by_area,active_Bartebar,missing_sub_county,0,84,0.0,
+missingness_by_area,active_Bartebar,missing_outcome,36,84,42.8571,
+missingness_by_area,active_Bartebar,missing_date_outcome,29,84,34.5238,
+missingness_by_area,active_Bartebar,missing_date_admission,43,84,51.1905,
+missingness_by_area,active_Lova,missing_date_onset,12,113,10.6195,
+missingness_by_area,active_Lova,missing_date_reporting,6,113,5.3097,
+missingness_by_area,active_Lova,missing_age,12,113,10.6195,
+missingness_by_area,active_Lova,missing_sex,19,113,16.8142,
+missingness_by_area,active_Lova,missing_sub_county,0,113,0.0,
+missingness_by_area,active_Lova,missing_outcome,33,113,29.2035,
+missingness_by_area,active_Lova,missing_date_outcome,32,113,28.3186,
+missingness_by_area,active_Lova,missing_date_admission,39,113,34.5133,
+missingness_by_area,active_Selteli,missing_date_onset,7,81,8.642,
+missingness_by_area,active_Selteli,missing_date_reporting,7,81,8.642,
+missingness_by_area,active_Selteli,missing_age,6,81,7.4074,
+missingness_by_area,active_Selteli,missing_sex,8,81,9.8765,
+missingness_by_area,active_Selteli,missing_sub_county,0,81,0.0,
+missingness_by_area,active_Selteli,missing_outcome,38,81,46.9136,
+missingness_by_area,active_Selteli,missing_date_outcome,39,81,48.1481,
+missingness_by_area,active_Selteli,missing_date_admission,41,81,50.6173,
+missingness_by_area,active_Surte,missing_date_onset,47,404,11.6337,
+missingness_by_area,active_Surte,missing_date_reporting,44,404,10.8911,
+missingness_by_area,active_Surte,missing_age,41,404,10.1485,
+missingness_by_area,active_Surte,missing_sex,37,404,9.1584,
+missingness_by_area,active_Surte,missing_sub_county,0,404,0.0,
+missingness_by_area,active_Surte,missing_outcome,89,404,22.0297,
+missingness_by_area,active_Surte,missing_date_outcome,94,404,23.2673,
+missingness_by_area,active_Surte,missing_date_admission,178,404,44.0594,
+missingness_by_area,active_Tesasa,missing_date_onset,11,117,9.4017,
+missingness_by_area,active_Tesasa,missing_date_reporting,7,117,5.9829,
+missingness_by_area,active_Tesasa,missing_age,10,117,8.547,
+missingness_by_area,active_Tesasa,missing_sex,16,117,13.6752,
+missingness_by_area,active_Tesasa,missing_sub_county,0,117,0.0,
+missingness_by_area,active_Tesasa,missing_outcome,37,117,31.6239,
+missingness_by_area,active_Tesasa,missing_date_outcome,35,117,29.9145,
+missingness_by_area,active_Tesasa,missing_date_admission,54,117,46.1538,
+missingness_by_sex,active_male,missing_date_onset,35,353,9.915,
+missingness_by_sex,active_male,missing_date_reporting,33,353,9.3484,
+missingness_by_sex,active_male,missing_age,23,353,6.5156,
+missingness_by_sex,active_male,missing_sex,0,353,0.0,
+missingness_by_sex,active_male,missing_sub_county,0,353,0.0,
+missingness_by_sex,active_male,missing_outcome,97,353,27.4788,
+missingness_by_sex,active_male,missing_date_outcome,115,353,32.5779,
+missingness_by_sex,active_male,missing_date_admission,163,353,46.1756,
+missingness_by_sex,active_female,missing_date_onset,41,359,11.4206,
+missingness_by_sex,active_female,missing_date_reporting,25,359,6.9638,
+missingness_by_sex,active_female,missing_age,44,359,12.2563,
+missingness_by_sex,active_female,missing_sex,0,359,0.0,
+missingness_by_sex,active_female,missing_sub_county,0,359,0.0,
+missingness_by_sex,active_female,missing_outcome,103,359,28.6908,
+missingness_by_sex,active_female,missing_date_outcome,91,359,25.3482,
+missingness_by_sex,active_female,missing_date_admission,156,359,43.454,
+missingness_by_sex,active_missing_sex,missing_date_onset,5,87,5.7471,
+missingness_by_sex,active_missing_sex,missing_date_reporting,10,87,11.4943,
+missingness_by_sex,active_missing_sex,missing_age,10,87,11.4943,
+missingness_by_sex,active_missing_sex,missing_sex,87,87,100.0,
+missingness_by_sex,active_missing_sex,missing_sub_county,0,87,0.0,
+missingness_by_sex,active_missing_sex,missing_outcome,33,87,37.931,
+missingness_by_sex,active_missing_sex,missing_date_outcome,23,87,26.4368,
+missingness_by_sex,active_missing_sex,missing_date_admission,36,87,41.3793,

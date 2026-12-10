@@ -1,0 +1,18 @@
+domain,indicator,value,ci_95,notes
+Data,Data cutoff date (inferred max date),2027-01-08,,Deduplicated from 1801 raw rows (41 exact + 43 missing-ID near-dups removed)
+Case counts,Total validated alerts (deduplicated),1717,,Confirmed + Suspected + Not a case
+Case counts,"Active cases (Confirmed + Suspected, C+S)",799,,"Confirmed=674, Suspected=125"
+Case counts,Ruled out (Not a case),918,,Retained as surveillance comparator only
+Surveillance,Test positivity (Confirmed / [Confirmed + Not a case]),42.3%,42.3% (39.9–44.8%),674/1592 tested (92.7% of validated alerts tested)
+Time,First to last active symptom onset,2026-07-06 to 2027-01-08,,Active with onset: 718/799 (89.9%)
+Time,Empirical right-censoring window (p90 onset->reporting),16 days,,Onset->reporting median 5.0d (IQR 2.0–9.0d); shaded from 2026-12-24
+Time,Recent 14d vs preceding 14d active reports,244 vs 180,,Change: +64 (35.6%); 2026-12-26..2027-01-08 vs 2026-12-12..2026-12-25
+Place,"District cumulative Confirmed AR (per 10,000)",19.3,19.3 (17.8–20.8),"Population = 350,000"
+Place,"District cumulative Active (C+S) AR (per 10,000)",22.8,22.8 (21.3–24.5),"Population = 350,000"
+Place,"District recent 14d Active incidence (per 10,000)",7.0,7.0 (6.1–7.9),By reporting date
+Person,Active cases median age (years),25.0,IQR 15.0–39.0,Range 1–90; missing age n=77 (9.6%)
+Person,Active cases sex distribution (known sex),49.6% M / 50.4% F,M:F = 0.98,"M=353, F=359, missing=87"
+Severity,Hospitalisation proportion (Active C+S),61.6%,61.6% (58.2–64.9%),492/799; 48 hospitalised lack date_admission
+Severity,Naive CFR (Active C+S; lower bound),46.4%,46.4% (43.0–49.9%),371/799; pending/missing outcome=233 (29.2%)
+Severity,Known-outcome CFR (Active C+S; upper-biased),65.5%,65.5% (61.5–69.3%),371/566 resolved outcomes
+Severity,Uncensored-cohort CFR (onset <= 2026-12-06),59.6%,59.6% (53.8–65.1%),"171/287 resolved (n=328, pending=41, naive=52.1%)"

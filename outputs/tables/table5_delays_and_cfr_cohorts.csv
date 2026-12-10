@@ -1,0 +1,29 @@
+section,metric,stratum,n,median,q25,q75,iqr,p90,mean,min,max,deaths,recovered,resolved,pending_or_missing,pct_pending_or_missing,cfr_naive_pct,cfr_naive_lo_pct,cfr_naive_hi_pct,cfr_known_pct,cfr_known_lo_pct,cfr_known_hi_pct,notes
+delay_summary,onset_to_reporting,Active (C+S),658,5.0,2.0,9.0,7.0,16.0,6.5517,0.0,38.0,,,,,,,,,,,,Days
+delay_summary,reporting_to_test,Confirmed,619,1.0,1.0,2.0,1.0,4.0,1.8304,0.0,16.0,,,,,,,,,,,,Days
+delay_summary,reporting_to_test,Not a case,836,1.0,0.0,2.0,2.0,2.0,1.1459,0.0,9.0,,,,,,,,,,,,Days
+delay_summary,onset_to_admission,Active (C+S),407,4.0,2.0,5.0,3.0,6.0,3.8403,0.0,10.0,,,,,,,,,,,,Days
+delay_summary,onset_to_death,Active (C+S) died,308,8.0,5.0,10.0,5.0,13.0,8.1039,1.0,23.0,,,,,,,,,,,,Days
+delay_summary,onset_to_recovery,Active (C+S) recovered,152,17.0,11.0,25.0,14.0,32.9,19.4145,4.0,67.0,,,,,,,,,,,,Days
+delay_summary,admission_to_death,Active (C+S) died,250,4.0,2.0,7.0,5.0,9.1,4.42,0.0,18.0,,,,,,,,,,,,Days
+delay_summary,admission_to_recovery,Active (C+S) recovered,70,12.0,6.0,20.5,14.5,26.2,14.3,1.0,48.0,,,,,,,,,,,,Days
+pre_post_event_delay,pre_event_onset_cohort,Onset < 2026-12-02,249,6.0,3.0,12.0,9.0,20.0,8.6627,0.0,38.0,,,,,,,,,,,,Unbiased baseline onset cohort
+pre_post_event_delay,post_event_onset_cohort_adjusted,2026-12-02 <= Onset <= 2026-12-23,244,5.0,2.0,11.0,9.0,16.0,6.8811,0.0,33.0,,,,,,,,,,,,Right-truncation-adjusted (excludes last 16d onsets)
+pre_post_event_delay,post_event_onset_cohort_unadjusted_BIASED,Onset >= 2026-12-02 (through cutoff),409,4.0,0.0,7.0,7.0,13.2,5.2665,0.0,33.0,,,,,,,,,,,,WARNING: Artificially downward-biased by right-truncation
+pre_post_event_delay,pre_event_reporting_cohort,Reporting < 2026-12-02,185,5.0,3.0,9.0,6.0,15.0,6.6757,0.0,26.0,,,,,,,,,,,,Reporting-date comparator (pre-event)
+pre_post_event_delay,post_event_reporting_cohort,Reporting >= 2026-12-02,473,4.0,1.0,10.0,9.0,16.0,6.5032,0.0,38.0,,,,,,,,,,,,Reporting-date comparator (post-event)
+cfr_cohorts,cfr_cohort,All Active (C+S),799,,,,,,,,,371,195,566,233,29.1615,46.433,43.0003,49.9,65.5477,61.5397,69.346,Full active line list
+cfr_cohorts,cfr_cohort,Confirmed only,674,,,,,,,,,342,168,510,164,24.3323,50.7418,46.974,54.5013,67.0588,62.8655,70.9971,Lab-confirmed cases
+cfr_cohorts,cfr_cohort,Uncensored Active cohort (onset <= 2026-12-06),328,,,,,,,,,171,116,287,41,12.5,52.1341,46.7347,57.4842,59.5819,53.8141,65.0966,"Follow-up >= 33d (max(21d, ceil(p90 onset->recovery)))"
+cfr_cohorts,cfr_cohort,Recent censored Active cohort (onset > 2026-12-06),390,,,,,,,,,168,55,223,167,42.8205,43.0769,38.2535,48.0354,75.3363,69.2815,80.5331,WARNING: Known-outcome CFR strongly upward-biased by right-censoring
+cfr_cohorts,cfr_cohort,Active missing onset date,81,,,,,,,,,32,24,56,25,30.8642,39.5062,29.5681,50.3945,57.1429,44.1376,69.231,Excluded from onset-based cohorts
+cfr_by_area_all,cfr_cohort,Tesasa (all active),117,,,,,,,,,56,24,80,37,31.6239,47.8632,39.0243,56.8381,70.0,59.2318,78.9354,Do not compare crude known-outcome CFR across areas with different start dates/pending %
+cfr_by_area_uncensored,cfr_cohort,Tesasa (uncensored <= 2026-12-06),54,,,,,,,,,33,17,50,4,7.4074,61.1111,47.7883,72.9581,66.0,52.1538,77.5631,Follow-up >= 33d; omitted if <10 resolved
+cfr_by_area_all,cfr_cohort,Surte (all active),404,,,,,,,,,203,112,315,89,22.0297,50.2475,45.3927,55.0977,64.4444,59.0133,69.5275,Do not compare crude known-outcome CFR across areas with different start dates/pending %
+cfr_by_area_uncensored,cfr_cohort,Surte (uncensored <= 2026-12-06),199,,,,,,,,,104,70,174,25,12.5628,52.2613,45.3446,59.0924,59.7701,52.3491,66.7691,Follow-up >= 33d; omitted if <10 resolved
+cfr_by_area_all,cfr_cohort,Lova (all active),113,,,,,,,,,53,27,80,33,29.2035,46.9027,37.9552,56.0537,66.25,55.3565,75.6544,Do not compare crude known-outcome CFR across areas with different start dates/pending %
+cfr_by_area_uncensored,cfr_cohort,Lova (uncensored <= 2026-12-06),36,,,,,,,,,17,15,32,4,11.1111,47.2222,31.986,62.9941,53.125,36.4495,69.1306,Follow-up >= 33d; omitted if <10 resolved
+cfr_by_area_all,cfr_cohort,Selteli (all active),81,,,,,,,,,31,12,43,38,46.9136,38.2716,28.4465,49.1588,72.093,57.309,83.2534,Do not compare crude known-outcome CFR across areas with different start dates/pending %
+cfr_by_area_uncensored,cfr_cohort,Selteli (uncensored <= 2026-12-06),21,,,,,,,,,12,5,17,4,19.0476,57.1429,36.5466,75.53,70.5882,46.8669,86.72,Follow-up >= 33d; omitted if <10 resolved
+cfr_by_area_all,cfr_cohort,Bartebar (all active),84,,,,,,,,,28,20,48,36,42.8571,33.3333,24.1772,43.9472,58.3333,44.2813,71.1503,Do not compare crude known-outcome CFR across areas with different start dates/pending %
+cfr_by_area_uncensored,cfr_cohort,Bartebar (uncensored <= 2026-12-06),18,,,,,,,,,5,9,14,4,22.2222,27.7778,12.4998,50.8727,35.7143,16.3447,61.2356,Follow-up >= 33d; omitted if <10 resolved
