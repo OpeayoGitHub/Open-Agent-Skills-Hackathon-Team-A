@@ -1,0 +1,6 @@
+sub_county,validated_ll,tested_n,testing_completeness_pct,suspected_n,share_of_district_backlog_pct,earliest_untested_rep,untested_wait_median_d,untested_wait_max_d,r2t_pre_median,r2t_pre_mean,r2t_post_median,r2t_post_mean,r2t_post_p90,max_daily_tests,dec_jan_mean_daily_tests_active,test_positivity_pct
+Bartebar,236,226,95.8,10,8.0,2027-01-04,1.5,4.0,1.0,1.14,2.0,1.56,3.0,8,3.11,32.7
+Lova,347,342,98.6,5,4.0,2027-01-07,0.5,1.0,1.0,1.02,1.0,1.04,2.0,9,3.79,31.6
+Selteli,192,186,96.9,6,4.8,2027-01-07,1.0,1.0,1.0,0.88,1.0,1.21,2.0,6,2.47,40.3
+Surte,533,434,81.4,99,79.2,2026-11-26,7.0,43.0,1.0,1.31,3.0,4.15,9.0,9,4.44,70.3
+Tesasa,409,404,98.8,5,4.0,2027-01-06,1.0,2.0,1.0,1.02,1.0,1.17,2.0,8,3.61,27.7

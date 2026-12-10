@@ -1,0 +1,7 @@
+sub_county,contacts_total_all_time,post_dec2_named_cases_pct,contacts_per_case_median,contacts_per_case_mean,post_dec2_linked_total,post_dec2_under_followup,post_dec2_case,post_dec2_lost,post_dec2_unknown,settled_total,settled_under_followup,settled_case,settled_lost_to_followup,settled_unknown,settled_reached_pct,settled_lost_pct,clean_trace_delay_median_d,clean_trace_delay_mean_d,anomalous_neg_trace_n,post_cases_from_known_contacts_pct,post_cases_from_traced_contacts_pct
+Bartebar,493,94.5,6.0,6.24,431,234,59,119,19,361,201,55,97,8,70.9,26.9,2.0,2.47,45,76.7,39.7
+Lova,583,97.7,5.0,5.4,498,293,57,131,17,417,247,57,112,1,72.9,26.9,2.0,2.19,33,63.6,30.7
+Selteli,397,96.6,5.0,5.22,301,161,32,79,29,214,120,32,59,3,71.0,27.6,2.0,2.36,13,50.0,19.0
+Surte,1649,94.5,4.0,4.66,1160,676,129,305,50,997,599,126,255,17,72.7,25.6,2.0,2.28,91,60.2,22.9
+Tesasa,439,92.6,4.0,4.26,262,148,34,71,9,228,128,34,63,3,71.1,27.6,2.0,2.01,16,72.2,35.2
+District Total,3561,95.1,5.0,4.95,2652,1512,311,705,124,2217,1295,304,586,32,72.1,26.4,2.0,2.27,198,63.5,27.8

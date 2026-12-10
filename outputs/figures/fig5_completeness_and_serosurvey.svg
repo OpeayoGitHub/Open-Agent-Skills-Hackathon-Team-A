@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560">
+<rect width="1080" height="560" fill="#FFFFFF"/>
+<text x="35.0" y="34.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#1B365D" text-anchor="start">Data Completeness of Surveillance Records and Serosurvey-Based Case Ascertainment</text>
+<text x="35.0" y="55.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" fill="#6C757D" text-anchor="start">Left: Core line-list fields (~9-11% uniform missingness) | Right: Contact ascertainment &amp; undetected seropositivity (n=600)</text>
+<text x="35.0" y="90.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1B365D" text-anchor="start">A. Line-List Field Completeness (n=1,717 Unique Alerts)</text>
+<line x1="185.0" y1="110.0" x2="185.0" y2="470.0" stroke="#495057" stroke-width="1"/>
+<text x="185.0" y="488.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="normal" fill="#6C757D" text-anchor="middle">0%</text>
+<line x1="253.0" y1="110.0" x2="253.0" y2="470.0" stroke="#E9ECEF" stroke-width="1"/>
+<text x="253.0" y="488.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="normal" fill="#6C757D" text-anchor="middle">20%</text>
+<line x1="321.0" y1="110.0" x2="321.0" y2="470.0" stroke="#E9ECEF" stroke-width="1"/>
+<text x="321.0" y="488.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="normal" fill="#6C757D" text-anchor="middle">40%</text>
+<line x1="389.0" y1="110.0" x2="389.0" y2="470.0" stroke="#E9ECEF" stroke-width="1"/>
+<text x="389.0" y="488.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="normal" fill="#6C757D" text-anchor="middle">60%</text>
+<line x1="457.0" y1="110.0" x2="457.0" y2="470.0" stroke="#E9ECEF" stroke-width="1"/>
+<text x="457.0" y="488.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="normal" fill="#6C757D" text-anchor="middle">80%</text>
+<line x1="525.0" y1="110.0" x2="525.0" y2="470.0" stroke="#E9ECEF" stroke-width="1"/>
+<text x="525.0" y="488.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="normal" fill="#6C757D" text-anchor="middle">100%</text>
+<text x="177.0" y="129.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#212529" text-anchor="end">Case Classification</text>
+<rect x="185.0" y="116.0" width="340.0" height="18.0" fill="#009E73" stroke="none" stroke-width="1" rx="2"/>
+<text x="531.0" y="129.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#009E73" text-anchor="start">100.0%</text>
+<text x="177.0" y="159.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#212529" text-anchor="end">Sub-County</text>
+<rect x="185.0" y="146.0" width="340.0" height="18.0" fill="#009E73" stroke="none" stroke-width="1" rx="2"/>
+<text x="531.0" y="159.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#009E73" text-anchor="start">100.0%</text>
+<text x="177.0" y="189.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#212529" text-anchor="end">Test Date (all alerts)</text>
+<rect x="185.0" y="176.0" width="315.2" height="18.0" fill="#0072B2" stroke="none" stroke-width="1" rx="2"/>
+<text x="506.2" y="189.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#0072B2" text-anchor="start">92.7%</text>
+<text x="177.0" y="219.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#212529" text-anchor="end">Reporting Date</text>
+<rect x="185.0" y="206.0" width="310.4" height="18.0" fill="#0072B2" stroke="none" stroke-width="1" rx="2"/>
+<text x="501.4" y="219.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#0072B2" text-anchor="start">91.3%</text>
+<text x="177.0" y="249.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#212529" text-anchor="end">Alert ID</text>
+<rect x="185.0" y="236.0" width="308.0" height="18.0" fill="#0072B2" stroke="none" stroke-width="1" rx="2"/>
+<text x="499.0" y="249.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#0072B2" text-anchor="start">90.6%</text>
+<text x="177.0" y="279.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#212529" text-anchor="end">Symptom Onset Date</text>
+<rect x="185.0" y="266.0" width="307.4" height="18.0" fill="#0072B2" stroke="none" stroke-width="1" rx="2"/>
+<text x="498.4" y="279.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#0072B2" text-anchor="start">90.4%</text>
+<text x="177.0" y="309.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#212529" text-anchor="end">Sex</text>
+<rect x="185.0" y="296.0" width="307.0" height="18.0" fill="#0072B2" stroke="none" stroke-width="1" rx="2"/>
+<text x="498.0" y="309.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#0072B2" text-anchor="start">90.3%</text>
+<text x="177.0" y="339.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#212529" text-anchor="end">Case Name (linkage key)</text>
+<rect x="185.0" y="326.0" width="305.0" height="18.0" fill="#0072B2" stroke="none" stroke-width="1" rx="2"/>
+<text x="496.0" y="339.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#0072B2" text-anchor="start">89.7%</text>
+<text x="177.0" y="369.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#212529" text-anchor="end">Age</text>
+<rect x="185.0" y="356.0" width="304.0" height="18.0" fill="#0072B2" stroke="none" stroke-width="1" rx="2"/>
+<text x="495.0" y="369.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#0072B2" text-anchor="start">89.4%</text>
+<text x="177.0" y="399.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#212529" text-anchor="end">Clinical Outcome</text>
+<rect x="185.0" y="386.0" width="264.9" height="18.0" fill="#E69F00" stroke="none" stroke-width="1" rx="2"/>
+<text x="455.9" y="399.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#E69F00" text-anchor="start">77.9%</text>
+<text x="177.0" y="429.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#212529" text-anchor="end">Outcome Date</text>
+<rect x="185.0" y="416.0" width="260.4" height="18.0" fill="#E69F00" stroke="none" stroke-width="1" rx="2"/>
+<text x="451.4" y="429.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#E69F00" text-anchor="start">76.6%</text>
+<text x="177.0" y="459.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#212529" text-anchor="end">Admission Date (of hosp.)*</text>
+<rect x="185.0" y="446.0" width="309.1" height="18.0" fill="#0072B2" stroke="none" stroke-width="1" rx="2"/>
+<text x="500.1" y="459.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#0072B2" text-anchor="start">90.9%</text>
+<text x="615.0" y="90.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1B365D" text-anchor="start">B. Serosurvey Contact Ascertainment &amp; Undetected Positivity</text>
+<rect x="635.0" y="104.0" width="12.0" height="12.0" fill="#009E73" stroke="none" stroke-width="1" rx="2"/>
+<text x="652.0" y="114.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="normal" fill="#212529" text-anchor="start">Est. Contact Ascertainment (lag &gt;=21d)</text>
+<rect x="860.0" y="104.0" width="12.0" height="12.0" fill="#B2182B" stroke="none" stroke-width="1" rx="2"/>
+<text x="877.0" y="114.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="normal" fill="#212529" text-anchor="start">Non-Case Seropos. (all lags)</text>
+<line x1="635.0" y1="470.0" x2="1040.0" y2="470.0" stroke="#495057" stroke-width="1"/>
+<text x="627.0" y="474.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="normal" fill="#6C757D" text-anchor="end">0%</text>
+<line x1="635.0" y1="402.4" x2="1040.0" y2="402.4" stroke="#E9ECEF" stroke-width="1"/>
+<text x="627.0" y="406.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="normal" fill="#6C757D" text-anchor="end">20%</text>
+<line x1="635.0" y1="334.8" x2="1040.0" y2="334.8" stroke="#E9ECEF" stroke-width="1"/>
+<text x="627.0" y="338.8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="normal" fill="#6C757D" text-anchor="end">40%</text>
+<line x1="635.0" y1="267.2" x2="1040.0" y2="267.2" stroke="#E9ECEF" stroke-width="1"/>
+<text x="627.0" y="271.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="normal" fill="#6C757D" text-anchor="end">60%</text>
+<line x1="635.0" y1="199.6" x2="1040.0" y2="199.6" stroke="#E9ECEF" stroke-width="1"/>
+<text x="627.0" y="203.6" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="normal" fill="#6C757D" text-anchor="end">80%</text>
+<line x1="635.0" y1="132.0" x2="1040.0" y2="132.0" stroke="#E9ECEF" stroke-width="1"/>
+<text x="627.0" y="136.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="normal" fill="#6C757D" text-anchor="end">100%</text>
+<rect x="651.5" y="163.1" width="22.0" height="306.9" fill="#009E73" stroke="none" stroke-width="1" rx="2"/>
+<text x="662.5" y="158.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#009E73" text-anchor="middle">91%</text>
+<rect x="677.5" y="463.8" width="22.0" height="6.2" fill="#B2182B" stroke="none" stroke-width="1" rx="2"/>
+<text x="688.5" y="458.8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#B2182B" text-anchor="middle">1.8%</text>
+<text x="675.5" y="488.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#212529" text-anchor="middle">Bartebar</text>
+<text x="675.5" y="503.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#6C757D" text-anchor="middle">n=72</text>
+<rect x="732.5" y="150.9" width="22.0" height="319.1" fill="#009E73" stroke="none" stroke-width="1" rx="2"/>
+<text x="743.5" y="145.9" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#009E73" text-anchor="middle">94%</text>
+<rect x="758.5" y="466.0" width="22.0" height="4.0" fill="#B2182B" stroke="none" stroke-width="1" rx="2"/>
+<text x="769.5" y="461.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#B2182B" text-anchor="middle">1.2%</text>
+<text x="756.5" y="488.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#212529" text-anchor="middle">Lova</text>
+<text x="756.5" y="503.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#6C757D" text-anchor="middle">n=104</text>
+<rect x="813.5" y="260.4" width="22.0" height="209.6" fill="#009E73" stroke="none" stroke-width="1" rx="2"/>
+<text x="824.5" y="255.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#009E73" text-anchor="middle">62%</text>
+<rect x="839.5" y="430.7" width="22.0" height="39.3" fill="#B2182B" stroke="none" stroke-width="1" rx="2"/>
+<text x="850.5" y="425.7" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#B2182B" text-anchor="middle">11.6%</text>
+<text x="837.5" y="488.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#212529" text-anchor="middle">Selteli</text>
+<text x="837.5" y="503.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#6C757D" text-anchor="middle">n=54</text>
+<rect x="894.5" y="179.3" width="22.0" height="290.7" fill="#009E73" stroke="none" stroke-width="1" rx="2"/>
+<text x="905.5" y="174.3" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#009E73" text-anchor="middle">86%</text>
+<rect x="920.5" y="459.0" width="22.0" height="11.0" fill="#B2182B" stroke="none" stroke-width="1" rx="2"/>
+<text x="931.5" y="454.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#B2182B" text-anchor="middle">3.2%</text>
+<text x="918.5" y="488.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#212529" text-anchor="middle">Surte</text>
+<text x="918.5" y="503.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#6C757D" text-anchor="middle">n=290</text>
+<rect x="975.5" y="132.0" width="22.0" height="338.0" fill="#009E73" stroke="none" stroke-width="1" rx="2"/>
+<text x="986.5" y="127.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#009E73" text-anchor="middle">100%</text>
+<rect x="1001.5" y="470.0" width="22.0" height="0.0" fill="#B2182B" stroke="none" stroke-width="1" rx="2"/>
+<text x="1012.5" y="465.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#B2182B" text-anchor="middle">0.0%</text>
+<text x="999.5" y="488.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#212529" text-anchor="middle">Tesasa</text>
+<text x="999.5" y="503.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#6C757D" text-anchor="middle">n=80</text>
+<text x="35.0" y="536.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="normal" fill="#6C757D" text-anchor="start">*Admission Date shown as completeness among records with a recorded hospital (602/662 = 90.9%). Serosurvey adjusted via Rogan-Gladen (Se=92.7%, Sp=98.5%).</text>
+</svg>

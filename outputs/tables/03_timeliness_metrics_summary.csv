@@ -1,0 +1,43 @@
+stratum_type,stratum,metric,n,min,p25,median,mean,p75,p90,max,pct_le_2d,pct_le_3d,pct_gt_7d,n_negative
+Overall,All validated alerts,onset_to_reporting,1418,0.0,3.0,6.0,8.3,12.0,19.0,52.0,23.7,31.4,40.4,0
+Overall,Confirmed + Suspected,onset_to_reporting,658,0.0,2.0,5.0,6.55,9.0,16.0,38.0,31.9,40.4,32.4,0
+Overall,All tested alerts,reporting_to_test,1455,0.0,0.0,1.0,1.44,2.0,3.0,16.0,89.4,93.6,1.5,0
+Overall,Confirmed cases,reporting_to_test,619,0.0,1.0,1.0,1.83,2.0,4.0,16.0,81.7,87.7,3.2,0
+Overall,Not a case,reporting_to_test,836,0.0,0.0,1.0,1.15,2.0,2.0,9.0,95.1,98.0,0.2,0
+Overall,Confirmed cases,onset_to_test,609,0.0,4.0,6.0,8.56,11.0,18.0,40.0,17.2,24.8,42.9,0
+Overall,Confirmed + Suspected,onset_to_admission,407,0.0,2.0,4.0,3.84,5.0,6.0,10.0,27.8,48.2,4.2,0
+Overall,Confirmed + Suspected,reporting_to_admission,405,-35.0,-6.0,-1.0,-3.2,2.0,4.0,10.0,81.7,87.9,0.7,219
+Overall,Confirmed + Suspected deaths,reporting_to_death,308,-32.0,-2.0,2.0,1.18,6.0,9.0,17.0,52.9,60.7,19.2,99
+Case Type,Confirmed case,onset_to_reporting,560,0.0,2.0,4.0,6.58,9.0,16.0,38.0,31.6,40.4,32.3,0
+Case Type,Suspected case,onset_to_reporting,98,0.0,1.0,5.0,6.41,9.0,15.3,31.0,33.7,40.8,32.7,0
+Case Type,Not a case,onset_to_reporting,760,0.0,4.0,7.0,9.82,14.0,21.0,52.0,16.6,23.6,47.4,0
+Period,Pre-Dec 2 (<2026-12-02),onset_to_reporting_cs,185,0.0,3.0,5.0,6.68,9.0,15.0,26.0,24.9,35.7,34.1,0
+Period,Pre-Dec 2 (<2026-12-02),reporting_to_test_all,878,0.0,0.0,1.0,1.1,2.0,2.0,7.0,95.8,98.5,0.0,0
+Period,Post-Dec 2 (>=2026-12-02),onset_to_reporting_cs,473,0.0,1.0,4.0,6.5,10.0,16.0,38.0,34.7,42.3,31.7,0
+Period,Post-Dec 2 (>=2026-12-02),reporting_to_test_all,577,0.0,1.0,2.0,1.94,2.0,4.0,16.0,79.7,86.1,3.8,0
+Sub-County,Bartebar,onset_to_reporting_cs,76,0.0,1.0,4.5,7.45,11.25,16.5,34.0,30.3,38.2,38.2,0
+Sub-County,Bartebar,reporting_to_test_all,209,0.0,0.0,1.0,1.33,2.0,2.0,6.0,91.9,96.7,0.0,0
+Sub-County,Bartebar,reporting_to_test_pre_dec2,112,0.0,0.0,1.0,1.14,2.0,2.0,3.0,95.5,100.0,0.0,0
+Sub-County,Bartebar,reporting_to_test_post_dec2,97,0.0,1.0,2.0,1.56,2.0,3.0,6.0,87.6,92.8,0.0,0
+Sub-County,Lova,onset_to_reporting_cs,96,0.0,0.75,4.0,7.19,11.0,17.5,38.0,37.5,43.8,36.5,0
+Sub-County,Lova,reporting_to_test_all,312,0.0,0.0,1.0,1.03,2.0,2.0,3.0,98.7,100.0,0.0,0
+Sub-County,Lova,reporting_to_test_pre_dec2,175,0.0,0.0,1.0,1.02,2.0,2.0,2.0,100.0,100.0,0.0,0
+Sub-County,Lova,reporting_to_test_post_dec2,137,0.0,0.0,1.0,1.04,2.0,2.0,3.0,97.1,100.0,0.0,0
+Sub-County,Selteli,onset_to_reporting_cs,69,0.0,2.0,4.0,5.78,8.0,15.0,25.0,31.9,42.0,26.1,0
+Sub-County,Selteli,reporting_to_test_all,170,0.0,0.0,1.0,1.03,2.0,2.0,3.0,98.8,100.0,0.0,0
+Sub-County,Selteli,reporting_to_test_pre_dec2,93,0.0,0.0,1.0,0.88,2.0,2.0,2.0,100.0,100.0,0.0,0
+Sub-County,Selteli,reporting_to_test_post_dec2,77,0.0,0.0,1.0,1.21,2.0,2.0,3.0,97.4,100.0,0.0,0
+Sub-County,Surte,onset_to_reporting_cs,318,0.0,2.0,5.0,7.02,10.0,16.3,38.0,29.2,37.1,37.4,0
+Sub-County,Surte,reporting_to_test_all,391,0.0,1.0,2.0,2.34,3.0,6.0,16.0,69.8,79.0,5.6,0
+Sub-County,Surte,reporting_to_test_pre_dec2,249,0.0,0.0,1.0,1.31,2.0,3.0,7.0,88.8,94.8,0.0,0
+Sub-County,Surte,reporting_to_test_post_dec2,142,0.0,2.0,3.0,4.15,6.0,9.0,16.0,36.6,51.4,15.5,0
+Sub-County,Tesasa,onset_to_reporting_cs,99,0.0,1.5,4.0,4.29,6.0,9.0,21.0,36.4,48.5,12.1,0
+Sub-County,Tesasa,reporting_to_test_all,373,0.0,0.0,1.0,1.07,2.0,2.0,4.0,96.5,98.9,0.0,0
+Sub-County,Tesasa,reporting_to_test_pre_dec2,249,0.0,0.0,1.0,1.02,2.0,2.0,3.0,98.4,100.0,0.0,0
+Sub-County,Tesasa,reporting_to_test_post_dec2,124,0.0,0.0,1.0,1.17,2.0,2.0,4.0,92.7,96.8,0.0,0
+Contact Status (Post-Dec 2),Traced contact,onset_to_reporting_cs,120,0.0,0.0,0.0,4.62,6.25,15.1,38.0,65.8,66.7,21.7,0
+Contact Status (Post-Dec 2),Listed contact (not traced),onset_to_reporting_cs,151,0.0,3.0,5.0,6.57,9.0,13.0,31.0,21.2,33.1,31.1,0
+Contact Status (Post-Dec 2),Unlinked case,onset_to_reporting_cs,158,0.0,2.0,6.0,7.87,12.0,17.0,35.0,26.6,33.5,41.1,0
+Contact Tracing,All linked traced contacts,index_reporting_to_traced,1457,-32.0,1.0,1.0,0.89,2.0,3.0,30.0,81.1,91.7,3.5,198
+Contact Tracing,Clean non-negative (>=0d),index_reporting_to_traced,1259,0.0,1.0,2.0,2.27,2.0,3.0,30.0,78.1,90.4,4.1,0
+Contact Tracing,Secondary cases traced,secondary_onset_minus_traced,132,-24.0,-1.0,2.0,2.11,6.0,10.0,26.0,57.6,63.6,17.4,34

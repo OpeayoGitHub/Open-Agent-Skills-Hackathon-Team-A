@@ -1,0 +1,7 @@
+sub_county,population,alerts_total,alerts_per_100k_yr,investigated,alert_investigation_pct,alerts_validated,validation_of_investigated_pct,linelist_validated,validated_to_linelist_gap,validated_to_linelist_pct,tested,testing_completeness_pct,confirmed,suspected_untested,not_a_case,discarded_per_100k_yr,test_positivity_pct,attack_rate_conf_susp_per_100k,contact_settled_n,contact_reached_settled_pct
+Bartebar,68100,1219,3335.7,965,79.2,282,29.2,236,46,83.7,226,95.8,74,10,152,415.9,32.7,123.3,361,70.9
+Lova,87900,1515,3211.9,1285,84.8,386,30.0,347,39,89.9,342,98.6,108,5,234,496.1,31.6,128.6,417,72.9
+Selteli,35000,1196,6367.9,844,70.6,257,30.5,192,65,74.7,186,96.9,75,6,111,591.0,40.3,231.4,214,71.0
+Surte,56400,1597,5276.7,1174,73.5,598,50.9,533,65,89.1,434,81.4,305,99,129,426.2,70.3,716.3,997,72.7
+Tesasa,102600,1699,3085.9,1699,100.0,442,26.0,409,33,92.5,404,98.8,112,5,292,530.4,27.7,114.0,228,71.1
+District Total,350000,7226,3847.4,5967,82.6,1965,32.9,1717,248,87.4,1592,92.7,674,125,918,488.8,42.3,228.3,2217,72.1

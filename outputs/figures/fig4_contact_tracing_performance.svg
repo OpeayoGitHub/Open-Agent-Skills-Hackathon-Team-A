@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560">
+<rect width="1080" height="560" fill="#FFFFFF"/>
+<text x="35.0" y="34.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#1B365D" text-anchor="start">Contact Tracing Outcomes Following Intervention Launch (Dec 2, 2026 - Jan 8, 2027)</text>
+<text x="35.0" y="55.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" fill="#6C757D" text-anchor="start">Contacts linked to index cases reported &gt;= Dec 2 (n=2,652) | ~26-28% lost to follow-up uniformly across all sub-counties</text>
+<rect x="35.0" y="74.0" width="13.0" height="13.0" fill="#009E73" stroke="none" stroke-width="1" rx="2"/>
+<text x="54.0" y="85.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" fill="#212529" text-anchor="start">Traced &amp; Under Follow-up</text>
+<rect x="280.0" y="74.0" width="13.0" height="13.0" fill="#0072B2" stroke="none" stroke-width="1" rx="2"/>
+<text x="299.0" y="85.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" fill="#212529" text-anchor="start">Became Notified Case</text>
+<rect x="525.0" y="74.0" width="13.0" height="13.0" fill="#D55E00" stroke="none" stroke-width="1" rx="2"/>
+<text x="544.0" y="85.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" fill="#212529" text-anchor="start">Lost to Follow-up</text>
+<rect x="770.0" y="74.0" width="13.0" height="13.0" fill="#ADB5BD" stroke="none" stroke-width="1" rx="2"/>
+<text x="789.0" y="85.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" fill="#212529" text-anchor="start">Unknown / Not Yet Reached</text>
+<text x="35.0" y="111.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1B365D" text-anchor="start">A. Weekly Named Contacts &amp; Status (by Index Reporting Week)</text>
+<line x1="75.0" y1="455.0" x2="590.0" y2="455.0" stroke="#495057" stroke-width="1"/>
+<text x="67.0" y="459.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#6C757D" text-anchor="end">0</text>
+<line x1="75.0" y1="404.2" x2="590.0" y2="404.2" stroke="#E9ECEF" stroke-width="1"/>
+<text x="67.0" y="408.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#6C757D" text-anchor="end">100</text>
+<line x1="75.0" y1="353.5" x2="590.0" y2="353.5" stroke="#E9ECEF" stroke-width="1"/>
+<text x="67.0" y="357.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#6C757D" text-anchor="end">200</text>
+<line x1="75.0" y1="302.7" x2="590.0" y2="302.7" stroke="#E9ECEF" stroke-width="1"/>
+<text x="67.0" y="306.7" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#6C757D" text-anchor="end">300</text>
+<line x1="75.0" y1="251.9" x2="590.0" y2="251.9" stroke="#E9ECEF" stroke-width="1"/>
+<text x="67.0" y="255.9" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#6C757D" text-anchor="end">400</text>
+<line x1="75.0" y1="201.2" x2="590.0" y2="201.2" stroke="#E9ECEF" stroke-width="1"/>
+<text x="67.0" y="205.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#6C757D" text-anchor="end">500</text>
+<line x1="75.0" y1="150.4" x2="590.0" y2="150.4" stroke="#E9ECEF" stroke-width="1"/>
+<text x="67.0" y="154.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#6C757D" text-anchor="end">600</text>
+<rect x="94.9" y="381.9" width="46.0" height="73.1" fill="#009E73" stroke="none" stroke-width="1"/>
+<text x="117.9" y="422.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">144</text>
+<rect x="94.9" y="344.3" width="46.0" height="37.6" fill="#0072B2" stroke="none" stroke-width="1"/>
+<text x="117.9" y="367.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">74</text>
+<rect x="94.9" y="321.5" width="46.0" height="22.8" fill="#D55E00" stroke="none" stroke-width="1"/>
+<rect x="94.9" y="321.0" width="46.0" height="0.5" fill="#ADB5BD" stroke="none" stroke-width="1"/>
+<text x="117.9" y="315.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#212529" text-anchor="middle">264</text>
+<text x="117.9" y="473.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#212529" text-anchor="middle">11-30</text>
+<rect x="180.7" y="341.3" width="46.0" height="113.7" fill="#009E73" stroke="none" stroke-width="1"/>
+<text x="203.7" y="402.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">224</text>
+<rect x="180.7" y="308.8" width="46.0" height="32.5" fill="#0072B2" stroke="none" stroke-width="1"/>
+<text x="203.7" y="329.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">64</text>
+<rect x="180.7" y="249.9" width="46.0" height="58.9" fill="#D55E00" stroke="none" stroke-width="1"/>
+<text x="203.7" y="283.3" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">116</text>
+<rect x="180.7" y="247.4" width="46.0" height="2.5" fill="#ADB5BD" stroke="none" stroke-width="1"/>
+<text x="203.7" y="241.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#212529" text-anchor="middle">409</text>
+<text x="203.7" y="473.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#212529" text-anchor="middle">12-07</text>
+<rect x="266.6" y="308.3" width="46.0" height="146.7" fill="#009E73" stroke="none" stroke-width="1"/>
+<text x="289.6" y="385.6" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">289</text>
+<rect x="266.6" y="261.6" width="46.0" height="46.7" fill="#0072B2" stroke="none" stroke-width="1"/>
+<text x="289.6" y="288.9" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">92</text>
+<rect x="266.6" y="208.8" width="46.0" height="52.8" fill="#D55E00" stroke="none" stroke-width="1"/>
+<text x="289.6" y="239.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">104</text>
+<rect x="266.6" y="207.2" width="46.0" height="1.5" fill="#ADB5BD" stroke="none" stroke-width="1"/>
+<text x="289.6" y="201.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#212529" text-anchor="middle">488</text>
+<text x="289.6" y="473.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#212529" text-anchor="middle">12-14</text>
+<rect x="352.4" y="315.9" width="46.0" height="139.1" fill="#009E73" stroke="none" stroke-width="1"/>
+<text x="375.4" y="389.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">274</text>
+<rect x="352.4" y="291.5" width="46.0" height="24.4" fill="#0072B2" stroke="none" stroke-width="1"/>
+<rect x="352.4" y="216.4" width="46.0" height="75.1" fill="#D55E00" stroke="none" stroke-width="1"/>
+<text x="375.4" y="258.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">148</text>
+<rect x="352.4" y="213.8" width="46.0" height="2.5" fill="#ADB5BD" stroke="none" stroke-width="1"/>
+<text x="375.4" y="207.8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#212529" text-anchor="middle">475</text>
+<text x="375.4" y="473.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#212529" text-anchor="middle">12-21</text>
+<rect x="438.2" y="270.2" width="46.0" height="184.8" fill="#009E73" stroke="none" stroke-width="1"/>
+<text x="461.2" y="366.6" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">364</text>
+<rect x="438.2" y="257.0" width="46.0" height="13.2" fill="#0072B2" stroke="none" stroke-width="1"/>
+<rect x="438.2" y="169.2" width="46.0" height="87.8" fill="#D55E00" stroke="none" stroke-width="1"/>
+<text x="461.2" y="217.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">173</text>
+<rect x="438.2" y="160.0" width="46.0" height="9.1" fill="#ADB5BD" stroke="none" stroke-width="1"/>
+<text x="461.2" y="154.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#212529" text-anchor="middle">581</text>
+<text x="461.2" y="473.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#212529" text-anchor="middle">12-28</text>
+<rect x="524.1" y="344.8" width="46.0" height="110.2" fill="#009E73" stroke="none" stroke-width="1"/>
+<text x="547.1" y="403.9" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">217</text>
+<rect x="524.1" y="341.3" width="46.0" height="3.6" fill="#0072B2" stroke="none" stroke-width="1"/>
+<rect x="524.1" y="280.9" width="46.0" height="60.4" fill="#D55E00" stroke="none" stroke-width="1"/>
+<text x="547.1" y="315.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">119</text>
+<rect x="524.1" y="234.2" width="46.0" height="46.7" fill="#ADB5BD" stroke="none" stroke-width="1"/>
+<text x="547.1" y="261.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">92</text>
+<text x="547.1" y="228.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#212529" text-anchor="middle">435</text>
+<text x="547.1" y="473.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#212529" text-anchor="middle">01-04*</text>
+<text x="332.5" y="493.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" font-weight="normal" fill="#6C757D" text-anchor="middle">*Week 01-04 (5 days) shows 21.1% pending &#x27;unknown&#x27; due to right-censoring at Jan 8</text>
+<text x="650.0" y="111.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1B365D" text-anchor="start">B. Outcome Share by Sub-County (Settled: Dec 2 - Jan 3)</text>
+<line x1="665.0" y1="455.0" x2="1045.0" y2="455.0" stroke="#495057" stroke-width="1"/>
+<text x="657.0" y="459.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#6C757D" text-anchor="end">0%</text>
+<line x1="665.0" y1="389.0" x2="1045.0" y2="389.0" stroke="#E9ECEF" stroke-width="1"/>
+<text x="657.0" y="393.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#6C757D" text-anchor="end">20%</text>
+<line x1="665.0" y1="323.0" x2="1045.0" y2="323.0" stroke="#E9ECEF" stroke-width="1"/>
+<text x="657.0" y="327.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#6C757D" text-anchor="end">40%</text>
+<line x1="665.0" y1="257.0" x2="1045.0" y2="257.0" stroke="#E9ECEF" stroke-width="1"/>
+<text x="657.0" y="261.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#6C757D" text-anchor="end">60%</text>
+<line x1="665.0" y1="191.0" x2="1045.0" y2="191.0" stroke="#E9ECEF" stroke-width="1"/>
+<text x="657.0" y="195.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#6C757D" text-anchor="end">80%</text>
+<line x1="665.0" y1="125.0" x2="1045.0" y2="125.0" stroke="#E9ECEF" stroke-width="1"/>
+<text x="657.0" y="129.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#6C757D" text-anchor="end">100%</text>
+<rect x="681.0" y="271.3" width="44.0" height="183.7" fill="#009E73" stroke="none" stroke-width="1"/>
+<text x="703.0" y="367.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">56%</text>
+<rect x="681.0" y="221.0" width="44.0" height="50.3" fill="#0072B2" stroke="none" stroke-width="1"/>
+<text x="703.0" y="250.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">15%</text>
+<rect x="681.0" y="132.3" width="44.0" height="88.7" fill="#D55E00" stroke="none" stroke-width="1"/>
+<text x="703.0" y="180.6" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">27%</text>
+<rect x="681.0" y="125.0" width="44.0" height="7.3" fill="#ADB5BD" stroke="none" stroke-width="1"/>
+<text x="703.0" y="473.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" fill="#212529" text-anchor="middle">Bartebar</text>
+<text x="703.0" y="489.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#6C757D" text-anchor="middle">n=361</text>
+<rect x="757.0" y="259.5" width="44.0" height="195.5" fill="#009E73" stroke="none" stroke-width="1"/>
+<text x="779.0" y="361.3" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">59%</text>
+<rect x="757.0" y="214.4" width="44.0" height="45.1" fill="#0072B2" stroke="none" stroke-width="1"/>
+<text x="779.0" y="241.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">14%</text>
+<rect x="757.0" y="125.8" width="44.0" height="88.6" fill="#D55E00" stroke="none" stroke-width="1"/>
+<text x="779.0" y="174.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">27%</text>
+<rect x="757.0" y="125.0" width="44.0" height="0.8" fill="#ADB5BD" stroke="none" stroke-width="1"/>
+<text x="779.0" y="473.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" fill="#212529" text-anchor="middle">Lova</text>
+<text x="779.0" y="489.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#6C757D" text-anchor="middle">n=417</text>
+<rect x="833.0" y="270.0" width="44.0" height="185.0" fill="#009E73" stroke="none" stroke-width="1"/>
+<text x="855.0" y="366.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">56%</text>
+<rect x="833.0" y="220.6" width="44.0" height="49.3" fill="#0072B2" stroke="none" stroke-width="1"/>
+<text x="855.0" y="249.3" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">15%</text>
+<rect x="833.0" y="129.6" width="44.0" height="91.0" fill="#D55E00" stroke="none" stroke-width="1"/>
+<text x="855.0" y="179.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">28%</text>
+<rect x="833.0" y="125.0" width="44.0" height="4.6" fill="#ADB5BD" stroke="none" stroke-width="1"/>
+<text x="855.0" y="473.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" fill="#212529" text-anchor="middle">Selteli</text>
+<text x="855.0" y="489.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#6C757D" text-anchor="middle">n=214</text>
+<rect x="909.0" y="256.7" width="44.0" height="198.3" fill="#009E73" stroke="none" stroke-width="1"/>
+<text x="931.0" y="359.9" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">60%</text>
+<rect x="909.0" y="215.0" width="44.0" height="41.7" fill="#0072B2" stroke="none" stroke-width="1"/>
+<text x="931.0" y="239.9" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">13%</text>
+<rect x="909.0" y="130.6" width="44.0" height="84.4" fill="#D55E00" stroke="none" stroke-width="1"/>
+<text x="931.0" y="176.8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">26%</text>
+<rect x="909.0" y="125.0" width="44.0" height="5.6" fill="#ADB5BD" stroke="none" stroke-width="1"/>
+<text x="931.0" y="473.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" fill="#212529" text-anchor="middle">Surte</text>
+<text x="931.0" y="489.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#6C757D" text-anchor="middle">n=997</text>
+<rect x="985.0" y="269.7" width="44.0" height="185.3" fill="#009E73" stroke="none" stroke-width="1"/>
+<text x="1007.0" y="366.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">56%</text>
+<rect x="985.0" y="220.5" width="44.0" height="49.2" fill="#0072B2" stroke="none" stroke-width="1"/>
+<text x="1007.0" y="249.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">15%</text>
+<rect x="985.0" y="129.3" width="44.0" height="91.2" fill="#D55E00" stroke="none" stroke-width="1"/>
+<text x="1007.0" y="178.9" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">28%</text>
+<rect x="985.0" y="125.0" width="44.0" height="4.3" fill="#ADB5BD" stroke="none" stroke-width="1"/>
+<text x="1007.0" y="473.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" fill="#212529" text-anchor="middle">Tesasa</text>
+<text x="1007.0" y="489.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#6C757D" text-anchor="middle">n=228</text>
+<text x="35.0" y="536.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#6C757D" text-anchor="start">Note: Settled cohort excludes index cases reported Jan 4-8 to avoid conflating active pending tracing with tracing failure.</text>
+</svg>

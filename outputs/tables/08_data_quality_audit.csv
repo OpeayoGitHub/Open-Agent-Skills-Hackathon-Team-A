@@ -1,0 +1,15 @@
+sheet,issue,count,denominator,pct
+Linelist,"Duplicate rows in processed file (32 exact same ID, 9 exact blank ID, 43 near-dup blank ID)",84,1801,4.7
+Linelist,Missing alert ID (after deduplication),162,1717,9.4
+Linelist,Missing case_name (breaks deterministic name linkage to Contacts/Serosurvey),176,1717,10.3
+Linelist,Missing date_onset,164,1717,9.6
+Linelist,Missing date_reporting,150,1717,8.7
+Linelist,Has date_outcome populated but outcome field is blank,131,1717,7.6
+Linelist,Has outcome populated but date_outcome is blank,153,1717,8.9
+Linelist,Has hospital recorded but date_admission is blank,60,662,9.1
+Linelist,"Date logic violations (onset>rep, rep>test, onset>adm, onset>outcome)",0,1717,0.0
+Alerts vs Linelist,"Validated alerts in Alerts tally absent from deduplicated Linelist (1,965 vs 1,717)",248,1965,12.6
+Contacts,Naming case ('from') unmatched in Linelist due to blank case_name in Linelist,75,720,10.4
+Contacts,date_traced earlier than naming case date_reporting (anomalous negative delay),198,1457,13.6
+Contacts,date_traced earlier than date_first_contact,109,1721,6.3
+Serosurvey,Confirmed cases sampled <14d after symptom onset (47/48 false-negative due to seroconversion lag),48,73,65.8
