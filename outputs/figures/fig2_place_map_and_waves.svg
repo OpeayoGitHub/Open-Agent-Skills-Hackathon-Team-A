@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 680" width="1080" height="680">
+  <title>Geographic Distribution and Sub-County Epidemic Waves — Ante District</title>
+  <style>
+    text { font-family: 'Segoe UI', Arial, Helvetica, sans-serif; fill: #1f2937; }
+    .title { font-size: 18px; font-weight: 700; }
+    .subtitle { font-size: 12px; fill: #4b5563; }
+    .panel-title { font-size: 14px; font-weight: 700; }
+    .axis-label { font-size: 11px; fill: #374151; font-weight: 600; }
+    .tick { font-size: 10px; fill: #4b5563; }
+    .annot { font-size: 10px; fill: #374151; }
+    .val-label { font-size: 10px; font-weight: 600; fill: #111827; }
+    .footnote { font-size: 10px; fill: #6b7280; }
+  </style>
+  <rect width="1080" height="680" fill="#ffffff"/>
+  <text x="28" y="34" class="title">Geographic Distribution &amp; Spatial Spread — Ante District Sub-Counties</text>
+  <text x="28" y="53" class="subtitle">Cumulative attack rate per 10,000 residents (left) and sub-county onset curves ordered by date of first case (right)</text>
+  <text x="32" y="80" class="panel-title">A. Cumulative Attack Rate (Confirmed + Suspected / 10,000)</text>
+  <rect x="32" y="92" width="500" height="500" fill="#f8fafc" stroke="#e2e8f0" rx="6"/>
+  <path d="M 162.8,474.7 L 165.0,471.3 L 163.5,468.1 L 161.4,465.2 L 159.0,461.7 L 160.1,457.6 L 156.8,455.8 L 153.2,454.5 L 151.4,452.2 L 151.0,451.8 L 149.5,449.5 L 149.1,448.9 L 145.5,449.0 L 142.4,447.2 L 140.7,443.7 L 140.3,439.9 L 138.7,439.2 L 136.8,438.5 L 132.9,438.2 L 129.4,436.1 L 128.8,435.2 L 127.2,432.7 L 127.6,428.8 L 128.7,424.9 L 124.8,425.1 L 122.1,422.5 L 120.2,419.3 L 116.9,417.7 L 119.1,414.6 L 119.6,410.8 L 120.5,409.4 L 121.6,407.6 L 122.2,404.9 L 122.5,403.9 L 123.7,404.0 L 126.4,404.3 L 130.4,403.8 L 133.4,401.1 L 136.1,398.1 L 135.0,397.1 L 132.8,395.0 L 129.4,392.1 L 130.8,387.8 L 130.8,383.2 L 135.8,383.7 L 139.4,380.1 L 139.4,380.0 L 141.5,375.8 L 140.8,371.1 L 140.6,367.2 L 138.9,363.8 L 140.4,360.3 L 141.9,356.8 L 139.7,354.0 L 137.0,351.6 L 133.8,349.5 L 133.0,345.7 L 131.5,342.5 L 131.4,341.7 L 130.9,339.1 L 127.4,337.5 L 126.8,333.6 L 123.6,332.2 L 120.5,330.6 L 119.6,327.0 L 116.9,324.5 L 120.8,322.5 L 123.7,319.4 L 121.2,315.1 L 123.5,310.8 L 126.7,308.5 L 129.4,305.7 L 133.7,306.9 L 136.9,303.7 L 140.2,302.9 L 140.7,302.7 L 144.1,300.9 L 148.3,299.6 L 149.2,297.1 L 161.9,309.8 L 165.8,310.2 L 172.6,303.5 L 182.2,298.1 L 188.6,311.1 L 188.3,316.6 L 192.7,322.6 L 203.5,322.6 L 209.4,335.7 L 209.6,335.7 L 225.2,344.8 L 227.8,341.9 L 227.9,341.8 L 227.9,341.8 L 233.0,341.0 L 240.6,342.0 L 242.4,343.2 L 246.1,340.6 L 250.2,340.1 L 252.2,342.1 L 267.4,336.7 L 266.6,341.9 L 269.4,351.8 L 264.3,355.9 L 263.3,357.1 L 264.1,362.4 L 260.7,365.8 L 265.7,380.4 L 266.3,381.0 L 259.4,387.9 L 259.8,398.1 L 268.7,409.1 L 276.5,403.0 L 278.1,402.5 L 285.2,408.8 L 294.8,413.4 L 299.8,403.5 L 302.6,401.6 L 312.1,427.5 L 309.3,436.5 L 307.3,437.4 L 305.7,439.8 L 305.0,440.1 L 303.0,440.8 L 300.0,440.1 L 297.0,439.7 L 293.6,439.8 L 291.6,442.6 L 290.1,439.6 L 288.3,436.8 L 285.0,437.0 L 281.8,436.3 L 280.0,434.1 L 277.6,432.7 L 277.0,429.7 L 274.7,427.8 L 271.8,427.6 L 268.8,427.2 L 267.7,424.2 L 265.1,422.5 L 261.0,422.5 L 259.8,422.5 L 259.6,422.7 L 256.2,426.5 L 253.3,430.9 L 254.0,436.1 L 249.7,437.8 L 247.0,441.4 L 244.9,442.6 L 244.3,443.0 L 243.1,443.8 L 240.9,447.9 L 240.8,453.3 L 244.9,456.9 L 244.5,461.7 L 244.4,462.2 L 240.4,465.7 L 241.8,470.7 L 246.3,473.2 L 245.8,478.0 L 245.6,482.7 L 240.8,482.6 L 237.1,485.8 L 232.8,484.7 L 228.4,483.8 L 227.4,483.7 L 223.2,483.5 L 221.9,485.6 L 220.4,487.9 L 220.7,493.2 L 216.2,496.0 L 212.2,497.0 L 210.1,497.9 L 208.3,498.7 L 204.1,497.0 L 200.1,499.2 L 195.9,501.0 L 191.8,498.9 L 188.1,496.9 L 186.4,496.6 L 184.0,496.1 L 183.9,492.3 L 182.3,488.8 L 178.9,486.5 L 178.6,482.3 L 175.2,481.1 L 171.8,479.7 L 167.9,480.4 L 165.4,478.9 L 164.5,478.3 L 162.8,474.7 Z" fill="#991b1b" stroke="#1f2937" stroke-width="1.4" opacity="0.92"/>
+  <text x="196.8" y="399.0" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Surte</text>
+  <text x="196.8" y="414.0" text-anchor="middle" font-size="11" font-weight="600" fill="#ffffff">71.6 / 10k</text>
+  <text x="196.8" y="427.0" text-anchor="middle" font-size="10" fill="#ffffff">(305C + 99S)</text>
+  <path d="M 165.8,310.2 L 161.9,309.8 L 149.2,297.1 L 149.8,295.5 L 150.5,292.1 L 150.7,291.1 L 148.8,287.1 L 152.3,284.6 L 154.6,280.9 L 153.0,276.5 L 148.4,275.1 L 147.8,270.9 L 147.6,267.7 L 147.5,266.6 L 149.0,262.2 L 153.2,260.4 L 154.3,258.8 L 156.1,256.4 L 154.0,252.0 L 153.8,247.9 L 151.8,244.3 L 149.4,240.9 L 149.0,238.2 L 148.8,236.8 L 152.8,235.0 L 156.0,231.9 L 155.5,227.9 L 155.4,227.4 L 157.3,223.2 L 160.0,223.6 L 162.2,222.0 L 163.8,219.9 L 165.3,217.8 L 165.0,216.7 L 164.7,215.2 L 163.4,212.8 L 164.0,210.1 L 165.9,208.1 L 167.8,206.6 L 168.5,204.7 L 168.6,204.3 L 171.2,204.9 L 173.3,203.4 L 174.3,201.1 L 176.7,200.6 L 177.4,198.4 L 179.1,196.8 L 181.5,195.7 L 182.6,193.2 L 185.1,191.7 L 185.6,192.0 L 187.7,192.9 L 190.1,192.5 L 192.3,193.8 L 194.6,195.0 L 196.4,194.3 L 197.0,194.0 L 198.6,192.0 L 200.0,190.0 L 202.3,189.1 L 204.8,188.8 L 204.4,186.2 L 205.8,184.0 L 206.6,181.4 L 209.0,180.3 L 211.7,181.5 L 214.1,179.8 L 215.1,177.0 L 218.0,176.4 L 220.1,175.9 L 225.1,191.2 L 225.8,191.8 L 239.3,191.4 L 243.2,193.9 L 258.6,190.4 L 258.7,191.5 L 267.3,205.0 L 266.2,207.1 L 266.7,210.1 L 272.2,216.3 L 276.2,217.0 L 285.4,227.4 L 281.4,231.6 L 282.7,241.9 L 296.5,241.9 L 296.0,248.5 L 299.2,249.5 L 301.7,252.6 L 310.6,254.5 L 309.9,256.7 L 300.7,262.6 L 299.2,262.7 L 297.5,263.5 L 297.2,263.4 L 283.8,274.3 L 283.7,274.2 L 268.3,280.0 L 263.9,278.3 L 260.7,283.3 L 248.8,286.3 L 252.5,298.6 L 251.3,303.0 L 244.4,308.3 L 244.2,314.6 L 245.9,318.3 L 252.1,321.9 L 255.6,325.1 L 250.2,340.1 L 246.1,340.6 L 242.4,343.2 L 240.6,342.0 L 237.5,335.6 L 233.0,341.0 L 227.9,341.8 L 227.9,341.8 L 227.5,332.2 L 224.8,330.0 L 209.6,335.7 L 209.4,335.7 L 203.5,322.6 L 192.7,322.6 L 188.3,316.6 L 188.6,311.1 L 182.2,298.1 L 172.6,303.5 L 165.8,310.2 Z" fill="#f97316" stroke="#1f2937" stroke-width="1.4" opacity="0.92"/>
+  <text x="207.5" y="242.5" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Lova</text>
+  <text x="207.5" y="257.5" text-anchor="middle" font-size="11" font-weight="600" fill="#111827">12.9 / 10k</text>
+  <text x="207.5" y="270.5" text-anchor="middle" font-size="10" fill="#111827">(108C + 5S)</text>
+  <path d="M 268.7,409.1 L 259.8,398.1 L 259.4,387.9 L 266.3,381.0 L 265.7,380.4 L 260.7,365.8 L 264.1,362.4 L 263.3,357.1 L 264.3,355.9 L 269.4,351.8 L 266.6,341.9 L 267.4,336.7 L 252.2,342.1 L 250.2,340.1 L 255.6,325.1 L 252.1,321.9 L 245.9,318.3 L 244.2,314.6 L 244.4,308.3 L 251.3,303.0 L 252.5,298.6 L 248.8,286.3 L 260.7,283.3 L 263.9,278.3 L 268.3,280.0 L 283.7,274.2 L 283.8,274.3 L 297.2,263.4 L 297.5,263.5 L 299.2,262.7 L 300.7,262.6 L 309.9,256.7 L 310.6,254.5 L 316.6,248.9 L 321.6,253.6 L 321.7,257.9 L 325.3,263.2 L 326.9,269.1 L 335.8,268.1 L 339.2,270.6 L 340.1,279.9 L 332.5,285.8 L 342.9,299.4 L 345.2,299.1 L 346.0,299.6 L 357.7,296.7 L 363.3,307.0 L 362.8,311.5 L 362.7,311.7 L 357.1,313.3 L 357.5,314.3 L 359.3,318.8 L 357.1,324.3 L 354.9,328.3 L 352.9,332.4 L 352.8,337.1 L 354.9,341.3 L 354.9,341.9 L 355.0,345.7 L 354.8,350.1 L 354.8,354.8 L 352.9,356.9 L 351.7,358.2 L 352.8,360.3 L 352.3,362.6 L 353.6,364.5 L 355.0,366.2 L 355.3,368.9 L 353.3,370.6 L 353.2,373.3 L 355.4,374.8 L 355.5,377.2 L 355.9,378.6 L 356.2,379.4 L 356.5,381.9 L 355.5,384.1 L 353.2,385.6 L 350.5,385.5 L 349.7,387.9 L 348.6,390.3 L 347.2,392.2 L 345.4,393.7 L 343.9,394.6 L 343.4,395.0 L 342.3,397.1 L 339.4,396.7 L 337.6,398.9 L 337.3,399.9 L 336.9,401.4 L 335.4,403.4 L 335.5,403.5 L 338.0,404.9 L 337.9,407.8 L 337.1,410.2 L 337.0,411.1 L 336.8,412.8 L 337.3,415.6 L 336.0,418.2 L 339.1,418.5 L 340.4,421.5 L 338.8,424.0 L 336.1,425.2 L 333.6,426.7 L 332.2,429.2 L 329.5,430.3 L 326.7,431.1 L 323.6,431.5 L 321.0,429.8 L 317.7,430.4 L 316.5,433.5 L 313.6,433.0 L 310.6,433.0 L 310.1,436.1 L 309.3,436.5 L 312.1,427.5 L 302.6,401.6 L 299.8,403.5 L 294.8,413.4 L 285.2,408.8 L 278.1,402.5 L 276.5,403.0 L 268.7,409.1 Z M 237.5,335.6 L 240.6,342.0 L 233.0,341.0 L 237.5,335.6 Z M 224.8,330.0 L 227.5,332.2 L 227.9,341.8 L 227.8,341.9 L 225.2,344.8 L 209.6,335.7 L 224.8,330.0 Z M 395.4,315.6 L 390.7,313.7 L 389.3,308.7 L 385.4,305.1 L 382.7,306.1 L 383.7,301.2 L 387.7,298.8 L 394.3,297.8 L 401.1,288.2 L 402.5,288.6 L 421.8,280.0 L 426.1,282.9 L 420.9,307.6 L 421.5,313.6 L 419.1,315.7 L 413.8,317.1 L 411.4,319.6 L 410.0,321.1 L 405.2,318.6 L 400.4,316.3 L 395.4,315.6 Z" fill="#fde68a" stroke="#1f2937" stroke-width="1.4" opacity="0.92"/>
+  <text x="323.8" y="340.8" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Tesasa</text>
+  <text x="323.8" y="355.8" text-anchor="middle" font-size="11" font-weight="600" fill="#111827">11.4 / 10k</text>
+  <text x="323.8" y="368.8" text-anchor="middle" font-size="10" fill="#111827">(112C + 5S)</text>
+  <path d="M 266.7,210.1 L 266.2,207.1 L 267.3,205.0 L 258.7,191.5 L 258.6,190.4 L 243.2,193.9 L 239.3,191.4 L 225.8,191.8 L 225.1,191.2 L 220.1,175.9 L 220.8,175.7 L 223.4,177.1 L 224.7,174.6 L 227.3,173.3 L 228.9,170.9 L 230.0,168.2 L 233.2,168.3 L 235.2,165.7 L 235.3,165.1 L 235.6,162.5 L 233.1,160.4 L 233.2,157.6 L 233.8,154.8 L 235.2,152.1 L 235.3,152.0 L 234.9,148.9 L 234.3,147.9 L 233.4,146.3 L 232.4,143.5 L 235.1,141.5 L 238.5,141.5 L 239.2,138.4 L 240.1,135.3 L 242.4,133.6 L 244.2,131.5 L 246.3,129.6 L 249.1,128.9 L 252.1,129.5 L 254.8,128.0 L 256.7,130.5 L 259.9,130.5 L 264.1,130.7 L 264.5,130.8 L 268.3,128.2 L 270.2,132.8 L 275.0,133.9 L 278.6,136.0 L 282.7,135.6 L 284.6,139.7 L 288.8,140.8 L 293.0,138.1 L 297.9,138.7 L 298.0,139.1 L 299.5,143.6 L 304.0,145.8 L 305.7,144.8 L 306.2,144.5 L 308.1,143.3 L 310.4,139.0 L 314.6,141.4 L 319.4,141.2 L 323.6,143.3 L 328.3,143.1 L 331.4,146.4 L 333.9,150.2 L 336.6,145.9 L 337.2,145.7 L 340.6,144.7 L 341.4,144.4 L 346.6,143.5 L 350.5,146.9 L 351.0,147.0 L 355.7,147.0 L 358.0,143.8 L 358.7,142.8 L 360.3,138.5 L 362.2,134.3 L 364.9,134.3 L 367.7,134.4 L 370.8,129.9 L 376.3,129.5 L 379.4,134.1 L 382.1,131.8 L 382.5,134.1 L 380.8,139.6 L 366.8,136.8 L 368.8,147.9 L 364.6,152.9 L 362.6,156.3 L 362.5,158.3 L 354.2,166.7 L 354.1,168.4 L 370.9,178.4 L 362.0,188.1 L 364.0,196.6 L 359.5,206.6 L 357.7,205.8 L 342.5,210.9 L 342.5,212.7 L 337.0,221.0 L 342.2,234.9 L 341.0,234.9 L 322.3,240.4 L 316.1,245.1 L 316.6,248.9 L 310.6,254.5 L 301.7,252.6 L 299.2,249.5 L 296.0,248.5 L 296.5,241.9 L 282.7,241.9 L 281.4,231.6 L 285.4,227.4 L 276.2,217.0 L 272.2,216.3 L 266.7,210.1 Z" fill="#fbbf24" stroke="#1f2937" stroke-width="1.4" opacity="0.92"/>
+  <text x="296.2" y="160.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Bartebar</text>
+  <text x="296.2" y="175.0" text-anchor="middle" font-size="11" font-weight="600" fill="#111827">12.3 / 10k</text>
+  <text x="296.2" y="188.0" text-anchor="middle" font-size="10" fill="#111827">(74C + 10S)</text>
+  <path d="M 342.9,299.4 L 332.5,285.8 L 340.1,279.9 L 339.2,270.6 L 335.8,268.1 L 326.9,269.1 L 325.3,263.2 L 321.7,257.9 L 321.6,253.6 L 316.6,248.9 L 316.1,245.1 L 322.3,240.4 L 341.0,234.9 L 342.2,234.9 L 337.0,221.0 L 342.5,212.7 L 342.5,210.9 L 357.7,205.8 L 359.5,206.6 L 364.0,196.6 L 362.0,188.1 L 370.9,178.4 L 354.1,168.4 L 354.2,166.7 L 362.5,158.3 L 362.6,156.3 L 364.6,152.9 L 368.8,147.9 L 366.8,136.8 L 380.8,139.6 L 382.5,134.1 L 382.1,131.8 L 382.7,131.3 L 387.0,130.9 L 390.1,131.4 L 391.1,131.5 L 393.1,131.2 L 395.2,130.9 L 399.8,130.3 L 404.4,130.6 L 406.6,132.6 L 407.9,133.8 L 409.5,138.3 L 410.2,140.7 L 410.7,142.4 L 413.7,145.5 L 415.0,149.9 L 412.6,153.8 L 415.5,156.5 L 417.1,158.9 L 417.7,159.8 L 418.6,164.1 L 422.8,165.7 L 421.8,169.1 L 420.8,172.4 L 420.7,175.9 L 420.4,179.4 L 420.4,179.7 L 420.3,182.0 L 420.2,183.0 L 420.7,186.5 L 420.7,190.5 L 417.7,193.0 L 418.1,196.0 L 418.2,197.0 L 421.8,198.8 L 422.7,202.3 L 422.9,205.9 L 425.0,209.1 L 427.5,212.0 L 428.6,216.2 L 428.2,216.8 L 425.9,219.5 L 425.5,220.9 L 425.0,222.5 L 422.5,224.3 L 422.0,227.6 L 423.1,228.5 L 424.6,229.7 L 424.1,232.7 L 421.7,234.6 L 421.4,237.8 L 422.8,239.1 L 423.7,240.0 L 423.5,242.7 L 423.8,245.5 L 425.5,247.7 L 426.6,249.8 L 426.8,250.2 L 429.4,251.1 L 431.3,253.0 L 432.4,255.6 L 434.6,257.3 L 434.6,258.4 L 434.5,260.3 L 435.6,263.0 L 438.3,264.1 L 440.4,266.2 L 441.5,268.9 L 440.4,271.6 L 439.9,274.3 L 438.3,276.6 L 438.6,279.0 L 438.7,279.4 L 437.3,281.9 L 437.2,285.0 L 439.5,287.0 L 442.4,287.4 L 445.2,288.4 L 446.7,291.0 L 447.1,294.0 L 445.5,299.2 L 440.3,300.5 L 439.1,305.2 L 436.3,309.1 L 431.8,310.1 L 427.6,312.0 L 422.8,312.5 L 421.5,313.6 L 420.9,307.6 L 426.1,282.9 L 421.8,280.0 L 402.5,288.6 L 401.1,288.2 L 394.3,297.8 L 387.7,298.8 L 383.7,301.2 L 382.7,306.1 L 380.4,306.9 L 375.7,304.4 L 370.2,303.3 L 366.3,307.2 L 362.8,311.5 L 363.3,307.0 L 357.7,296.7 L 346.0,299.6 L 345.2,299.1 L 342.9,299.4 Z" fill="#dc2626" stroke="#1f2937" stroke-width="1.4" opacity="0.92"/>
+  <text x="400.2" y="222.7" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Selteli</text>
+  <text x="400.2" y="237.7" text-anchor="middle" font-size="11" font-weight="600" fill="#ffffff">23.1 / 10k</text>
+  <text x="400.2" y="250.7" text-anchor="middle" font-size="10" fill="#ffffff">(75C + 6S)</text>
+  <circle cx="197.9" cy="399.6" r="4.5" fill="#111827" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="229.6" cy="259.6" r="4.5" fill="#111827" stroke="#ffffff" stroke-width="1.5"/>
+  <rect x="305.0" y="337.9" width="12" height="12" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.8"/>
+  <text x="321.0" y="347.9" font-size="9.5" font-weight="700" fill="#1e3a8a">Tesasa Ref. Hosp</text>
+  <circle cx="310.7" cy="191.3" r="4.5" fill="#111827" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="381.3" cy="221.8" r="4.5" fill="#111827" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="46" y="558" class="annot" font-weight="600">Attack rate / 10k:</text>
+  <rect x="152" y="548" width="16" height="12" fill="#fde68a" stroke="#6b7280" stroke-width="0.6"/>
+  <text x="172" y="558" class="tick">&lt;11.8</text>
+  <rect x="224" y="548" width="16" height="12" fill="#fbbf24" stroke="#6b7280" stroke-width="0.6"/>
+  <text x="244" y="558" class="tick">11.8–12.5</text>
+  <rect x="296" y="548" width="16" height="12" fill="#f97316" stroke="#6b7280" stroke-width="0.6"/>
+  <text x="316" y="558" class="tick">12.5–20</text>
+  <rect x="368" y="548" width="16" height="12" fill="#dc2626" stroke="#6b7280" stroke-width="0.6"/>
+  <text x="388" y="558" class="tick">20–50</text>
+  <rect x="440" y="548" width="16" height="12" fill="#991b1b" stroke="#6b7280" stroke-width="0.6"/>
+  <text x="460" y="558" class="tick">50+</text>
+  <rect x="46" y="569" width="10" height="10" fill="#1d4ed8" stroke="#1f2937" stroke-width="0.8"/><text x="61" y="578" class="tick">Referral hospital (Tesasa, 22 beds)</text>
+  <circle cx="262" cy="574" r="4" fill="#111827"/><text x="271" y="578" class="tick">Local hospital</text>
+  <text x="576" y="80" class="panel-title">B. Weekly onset epidemic curves by sub-county (ordered by 1st onset)</text>
+  <rect x="1017.3" y="92" width="32.7" height="84" fill="#fef3c7" opacity="0.55"/>
+  <line x1="576" y1="176" x2="1050" y2="176" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="576" y1="92" x2="576" y2="176" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="956.6" y1="92" x2="956.6" y2="176" stroke="#b91c1c" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <line x1="576" y1="134.0" x2="1050" y2="134.0" stroke="#e5e7eb" stroke-width="0.8"/>
+  <text x="571" y="137.0" text-anchor="end" class="tick">11</text>
+  <text x="571" y="100" text-anchor="end" class="tick">22</text>
+  <rect x="611.0" y="172.2" width="11.8" height="3.8" fill="#1d4ed8"/>
+  <rect x="627.3" y="172.2" width="11.8" height="3.8" fill="#1d4ed8"/>
+  <rect x="643.7" y="172.2" width="11.8" height="3.8" fill="#1d4ed8"/>
+  <rect x="676.4" y="172.2" width="11.8" height="3.8" fill="#1d4ed8"/>
+  <rect x="692.7" y="172.2" width="11.8" height="3.8" fill="#1d4ed8"/>
+  <rect x="741.7" y="172.2" width="11.8" height="3.8" fill="#1d4ed8"/>
+  <rect x="790.8" y="172.2" width="11.8" height="3.8" fill="#1d4ed8"/>
+  <rect x="807.1" y="172.2" width="11.8" height="3.8" fill="#1d4ed8"/>
+  <rect x="839.8" y="164.5" width="11.8" height="11.5" fill="#1d4ed8"/>
+  <rect x="856.2" y="168.4" width="11.8" height="7.6" fill="#1d4ed8"/>
+  <rect x="872.5" y="149.3" width="11.8" height="26.7" fill="#1d4ed8"/>
+  <rect x="888.8" y="164.5" width="11.8" height="11.5" fill="#1d4ed8"/>
+  <rect x="905.2" y="145.5" width="11.8" height="30.5" fill="#1d4ed8"/>
+  <rect x="921.5" y="160.7" width="11.8" height="15.3" fill="#1d4ed8"/>
+  <rect x="937.9" y="130.2" width="11.8" height="45.8" fill="#1d4ed8"/>
+  <rect x="954.2" y="149.3" width="11.8" height="26.7" fill="#1d4ed8"/>
+  <rect x="970.6" y="141.6" width="11.8" height="34.4" fill="#1d4ed8"/>
+  <rect x="986.9" y="134.0" width="11.8" height="42.0" fill="#1d4ed8"/>
+  <rect x="1003.3" y="114.9" width="11.8" height="61.1" fill="#1d4ed8"/>
+  <rect x="1019.6" y="141.6" width="11.8" height="34.4" fill="#1d4ed8"/>
+  <rect x="1019.6" y="130.2" width="11.8" height="11.5" fill="#f59e0b"/>
+  <rect x="1035.9" y="164.5" width="11.8" height="11.5" fill="#1d4ed8"/>
+  <rect x="1035.9" y="160.7" width="11.8" height="3.8" fill="#f59e0b"/>
+  <text x="582" y="104" class="annot" font-weight="700">Tesasa — 1st onset 2026-07-06 | 117 cases (AR 11.4/10k; y-max=22)</text>
+  <rect x="1017.3" y="194" width="32.7" height="84" fill="#fef3c7" opacity="0.55"/>
+  <line x1="576" y1="278" x2="1050" y2="278" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="576" y1="194" x2="576" y2="278" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="956.6" y1="194" x2="956.6" y2="278" stroke="#b91c1c" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <line x1="576" y1="236.9" x2="1050" y2="236.9" stroke="#e5e7eb" stroke-width="0.8"/>
+  <text x="571" y="239.9" text-anchor="end" class="tick">22</text>
+  <text x="571" y="202" text-anchor="end" class="tick">45</text>
+  <rect x="692.7" y="276.1" width="11.8" height="1.9" fill="#1d4ed8"/>
+  <rect x="725.4" y="276.1" width="11.8" height="1.9" fill="#1d4ed8"/>
+  <rect x="741.7" y="272.4" width="11.8" height="5.6" fill="#1d4ed8"/>
+  <rect x="758.1" y="272.4" width="11.8" height="5.6" fill="#1d4ed8"/>
+  <rect x="774.4" y="272.4" width="11.8" height="5.6" fill="#1d4ed8"/>
+  <rect x="790.8" y="266.8" width="11.8" height="11.2" fill="#1d4ed8"/>
+  <rect x="807.1" y="263.1" width="11.8" height="14.9" fill="#1d4ed8"/>
+  <rect x="823.5" y="268.7" width="11.8" height="9.3" fill="#1d4ed8"/>
+  <rect x="839.8" y="257.5" width="11.8" height="20.5" fill="#1d4ed8"/>
+  <rect x="856.2" y="238.8" width="11.8" height="39.2" fill="#1d4ed8"/>
+  <rect x="872.5" y="253.7" width="11.8" height="24.3" fill="#1d4ed8"/>
+  <rect x="888.8" y="238.8" width="11.8" height="39.2" fill="#1d4ed8"/>
+  <rect x="905.2" y="233.2" width="11.8" height="44.8" fill="#1d4ed8"/>
+  <rect x="921.5" y="244.4" width="11.8" height="33.6" fill="#1d4ed8"/>
+  <rect x="937.9" y="240.7" width="11.8" height="37.3" fill="#1d4ed8"/>
+  <rect x="937.9" y="233.2" width="11.8" height="7.5" fill="#f59e0b"/>
+  <rect x="954.2" y="222.0" width="11.8" height="56.0" fill="#1d4ed8"/>
+  <rect x="954.2" y="208.9" width="11.8" height="13.1" fill="#f59e0b"/>
+  <rect x="970.6" y="227.6" width="11.8" height="50.4" fill="#1d4ed8"/>
+  <rect x="970.6" y="214.5" width="11.8" height="13.1" fill="#f59e0b"/>
+  <rect x="986.9" y="238.8" width="11.8" height="39.2" fill="#1d4ed8"/>
+  <rect x="986.9" y="214.5" width="11.8" height="24.3" fill="#f59e0b"/>
+  <rect x="1003.3" y="235.1" width="11.8" height="42.9" fill="#1d4ed8"/>
+  <rect x="1003.3" y="199.6" width="11.8" height="35.5" fill="#f59e0b"/>
+  <rect x="1019.6" y="255.6" width="11.8" height="22.4" fill="#1d4ed8"/>
+  <rect x="1019.6" y="210.8" width="11.8" height="44.8" fill="#f59e0b"/>
+  <rect x="1035.9" y="255.6" width="11.8" height="22.4" fill="#f59e0b"/>
+  <text x="582" y="206" class="annot" font-weight="700">Surte — 1st onset 2026-08-14 | 404 cases (AR 71.6/10k; y-max=45)</text>
+  <rect x="1017.3" y="296" width="32.7" height="84" fill="#fef3c7" opacity="0.55"/>
+  <line x1="576" y1="380" x2="1050" y2="380" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="576" y1="296" x2="576" y2="380" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="956.6" y1="296" x2="956.6" y2="380" stroke="#b91c1c" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <line x1="576" y1="338.0" x2="1050" y2="338.0" stroke="#e5e7eb" stroke-width="0.8"/>
+  <text x="571" y="341.0" text-anchor="end" class="tick">11</text>
+  <text x="571" y="304" text-anchor="end" class="tick">22</text>
+  <rect x="709.0" y="376.2" width="11.8" height="3.8" fill="#1d4ed8"/>
+  <rect x="807.1" y="376.2" width="11.8" height="3.8" fill="#1d4ed8"/>
+  <rect x="888.8" y="372.4" width="11.8" height="7.6" fill="#1d4ed8"/>
+  <rect x="905.2" y="360.9" width="11.8" height="19.1" fill="#1d4ed8"/>
+  <rect x="921.5" y="360.9" width="11.8" height="19.1" fill="#1d4ed8"/>
+  <rect x="937.9" y="341.8" width="11.8" height="38.2" fill="#1d4ed8"/>
+  <rect x="954.2" y="334.2" width="11.8" height="45.8" fill="#1d4ed8"/>
+  <rect x="970.6" y="318.9" width="11.8" height="61.1" fill="#1d4ed8"/>
+  <rect x="986.9" y="322.7" width="11.8" height="57.3" fill="#1d4ed8"/>
+  <rect x="1003.3" y="322.7" width="11.8" height="57.3" fill="#1d4ed8"/>
+  <rect x="1003.3" y="318.9" width="11.8" height="3.8" fill="#f59e0b"/>
+  <rect x="1019.6" y="345.6" width="11.8" height="34.4" fill="#1d4ed8"/>
+  <rect x="1019.6" y="341.8" width="11.8" height="3.8" fill="#f59e0b"/>
+  <rect x="1035.9" y="357.1" width="11.8" height="22.9" fill="#1d4ed8"/>
+  <rect x="1035.9" y="349.5" width="11.8" height="7.6" fill="#f59e0b"/>
+  <text x="582" y="308" class="annot" font-weight="700">Lova — 1st onset 2026-08-20 | 113 cases (AR 12.9/10k; y-max=22)</text>
+  <rect x="1017.3" y="398" width="32.7" height="84" fill="#fef3c7" opacity="0.55"/>
+  <line x1="576" y1="482" x2="1050" y2="482" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="576" y1="398" x2="576" y2="482" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="956.6" y1="398" x2="956.6" y2="482" stroke="#b91c1c" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <line x1="576" y1="440.0" x2="1050" y2="440.0" stroke="#e5e7eb" stroke-width="0.8"/>
+  <text x="571" y="443.0" text-anchor="end" class="tick">11</text>
+  <text x="571" y="406" text-anchor="end" class="tick">22</text>
+  <rect x="905.2" y="470.5" width="11.8" height="11.5" fill="#1d4ed8"/>
+  <rect x="921.5" y="455.3" width="11.8" height="26.7" fill="#1d4ed8"/>
+  <rect x="937.9" y="459.1" width="11.8" height="22.9" fill="#1d4ed8"/>
+  <rect x="954.2" y="462.9" width="11.8" height="19.1" fill="#1d4ed8"/>
+  <rect x="970.6" y="440.0" width="11.8" height="42.0" fill="#1d4ed8"/>
+  <rect x="986.9" y="451.5" width="11.8" height="30.5" fill="#1d4ed8"/>
+  <rect x="986.9" y="447.6" width="11.8" height="3.8" fill="#f59e0b"/>
+  <rect x="1003.3" y="428.5" width="11.8" height="53.5" fill="#1d4ed8"/>
+  <rect x="1003.3" y="424.7" width="11.8" height="3.8" fill="#f59e0b"/>
+  <rect x="1019.6" y="447.6" width="11.8" height="34.4" fill="#1d4ed8"/>
+  <rect x="1019.6" y="443.8" width="11.8" height="3.8" fill="#f59e0b"/>
+  <rect x="1035.9" y="462.9" width="11.8" height="19.1" fill="#1d4ed8"/>
+  <rect x="1035.9" y="451.5" width="11.8" height="11.5" fill="#f59e0b"/>
+  <text x="582" y="410" class="annot" font-weight="700">Selteli — 1st onset 2026-11-10 | 81 cases (AR 23.1/10k; y-max=22)</text>
+  <rect x="1017.3" y="500" width="32.7" height="84" fill="#fef3c7" opacity="0.55"/>
+  <line x1="576" y1="584" x2="1050" y2="584" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="576" y1="500" x2="576" y2="584" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="956.6" y1="500" x2="956.6" y2="584" stroke="#b91c1c" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <line x1="576" y1="542.0" x2="1050" y2="542.0" stroke="#e5e7eb" stroke-width="0.8"/>
+  <text x="571" y="545.0" text-anchor="end" class="tick">11</text>
+  <text x="571" y="508" text-anchor="end" class="tick">22</text>
+  <text x="584.2" y="598" text-anchor="middle" class="tick">06-22</text>
+  <text x="649.6" y="598" text-anchor="middle" class="tick">07-20</text>
+  <text x="714.9" y="598" text-anchor="middle" class="tick">08-17</text>
+  <text x="780.3" y="598" text-anchor="middle" class="tick">09-14</text>
+  <text x="845.7" y="598" text-anchor="middle" class="tick">10-12</text>
+  <text x="911.1" y="598" text-anchor="middle" class="tick">11-09</text>
+  <rect x="921.5" y="568.7" width="11.8" height="15.3" fill="#1d4ed8"/>
+  <rect x="937.9" y="564.9" width="11.8" height="19.1" fill="#1d4ed8"/>
+  <rect x="954.2" y="549.6" width="11.8" height="34.4" fill="#1d4ed8"/>
+  <rect x="970.6" y="522.9" width="11.8" height="61.1" fill="#1d4ed8"/>
+  <rect x="970.6" y="515.3" width="11.8" height="7.6" fill="#f59e0b"/>
+  <text x="976.4" y="598" text-anchor="middle" class="tick">12-07</text>
+  <rect x="986.9" y="545.8" width="11.8" height="38.2" fill="#1d4ed8"/>
+  <rect x="986.9" y="542.0" width="11.8" height="3.8" fill="#f59e0b"/>
+  <rect x="1003.3" y="511.5" width="11.8" height="72.5" fill="#1d4ed8"/>
+  <rect x="1003.3" y="507.6" width="11.8" height="3.8" fill="#f59e0b"/>
+  <rect x="1019.6" y="561.1" width="11.8" height="22.9" fill="#1d4ed8"/>
+  <rect x="1019.6" y="553.5" width="11.8" height="7.6" fill="#f59e0b"/>
+  <rect x="1035.9" y="576.4" width="11.8" height="7.6" fill="#1d4ed8"/>
+  <rect x="1035.9" y="564.9" width="11.8" height="11.5" fill="#f59e0b"/>
+  <text x="1041.8" y="598" text-anchor="middle" class="tick">01-04</text>
+  <text x="582" y="512" class="annot" font-weight="700">Bartebar — 1st onset 2026-11-17 | 84 cases (AR 12.3/10k; y-max=22)</text>
+  <text x="813" y="622" text-anchor="middle" class="axis-label">ISO Week Start Date (MM-DD; shaded = right-censored final 2 weeks; red line = 2 Dec)</text>
+  <text x="28" y="662" class="footnote">Note: Surte uses a larger y-axis scale (0–45) than other sub-counties (0–22) because it accounts for 50.6% of all district cases (404/799) and 79.2% of untested suspected cases (99/125).</text>
+</svg>

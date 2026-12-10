@@ -1,0 +1,6 @@
+sub_county,population,area_km2,pop_density_per_km2,alerts,investigated,inv_pct,validated,linelist_total,linelist_capture_pct,confirmed,suspected,cs,not_a_case,tested_pct_ll,positivity_pct,ar_confirmed,ar_cs,hosp_confirmed_pct,deaths_confirmed,known_outcomes_confirmed,cfr_confirmed_known_pct,median_onset_to_report_d,median_report_to_test_d,first_onset,last_onset
+Tesasa,102600,648.34,158.3,1699,1699,100.0,442,409,92.5,112,5,117,292,98.8,27.7,10.9,11.4,60.7,56,80,70.0,4,1,2026-07-06,2027-01-06
+Surte,56400,934.01,60.4,1597,1174,73.5,598,533,89.1,305,99,404,129,81.4,70.3,54.1,71.6,69.8,176,262,67.2,5.0,2.0,2026-08-14,2027-01-08
+Lova,87900,676.78,129.9,1515,1285,84.8,386,347,89.9,108,5,113,234,98.6,31.6,12.3,12.9,71.3,53,80,66.2,4.0,1,2026-08-20,2027-01-08
+Selteli,35000,573.92,61.0,1196,844,70.6,257,192,74.7,75,6,81,111,96.9,40.3,21.4,23.1,58.7,31,42,73.8,4,1,2026-11-10,2027-01-07
+Bartebar,68100,485.32,140.3,1219,965,79.2,282,236,83.7,74,10,84,152,95.8,32.7,10.9,12.3,56.8,26,46,56.5,4.5,1.5,2026-11-17,2027-01-08

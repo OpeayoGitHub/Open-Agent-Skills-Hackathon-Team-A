@@ -1,0 +1,5 @@
+age_group,population,pop_share_pct,confirmed,confirmed_plus_suspected,ar_confirmed_per_10k,ar_cs_per_10k,hosp_confirmed_n,hosp_confirmed_pct,deaths_confirmed,resolved_confirmed,cfr_confirmed_known_pct
+0-4,53465,15.3,53,61,9.9,11.4,32,60.4,22,35,62.9
+5-14,101021,28.9,93,108,9.2,10.7,59,63.4,41,64,64.1
+15-64,177601,50.7,442,532,24.9,30.0,295,66.7,238,349,68.2
+65+,17913,5.1,19,21,10.6,11.7,12,63.2,7,13,53.8

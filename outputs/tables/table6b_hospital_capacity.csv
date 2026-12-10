@@ -1,0 +1,6 @@
+hospital,sub_county,type,beds,total_cs_admitted,referrals_from_other_subcounties,missing_admission_date,peak_strict_beds,peak_strict_pct,peak_strict_date,days_over_cap_strict,peak_incl_beds,peak_incl_pct,peak_incl_date,days_over_cap_incl
+Selteli Hospital,Selteli,local,7,35,0,2,13,185.7,2027-01-04,9,15,214.3,2027-01-04,13
+Lova Hospital,Lova,local,10,65,0,3,13,130.0,2026-12-20,18,18,180.0,2027-01-05,27
+Bartebar Hospital,Bartebar,local,8,39,0,4,10,125.0,2026-12-21,6,12,150.0,2026-12-21,22
+Surte Hospital,Surte,local,23,211,0,24,26,113.0,2026-12-31,4,38,165.2,2026-12-31,34
+Tesasa Hospital,Tesasa,referral,22,142,74,15,23,104.5,2026-12-31,2,34,154.5,2027-01-01,21

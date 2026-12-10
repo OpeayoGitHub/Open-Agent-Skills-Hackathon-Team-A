@@ -1,0 +1,10 @@
+metric,n,median,q1,q3,mean,min,max
+onset_to_reporting_cs_all,658,5.0,2,9,6.6,0,38
+onset_to_reporting_cs_pre_dec2,249,6,3,12,8.7,0,38
+onset_to_reporting_cs_post_dec2,409,4,0,7,5.3,0,33
+reporting_to_test_confirmed,619,1,1,2,1.8,0,16
+onset_to_admission_cs,407,4,2,5,3.8,0,10
+onset_to_death_confirmed,283,8,5,10,8.2,1,23
+onset_to_recovery_confirmed,135,17,11,25,20.1,4,67
+admission_to_death_confirmed,225,4,2,7,4.6,0,18
+admission_to_recovery_confirmed,65,12,6,21,14.7,2,48

@@ -1,0 +1,26 @@
+indicator,value
+Raw linelist rows,1801
+Duplicate rows removed (exact + missing-id),84
+Unique linelist records,1717
+Confirmed cases,674
+Suspected cases (untested),125
+Confirmed + Suspected cases,799
+Ruled out (Not a case),918
+Overall test positivity (%),42.3
+District population,350000
+"District confirmed attack rate (per 10,000)",19.3
+"District confirmed+suspected attack rate (per 10,000)",22.8
+Hospitalized confirmed cases (%),444/674 (65.9%)
+Hospitalized C+S cases (%),492/799 (61.6%)
+Confirmed deaths (recorded outcome),342
+Confirmed known-outcome CFR (%),342/510 (67.1%)
+Confirmed naive CFR (%),342/674 (50.7%)
+C+S recorded deaths,371
+C+S known-outcome CFR (%),371/566 (65.5%)
+Total alerts (27 Jun 2026 – 8 Jan 2027),7226
+Alerts investigated (%),5967 (82.6%)
+Alerts validated (% of investigated),1965 (32.9%)
+Contacts listed,3561
+Contacts traced post-Dec 2 (%),53.9
+Contact serosurvey raw seropositivity (%),49/600 (8.2%)
+Contact serosurvey Rogan-Gladen adjusted seroprevalence (%),7.3%

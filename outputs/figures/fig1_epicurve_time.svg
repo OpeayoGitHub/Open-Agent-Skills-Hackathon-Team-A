@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 740" width="1040" height="740">
+  <title>Kentrovirus Outbreak Epidemic Curves — Ante District</title>
+  <style>
+    text { font-family: 'Segoe UI', Arial, Helvetica, sans-serif; fill: #1f2937; }
+    .title { font-size: 18px; font-weight: 700; }
+    .subtitle { font-size: 12px; fill: #4b5563; }
+    .panel-title { font-size: 14px; font-weight: 700; }
+    .axis-label { font-size: 11px; fill: #374151; font-weight: 600; }
+    .tick { font-size: 10px; fill: #4b5563; }
+    .annot { font-size: 10px; fill: #374151; }
+    .val-label { font-size: 10px; font-weight: 600; fill: #111827; }
+    .footnote { font-size: 10px; fill: #6b7280; }
+  </style>
+  <rect width="1040" height="740" fill="#ffffff"/>
+  <text x="28" y="34" class="title">Kentrovirus Outbreak Over Time — Ante District (July 2026 – January 2027)</text>
+  <text x="28" y="53" class="subtitle">Weekly confirmed &amp; suspected cases by symptom onset (top) vs. reporting date &amp; validated alerts (bottom); data through 8 Jan 2027</text>
+  <text x="72" y="86" class="panel-title">A. Weekly cases by symptom onset date (n = 718 confirmed/suspected with onset date; 81 missing onset)</text>
+  <rect x="939.7" y="102" width="64.3" height="240" fill="#fef3c7" opacity="0.65"/>
+  <text x="971.9" y="117" text-anchor="middle" class="annot" fill="#92400e" font-weight="600">Right-censored</text>
+  <text x="971.9" y="129" text-anchor="middle" class="annot" fill="#92400e">(W01: 5 days)</text>
+  <line x1="72" y1="342.0" x2="1004" y2="342.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="64" y="345.5" text-anchor="end" class="tick">0</text>
+  <line x1="72" y1="302.0" x2="1004" y2="302.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="64" y="305.5" text-anchor="end" class="tick">20</text>
+  <line x1="72" y1="262.0" x2="1004" y2="262.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="64" y="265.5" text-anchor="end" class="tick">40</text>
+  <line x1="72" y1="222.0" x2="1004" y2="222.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="64" y="225.5" text-anchor="end" class="tick">60</text>
+  <line x1="72" y1="182.0" x2="1004" y2="182.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="64" y="185.5" text-anchor="end" class="tick">80</text>
+  <line x1="72" y1="142.0" x2="1004" y2="142.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="64" y="145.5" text-anchor="end" class="tick">100</text>
+  <line x1="72" y1="102.0" x2="1004" y2="102.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="64" y="105.5" text-anchor="end" class="tick">120</text>
+  <text x="88.1" y="358" text-anchor="middle" class="tick">06-22</text>
+  <rect x="140.8" y="340.0" width="23.1" height="2.0" fill="#1d4ed8"/>
+  <text x="152.3" y="358" text-anchor="middle" class="tick">07-06</text>
+  <rect x="172.9" y="340.0" width="23.1" height="2.0" fill="#1d4ed8"/>
+  <rect x="205.1" y="340.0" width="23.1" height="2.0" fill="#1d4ed8"/>
+  <text x="216.6" y="358" text-anchor="middle" class="tick">07-20</text>
+  <rect x="269.3" y="340.0" width="23.1" height="2.0" fill="#1d4ed8"/>
+  <text x="280.9" y="358" text-anchor="middle" class="tick">08-03</text>
+  <rect x="301.5" y="338.0" width="23.1" height="4.0" fill="#1d4ed8"/>
+  <rect x="333.6" y="340.0" width="23.1" height="2.0" fill="#1d4ed8"/>
+  <text x="345.2" y="358" text-anchor="middle" class="tick">08-17</text>
+  <rect x="365.7" y="340.0" width="23.1" height="2.0" fill="#1d4ed8"/>
+  <rect x="397.9" y="334.0" width="23.1" height="8.0" fill="#1d4ed8"/>
+  <text x="409.4" y="358" text-anchor="middle" class="tick">08-31</text>
+  <rect x="430.0" y="336.0" width="23.1" height="6.0" fill="#1d4ed8"/>
+  <rect x="462.2" y="336.0" width="23.1" height="6.0" fill="#1d4ed8"/>
+  <text x="473.7" y="358" text-anchor="middle" class="tick">09-14</text>
+  <rect x="494.3" y="328.0" width="23.1" height="14.0" fill="#1d4ed8"/>
+  <rect x="526.4" y="322.0" width="23.1" height="20.0" fill="#1d4ed8"/>
+  <text x="538.0" y="358" text-anchor="middle" class="tick">09-28</text>
+  <rect x="558.6" y="332.0" width="23.1" height="10.0" fill="#1d4ed8"/>
+  <rect x="590.7" y="314.0" width="23.1" height="28.0" fill="#1d4ed8"/>
+  <text x="602.3" y="358" text-anchor="middle" class="tick">10-12</text>
+  <rect x="622.8" y="296.0" width="23.1" height="46.0" fill="#1d4ed8"/>
+  <rect x="655.0" y="302.0" width="23.1" height="40.0" fill="#1d4ed8"/>
+  <text x="666.6" y="358" text-anchor="middle" class="tick">10-26</text>
+  <rect x="687.1" y="290.0" width="23.1" height="52.0" fill="#1d4ed8"/>
+  <rect x="719.3" y="262.0" width="23.1" height="80.0" fill="#1d4ed8"/>
+  <text x="730.8" y="358" text-anchor="middle" class="tick">11-09</text>
+  <rect x="751.4" y="266.0" width="23.1" height="76.0" fill="#1d4ed8"/>
+  <rect x="783.5" y="236.0" width="23.1" height="106.0" fill="#1d4ed8"/>
+  <rect x="783.5" y="228.0" width="23.1" height="8.0" fill="#f59e0b"/>
+  <text x="795.1" y="358" text-anchor="middle" class="tick">11-23</text>
+  <rect x="815.7" y="216.0" width="23.1" height="126.0" fill="#1d4ed8"/>
+  <rect x="815.7" y="202.0" width="23.1" height="14.0" fill="#f59e0b"/>
+  <rect x="847.8" y="184.0" width="23.1" height="158.0" fill="#1d4ed8"/>
+  <rect x="847.8" y="166.0" width="23.1" height="18.0" fill="#f59e0b"/>
+  <text x="859.4" y="358" text-anchor="middle" class="tick">12-07</text>
+  <rect x="879.9" y="212.0" width="23.1" height="130.0" fill="#1d4ed8"/>
+  <rect x="879.9" y="182.0" width="23.1" height="30.0" fill="#f59e0b"/>
+  <rect x="912.1" y="168.0" width="23.1" height="174.0" fill="#1d4ed8"/>
+  <rect x="912.1" y="124.0" width="23.1" height="44.0" fill="#f59e0b"/>
+  <text x="923.7" y="358" text-anchor="middle" class="tick">12-21</text>
+  <rect x="944.2" y="252.0" width="23.1" height="90.0" fill="#1d4ed8"/>
+  <rect x="944.2" y="190.0" width="23.1" height="62.0" fill="#f59e0b"/>
+  <rect x="976.4" y="310.0" width="23.1" height="32.0" fill="#1d4ed8"/>
+  <rect x="976.4" y="268.0" width="23.1" height="42.0" fill="#f59e0b"/>
+  <text x="987.9" y="358" text-anchor="middle" class="tick">01-04</text>
+  <polyline fill="none" stroke="#6b7280" stroke-width="2" stroke-dasharray="4,3" points="88.1,322.0 120.2,274.0 152.3,264.0 184.5,278.0 216.6,278.0 248.8,288.0 280.9,286.0 313.0,280.0 345.2,276.0 377.3,280.0 409.4,276.0 441.6,296.0 473.7,268.0 505.9,274.0 538.0,290.0 570.1,294.0 602.3,272.0 634.4,278.0 666.6,262.0 698.7,294.0 730.8,268.0 763.0,268.0 795.1,272.0 827.2,288.0 859.4,274.0 891.5,284.0 923.7,304.0 955.8,318.0 987.9,342.0"/>
+  <line x1="820.4" y1="102" x2="820.4" y2="342" stroke="#b91c1c" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <text x="814.4" y="118" text-anchor="end" class="annot" fill="#991b1b" font-weight="600">Contact tracing &amp; isolation</text>
+  <text x="814.4" y="131" text-anchor="end" class="annot" fill="#991b1b">launched (2 Dec 2026)</text>
+  <line x1="72" y1="342" x2="1004" y2="342" stroke="#374151" stroke-width="1.2"/>
+  <line x1="72" y1="102" x2="72" y2="342" stroke="#374151" stroke-width="1.2"/>
+  <text x="20" y="222.0" text-anchor="middle" transform="rotate(-90 20 222.0)" class="axis-label">Weekly cases</text>
+  <rect x="86" y="116" width="12" height="12" fill="#1d4ed8"/><text x="104" y="126" class="annot">Confirmed cases</text>
+  <rect x="211" y="116" width="12" height="12" fill="#f59e0b"/><text x="229" y="126" class="annot">Suspected cases (untested)</text>
+  <line x1="391" y1="122" x2="411" y2="122" stroke="#6b7280" stroke-width="2" stroke-dasharray="4,3"/><text x="417" y="126" class="annot">Ruled out (Not a case)</text>
+  <text x="72" y="402" class="panel-title">B. Weekly cases by reporting date &amp; validated alerts (shows continued rise through early Jan 2027)</text>
+  <rect x="971.9" y="420" width="32.1" height="235" fill="#f3f4f6"/>
+  <line x1="72" y1="655.0" x2="1004" y2="655.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="64" y="658.5" text-anchor="end" class="tick">0</text>
+  <line x1="72" y1="612.3" x2="1004" y2="612.3" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="64" y="615.8" text-anchor="end" class="tick">40</text>
+  <line x1="72" y1="569.5" x2="1004" y2="569.5" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="64" y="573.0" text-anchor="end" class="tick">80</text>
+  <line x1="72" y1="526.8" x2="1004" y2="526.8" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="64" y="530.3" text-anchor="end" class="tick">120</text>
+  <line x1="72" y1="484.1" x2="1004" y2="484.1" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="64" y="487.6" text-anchor="end" class="tick">160</text>
+  <line x1="72" y1="441.4" x2="1004" y2="441.4" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="64" y="444.9" text-anchor="end" class="tick">200</text>
+  <text x="88.1" y="671" text-anchor="middle" class="tick">06-22</text>
+  <rect x="140.8" y="653.9" width="23.1" height="1.1" fill="#1d4ed8"/>
+  <text x="152.3" y="671" text-anchor="middle" class="tick">07-06</text>
+  <rect x="205.1" y="653.9" width="23.1" height="1.1" fill="#1d4ed8"/>
+  <text x="216.6" y="671" text-anchor="middle" class="tick">07-20</text>
+  <rect x="237.2" y="653.9" width="23.1" height="1.1" fill="#1d4ed8"/>
+  <rect x="269.3" y="653.9" width="23.1" height="1.1" fill="#1d4ed8"/>
+  <text x="280.9" y="671" text-anchor="middle" class="tick">08-03</text>
+  <rect x="301.5" y="653.9" width="23.1" height="1.1" fill="#1d4ed8"/>
+  <rect x="333.6" y="653.9" width="23.1" height="1.1" fill="#1d4ed8"/>
+  <text x="345.2" y="671" text-anchor="middle" class="tick">08-17</text>
+  <rect x="397.9" y="653.9" width="23.1" height="1.1" fill="#1d4ed8"/>
+  <text x="409.4" y="671" text-anchor="middle" class="tick">08-31</text>
+  <rect x="430.0" y="651.8" width="23.1" height="3.2" fill="#1d4ed8"/>
+  <rect x="462.2" y="652.9" width="23.1" height="2.1" fill="#1d4ed8"/>
+  <text x="473.7" y="671" text-anchor="middle" class="tick">09-14</text>
+  <rect x="494.3" y="650.7" width="23.1" height="4.3" fill="#1d4ed8"/>
+  <rect x="526.4" y="651.8" width="23.1" height="3.2" fill="#1d4ed8"/>
+  <text x="538.0" y="671" text-anchor="middle" class="tick">09-28</text>
+  <rect x="558.6" y="644.3" width="23.1" height="10.7" fill="#1d4ed8"/>
+  <rect x="590.7" y="644.3" width="23.1" height="10.7" fill="#1d4ed8"/>
+  <text x="602.3" y="671" text-anchor="middle" class="tick">10-12</text>
+  <rect x="622.8" y="641.1" width="23.1" height="13.9" fill="#1d4ed8"/>
+  <rect x="655.0" y="635.8" width="23.1" height="19.2" fill="#1d4ed8"/>
+  <text x="666.6" y="671" text-anchor="middle" class="tick">10-26</text>
+  <rect x="687.1" y="635.8" width="23.1" height="19.2" fill="#1d4ed8"/>
+  <rect x="719.3" y="617.6" width="23.1" height="37.4" fill="#1d4ed8"/>
+  <text x="730.8" y="671" text-anchor="middle" class="tick">11-09</text>
+  <rect x="751.4" y="629.4" width="23.1" height="25.6" fill="#1d4ed8"/>
+  <rect x="783.5" y="610.1" width="23.1" height="44.9" fill="#1d4ed8"/>
+  <rect x="783.5" y="608.0" width="23.1" height="2.1" fill="#f59e0b"/>
+  <text x="795.1" y="671" text-anchor="middle" class="tick">11-23</text>
+  <rect x="815.7" y="589.8" width="23.1" height="65.2" fill="#1d4ed8"/>
+  <rect x="847.8" y="574.9" width="23.1" height="80.1" fill="#1d4ed8"/>
+  <rect x="847.8" y="569.5" width="23.1" height="5.3" fill="#f59e0b"/>
+  <text x="859.4" y="671" text-anchor="middle" class="tick">12-07</text>
+  <rect x="879.9" y="579.2" width="23.1" height="75.8" fill="#1d4ed8"/>
+  <rect x="879.9" y="567.4" width="23.1" height="11.8" fill="#f59e0b"/>
+  <rect x="912.1" y="553.5" width="23.1" height="101.5" fill="#1d4ed8"/>
+  <rect x="912.1" y="546.0" width="23.1" height="7.5" fill="#f59e0b"/>
+  <text x="923.7" y="671" text-anchor="middle" class="tick">12-21</text>
+  <rect x="944.2" y="565.3" width="23.1" height="89.7" fill="#1d4ed8"/>
+  <rect x="944.2" y="530.0" width="23.1" height="35.2" fill="#f59e0b"/>
+  <rect x="976.4" y="608.0" width="23.1" height="47.0" fill="#1d4ed8"/>
+  <rect x="976.4" y="550.3" width="23.1" height="57.7" fill="#f59e0b"/>
+  <text x="987.9" y="671" text-anchor="middle" class="tick">01-04</text>
+  <polyline fill="none" stroke="#0f766e" stroke-width="2.4" points="88.1,643.2 120.2,616.5 152.3,608.0 184.5,617.6 216.6,614.4 248.8,624.0 280.9,621.9 313.0,617.6 345.2,617.6 377.3,619.8 409.4,612.3 441.6,620.8 473.7,609.1 505.9,602.7 538.0,612.3 570.1,618.7 602.3,594.1 634.4,589.8 666.6,584.5 698.7,595.2 730.8,565.3 763.0,566.3 795.1,543.9 827.2,538.6 859.4,506.5 891.5,500.1 923.7,482.0 955.8,452.0 987.9,501.2"/>
+  <circle cx="88.1" cy="643.2" r="2.8" fill="#0f766e"/>
+  <circle cx="120.2" cy="616.5" r="2.8" fill="#0f766e"/>
+  <circle cx="152.3" cy="608.0" r="2.8" fill="#0f766e"/>
+  <circle cx="184.5" cy="617.6" r="2.8" fill="#0f766e"/>
+  <circle cx="216.6" cy="614.4" r="2.8" fill="#0f766e"/>
+  <circle cx="248.8" cy="624.0" r="2.8" fill="#0f766e"/>
+  <circle cx="280.9" cy="621.9" r="2.8" fill="#0f766e"/>
+  <circle cx="313.0" cy="617.6" r="2.8" fill="#0f766e"/>
+  <circle cx="345.2" cy="617.6" r="2.8" fill="#0f766e"/>
+  <circle cx="377.3" cy="619.8" r="2.8" fill="#0f766e"/>
+  <circle cx="409.4" cy="612.3" r="2.8" fill="#0f766e"/>
+  <circle cx="441.6" cy="620.8" r="2.8" fill="#0f766e"/>
+  <circle cx="473.7" cy="609.1" r="2.8" fill="#0f766e"/>
+  <circle cx="505.9" cy="602.7" r="2.8" fill="#0f766e"/>
+  <circle cx="538.0" cy="612.3" r="2.8" fill="#0f766e"/>
+  <circle cx="570.1" cy="618.7" r="2.8" fill="#0f766e"/>
+  <circle cx="602.3" cy="594.1" r="2.8" fill="#0f766e"/>
+  <circle cx="634.4" cy="589.8" r="2.8" fill="#0f766e"/>
+  <circle cx="666.6" cy="584.5" r="2.8" fill="#0f766e"/>
+  <circle cx="698.7" cy="595.2" r="2.8" fill="#0f766e"/>
+  <circle cx="730.8" cy="565.3" r="2.8" fill="#0f766e"/>
+  <circle cx="763.0" cy="566.3" r="2.8" fill="#0f766e"/>
+  <circle cx="795.1" cy="543.9" r="2.8" fill="#0f766e"/>
+  <circle cx="827.2" cy="538.6" r="2.8" fill="#0f766e"/>
+  <circle cx="859.4" cy="506.5" r="2.8" fill="#0f766e"/>
+  <circle cx="891.5" cy="500.1" r="2.8" fill="#0f766e"/>
+  <circle cx="923.7" cy="482.0" r="2.8" fill="#0f766e"/>
+  <circle cx="955.8" cy="452.0" r="2.8" fill="#0f766e"/>
+  <circle cx="987.9" cy="501.2" r="2.8" fill="#0f766e"/>
+  <line x1="820.4" y1="420" x2="820.4" y2="655" stroke="#b91c1c" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <line x1="72" y1="655" x2="1004" y2="655" stroke="#374151" stroke-width="1.2"/>
+  <line x1="72" y1="420" x2="72" y2="655" stroke="#374151" stroke-width="1.2"/>
+  <text x="20" y="537.5" text-anchor="middle" transform="rotate(-90 20 537.5)" class="axis-label">Weekly count</text>
+  <text x="538.0" y="693" text-anchor="middle" class="axis-label">ISO Week Start Date (Monday, MM-DD; 2026-W26 to 2027-W01)</text>
+  <rect x="86" y="434" width="12" height="12" fill="#1d4ed8"/><text x="104" y="444" class="annot">Confirmed (by reporting date)</text>
+  <rect x="281" y="434" width="12" height="12" fill="#f59e0b"/><text x="299" y="444" class="annot">Suspected (by reporting date)</text>
+  <line x1="476" y1="440" x2="498" y2="440" stroke="#0f766e" stroke-width="2.4"/><circle cx="487" cy="440" r="3" fill="#0f766e"/><text x="504" y="444" class="annot">All Validated Alerts (Alerts sheet)</text>
+  <text x="28" y="722" class="footnote">Source: Processed outbreak dataset (outbreak_data_processed_2027-01-09.xlsx), deduplicated linelist (N = 1,717; 674 confirmed, 125 suspected, 918 ruled out). Final week (2027-W01) covers 5 days (4–8 Jan).</text>
+</svg>
