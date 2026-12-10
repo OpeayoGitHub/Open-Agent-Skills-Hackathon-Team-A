@@ -1,0 +1,20 @@
+domain,indicator,value,ci_95,notes
+Data & Scope,Inferred data cutoff date (max observed date),2027-01-08,,Extract filename date: 2027-01-09
+Data & Scope,Deduplicated validated alerts (raw rows),1717 (raw 1801),,41 exact + 43 missing-ID near-duplicates removed; 0 ID conflicts
+Case Groups,"Active cases (Confirmed + Suspected, C+S)","799 (674 Confirmed, 125 Suspected)",,Ruled out (Not a case): 918 (excluded from case counts/ARs)
+Case Groups,Test positivity (Confirmed / [Confirmed + Not a case]),42.3%,39.9%-44.8%,674 / 1592 tested alerts
+Time,First active-case onset date (ISO week),2026-07-06 (2026-W28),,Area: Tesasa; earliest background Not-a-case onset: 2026-06-27 (2026-W26)
+Time,Peak weekly active onset (uncensored / all),2026-W50 (n=88),,Peak reporting week: 2026-W53 (n=117)
+Time,Right-censoring window (p90 onset->reporting),16 days (2026-12-24 to 2027-01-08),,Median onset->reporting=5.0d (IQR 2.0-9.0d); final week 2027-W01 partial: 5/7 days (2027-01-04 to 2027-01-08)
+Time,Recent 14-day reporting momentum (Active C+S),"244 vs 180 (+64, +35.6%)",,Last 14d: 2026-12-26..2027-01-08 vs prior 14d: 2026-12-12..2026-12-25
+Place,"District cumulative Confirmed AR per 10,000",19.26,17.83-20.77,"Denominator: 350,000 residents across 5 sub-counties"
+Place,"District cumulative Active (C+S) AR per 10,000",22.83,21.27-24.47,Highest cumulative AR: Surte
+Place,"District recent 14-day Active incidence per 10,000",6.97,6.12-7.90,Highest recent 14d rate: Surte
+Person,Active (C+S) median age (IQR; range),25.0 yrs,IQR 15.0-39.0,Range 1-90; missing age n=77 (9.6%)
+Person,Active (C+S) sex ratio (M:F among known sex),0.98,,"Female=359, Male=353, Missing=87 (10.9%)"
+Severity (Primary),Confirmed hospitalisation proportion,65.9%,62.2%-69.4%,444/674; 44 (9.9%) hospitalised lack date_admission
+Severity (Primary),Confirmed CFR — Naive (lower bound),50.7%,47.0%-54.5%,342/674 (pending/blank outcome=164)
+Severity (Primary),Confirmed CFR — Uncensored cohort (onset <= 2026-12-06),61.5%,55.7%-67.0%,"171/278 resolved (cohort n=317, pending=39)"
+Severity (Primary),Confirmed CFR — Known-outcome (upward-biased),67.1%,62.9%-71.0%,342/510 resolved
+Severity (Sensitivity),Active (C+S) hospitalisation proportion,61.6%,58.2%-64.9%,492/799; 48 (9.8%) hospitalised lack date_admission
+Severity (Sensitivity),Active (C+S) CFR — Naive / Uncensored Cohort / Known-Outcome,46.4% / 59.6% / 65.5%,Cohort: 53.8%-65.1%,"Deaths=371, Recovered=195, Pending=233"
