@@ -43,52 +43,51 @@ the workspace root.
 ```text
 .agents/skills/            Your skills
 .claude/skills/            Link to .agents/skills
-data-scenario-A/
-  raw/                     Raw datasets and areas.geojson
-  processed/               Cleaned datasets and areas.geojson
+data-scenario-B/
+  raw/                     Raw datasets, areas.geojson and health_zones.geojson
+  processed/               Cleaned datasets, areas.geojson and health_zones.geojson
 runs/                      Test runs of your skills
 ```
 
 ## Scenario briefing
 
-### Kentrovirus disease in Ante District
+### Pandemic influenza A(H5N12) in Kirmi City
 
 #### Situation
 
-The Ministry of Health of Kirriia is responding to an outbreak of kentrovirus
-disease in Ante District (population 350,000, 5 sub-counties). Cases present
-with high fever, severe headache and muscle pain, progressing in many cases
-to breathing difficulty and organ failure. The earliest known case had
-symptom onset on July 6 2026 in Tesasa.
+The Ministry of Health of Ostloora is responding to an outbreak of pandemic
+influenza A(H5N12) in Kirmi City (population 858,000, 30 wards). Cases present
+with influenza-like illness (fever with cough or sore throat), with viral
+pneumonia and respiratory failure in a minority. The earliest known case had
+symptom onset on 6 March 2026 in Dabel.
 
-The earliest cases were attributed to diseases already known in the area, and
-the outbreak was recognised as the work of a new virus only shortly before
-the response began. Contact tracing began on December 2 2026: notified cases are
-isolated, and their contacts are traced and asked to quarantine. Not every
-contact is reached. How much this has reduced transmission is not yet known.
+A reactive vaccination campaign began on 24 March 2026 in wards with notified
+cases, limited by daily vaccine supply. Vaccination is recorded in the line
+list, the contacts table and sheet `vaccinations`. How much this has reduced
+transmission is not yet known.
 
-Not every infection is identified as an alert by the surveillance system and
-other diseases with similar symptoms can also raise alerts. Not every alert is investigated, and how many are differs
-between sub-counties. Investigated alerts are validated, which most other
-illnesses do not pass, and validated alerts are tested as far as each area's
-laboratory capacity allows. Tested and
-positive is a Confirmed case, tested and negative is Not a case, and
-until a test is done the record is a Suspected case.
+Not every infection is identified as an alert by the surveillance system, and
+other illnesses with similar symptoms can also raise alerts. Not every alert
+is investigated, and how many are differs between wards. Investigated alerts
+are validated, which most other illnesses do not pass, and validated alerts
+are tested as far as each area's laboratory capacity allows. Tested and
+positive is a Confirmed case, tested and negative is Not a case, and until
+a test is done the record is a Suspected case.
 
-The data extract was taken on the morning of January 9 2027 and contains every
-investigated and validated alert up to the end of January 8 2027: 1,717
-records, of which 674 confirmed, 918 ruled out and 125 still
-suspected. There have been 418 deaths among alerts not ruled out.
+The data extract was taken on the morning of 29 April 2026 and contains every
+investigated and validated alert up to the end of 28 April 2026: 51,673
+records, of which 8,642 confirmed, 41,103 ruled out and 1,928 still
+suspected. There have been 122 deaths among alerts not ruled out.
 
 #### Data provided
 
 The scenario folder holds two Excel workbooks with the same sheets and the
 same number of rows:
 
-- `raw/outbreak_data_2027-01-09.xlsx`: the raw data export, with the errors
+- `raw/outbreak_data_2026-04-29.xlsx`: the raw data export, with the errors
   and inconsistencies teams must clean. Only Domain 1 (Data Management)
   should use this file.
-- `processed/outbreak_data_processed_2027-01-09.xlsx`: the processed version,
+- `processed/outbreak_data_processed_2026-04-29.xlsx`: the processed version,
   with standard column names and correct values, with blanks in the same
   cells as the raw file. Domains 2–4 should use this file.
 
@@ -97,8 +96,10 @@ as you would real personal data. Expect every file to need checking before
 analysis.
 
 - `raw/areas.geojson` and `processed/areas.geojson`: the boundary of each
-  sub-county, with its population and area in km². Coordinates are fictional
-  and do not correspond to any real place.
+  ward, with its population, area in km² and health zone. Coordinates are
+  fictional and do not correspond to any real place.
+- `raw/health_zones.geojson` and `processed/health_zones.geojson`: the
+  boundary of each health zone, with its population and area in km².
 
 #### Prior information
 

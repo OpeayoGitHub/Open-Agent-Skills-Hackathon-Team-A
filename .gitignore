@@ -14,6 +14,6 @@ secure/
 cleaned/
 
 # local-only data (personal data / fitted artefacts) — never commit
-data-scenario-A/cleaned*/
-data-scenario-A/secure/
+data-scenario-*/cleaned*/
+data-scenario-*/secure/
 .venv-pipeline/
