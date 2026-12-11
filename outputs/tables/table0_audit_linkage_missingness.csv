@@ -1,0 +1,40 @@
+audit_section,table,metric_or_field,denominator_rule,count,denominator,pct,ci_95_low,ci_95_high,chi2_p,max_min_ratio,mar_or_status_flag,notes
+deduplication,Linelist,raw_rows,Table rows,1801,1801,100.00,99.79,100.00,,,PASS,Input rows before deduplication
+deduplication,Linelist,exact_duplicates_removed,Table rows,41,1801,2.28,1.68,3.07,,,PASS,Identical across all columns
+deduplication,Linelist,missing_id_near_duplicates_removed,Table rows,43,1801,2.39,1.78,3.20,,,PASS,Identical on all non-ID columns; non-null ID retained
+deduplication,Linelist,conflicting_id_duplicates,Table rows,0,1801,0.00,0.00,0.21,,,PASS,Same non-null ID with conflicting attributes
+deduplication,Linelist,clean_deduplicated_rows,Table rows,1717,1801,95.34,94.26,96.22,,,PASS,Removed 84 duplicate rows total
+deduplication,Alerts,rows_and_exact_duplicates,Table rows,0,980,0.00,0.00,0.39,,,PASS,Key duplicates=0; Inv>Alerts=0; Val>Inv=0
+deduplication,Contacts,rows_and_exact_duplicates,Table rows,0,3561,0.00,0.00,0.11,,,PASS,"(from,to) duplicates=0"
+deduplication,Serosurvey,rows_and_exact_duplicates,Table rows,0,600,0.00,0.00,0.64,,,PASS,participant_id duplicates=0
+chronology,Linelist,inversion: onset <= reporting,Both dates populated,0,1418,0.00,0.00,0.27,,,PASS,Chronological check
+chronology,Linelist,inversion: reporting <= test,Both dates populated,0,1455,0.00,0.00,0.26,,,PASS,Chronological check
+chronology,Linelist,inversion: onset <= admission,Both dates populated,0,554,0.00,0.00,0.69,,,PASS,Chronological check
+chronology,Linelist,inversion: onset <= outcome,Both dates populated,0,1196,0.00,0.00,0.32,,,PASS,Chronological check
+chronology,Linelist,inversion: admission <= outcome,Both dates populated,0,479,0.00,0.00,0.80,,,PASS,Chronological check
+cross_field_and_chronology,Contacts,date_traced < date_first_contact,Eligible records,109,1721,6.33,5.28,7.58,,,ANOMALY,Tracing date precedes first recorded contact
+cross_field_and_chronology,Contacts,date_traced < index_date_reporting,Eligible records,198,1457,13.59,11.93,15.45,,,ANOMALY,144/198 have index case previously listed as a contact
+cross_field_and_chronology,Contacts,date_last_contact < date_first_contact,Eligible records,0,3439,0.00,0.00,0.11,,,PASS,Contact window inversion check
+cross_field_and_chronology,Linelist,discordance: date_outcome present & outcome blank,Eligible records,131,1717,7.63,6.47,8.98,,,ANOMALY,Outcome date recorded without outcome status
+cross_field_and_chronology,Linelist,discordance: outcome present & date_outcome blank,Eligible records,153,1717,8.91,7.65,10.35,,,ANOMALY,Outcome status recorded without outcome date
+cross_field_and_chronology,Linelist,discordance: hospital present & date_admission blank,Eligible records,60,662,9.06,7.11,11.49,,,ANOMALY,Hospital recorded without admission date
+cross_field_and_chronology,Linelist,discordance: date_admission present & hospital blank,Eligible records,0,1717,0.00,0.00,0.22,,,PASS,Admission date recorded without hospital
+cross_field_and_chronology,Linelist,discordance: Suspected with date_test,Eligible records,0,125,0.00,0.00,2.98,,,PASS,Classification-testing consistency check
+cross_field_and_chronology,Linelist,discordance: Tested classification without date_test,Eligible records,0,1592,0.00,0.00,0.24,,,PASS,Classification-testing consistency check
+conditional_missingness_mar,Linelist,id,All deduplicated records,162,1717,9.44,8.14,10.91,0.9069,1.22x,MAR=NO,Bartebar:21/236 (8.9%); Lova:35/347 (10.1%); Selteli:16/192 (8.3%); Surte:54/533 (10.1%); Tesasa:36/409 (8.8%)
+conditional_missingness_mar,Linelist,case_name,All deduplicated records,176,1717,10.25,8.90,11.77,0.3505,1.49x,MAR=NO,Bartebar:19/236 (8.1%); Lova:39/347 (11.2%); Selteli:22/192 (11.5%); Surte:47/533 (8.8%); Tesasa:49/409 (12.0%)
+conditional_missingness_mar,Linelist,sex,All deduplicated records,166,1717,9.67,8.36,11.16,0.8676,1.24x,MAR=NO,Bartebar:22/236 (9.3%); Lova:37/347 (10.7%); Selteli:19/192 (9.9%); Surte:46/533 (8.6%); Tesasa:42/409 (10.3%)
+conditional_missingness_mar,Linelist,age,All deduplicated records,182,1717,10.60,9.23,12.14,0.7139,1.41x,MAR=NO,Bartebar:23/236 (9.7%); Lova:35/347 (10.1%); Selteli:16/192 (8.3%); Surte:60/533 (11.3%); Tesasa:48/409 (11.7%)
+conditional_missingness_mar,Linelist,date_onset,All deduplicated records,164,1717,9.55,8.25,11.03,0.5652,1.55x,MAR=YES,Bartebar:16/236 (6.8%); Lova:32/347 (9.2%); Selteli:18/192 (9.4%); Surte:56/533 (10.5%); Tesasa:42/409 (10.3%)
+conditional_missingness_mar,Linelist,date_reporting,All deduplicated records,150,1717,8.74,7.49,10.17,0.6086,1.41x,MAR=NO,Bartebar:17/236 (7.2%); Lova:31/347 (8.9%); Selteli:17/192 (8.9%); Surte:54/533 (10.1%); Tesasa:31/409 (7.6%)
+conditional_missingness_mar,Linelist,date_test,All deduplicated records (untested=Suspected),125,1717,7.28,6.14,8.61,4.006e-31,15.19x,MAR=YES,Bartebar:10/236 (4.2%); Lova:5/347 (1.4%); Selteli:6/192 (3.1%); Surte:99/533 (18.6%); Tesasa:5/409 (1.2%)
+conditional_missingness_mar,Linelist,date_admission,Hospitalised records only (hospital != blank),60,662,9.06,7.11,11.49,0.4399,1.76x,MAR=YES,Bartebar:7/81 (8.6%); Lova:8/118 (6.8%); Selteli:5/61 (8.2%); Surte:32/279 (11.5%); Tesasa:8/123 (6.5%)
+conditional_missingness_mar,Linelist,date_outcome,Resolved outcomes only (outcome != blank),153,1337,11.44,9.85,13.26,0.3518,1.65x,MAR=YES,Bartebar:18/174 (10.3%); Lova:35/279 (12.5%); Selteli:22/137 (16.1%); Surte:47/429 (11.0%); Tesasa:31/318 (9.7%)
+conditional_missingness_mar,Linelist,outcome,Records with date_outcome populated,131,1315,9.96,8.46,11.70,0.8617,1.29x,MAR=NO,Bartebar:21/177 (11.9%); Lova:29/273 (10.6%); Selteli:13/128 (10.2%); Surte:39/421 (9.3%); Tesasa:29/316 (9.2%)
+conditional_missingness_mar,Contacts,date_traced (under_followup),Contacts with status == under_followup,256,1819,14.07,12.55,15.75,4.356e-12,4.49x,MAR=YES,Bartebar:18/263 (6.8%); Lova:32/322 (9.9%); Selteli:55/207 (26.6%); Surte:139/824 (16.9%); Tesasa:12/203 (5.9%)
+conditional_missingness_mar,Contacts,date_traced (status==case),Contacts with status == case,269,427,63.00,58.32,67.44,0.01091,1.47x,MAR=YES,Bartebar:32/68 (47.1%); Lova:34/62 (54.8%); Selteli:30/45 (66.7%); Surte:142/205 (69.3%); Tesasa:31/47 (66.0%)
+linkage_loss,Contacts,Contacts.from -> Linelist.case_name,Records attempted to link,328,3561,9.21,8.30,10.21,,,LINKAGE_LOSS,Deterministic name join loss (driven by missing case_name in Linelist)
+linkage_loss,Contacts,Contacts.to (was_case==1) -> Linelist.case_name,Records attempted to link,43,427,10.07,7.56,13.29,,,LINKAGE_LOSS,Deterministic name join loss (driven by missing case_name in Linelist)
+linkage_loss,Serosurvey,Serosurvey.named_by -> Linelist.case_name,Records attempted to link,54,600,9.00,6.96,11.56,,,LINKAGE_LOSS,Deterministic name join loss (driven by missing case_name in Linelist)
+linkage_loss,Serosurvey,Serosurvey.contact_name (was_case==1) -> Linelist.case_name,Records attempted to link,12,102,11.76,6.86,19.45,,,LINKAGE_LOSS,Deterministic name join loss (driven by missing case_name in Linelist)
+linkage_loss,Serosurvey,"Serosurvey (named_by, contact_name) -> Contacts",Records attempted to link,0,600,0.00,0.00,0.64,,,COMPLETE,100% deterministic match

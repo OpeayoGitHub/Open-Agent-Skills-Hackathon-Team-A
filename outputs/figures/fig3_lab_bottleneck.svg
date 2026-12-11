@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="640" viewBox="0 0 1220 640">
+  <rect x="0" y="0" width="1220" height="640" fill="#FFFFFF" />
+  <text x="28.0" y="34.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#2B2B2B" text-anchor="start">Figure 3. Laboratory Capacity Ceiling, Testing Backlog, and Censoring-Free Timely Testing</text>
+  <text x="28.0" y="56.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" fill="#5A6570" text-anchor="start">Untested suspected backlog N=125 (top backlog area: Surte); censoring-free cohort: alerts reported &lt;=3 days before cutoff (2027-01-08)</text>
+  <line x1="82.0" y1="104.0" x2="104.0" y2="104.0" stroke="#D55E00" stroke-width="2.5" />
+  <text x="110.0" y="108.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#2B2B2B" text-anchor="start">Validated alerts / wk (demand)</text>
+  <line x1="297.0" y1="104.0" x2="319.0" y2="104.0" stroke="#0072B2" stroke-width="2.5" />
+  <text x="325.0" y="108.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#2B2B2B" text-anchor="start">Lab tests completed / wk</text>
+  <rect x="477.0" y="98.0" width="12.0" height="12.0" fill="#D55E00" stroke="none" stroke-width="1" fill-opacity="0.22" />
+  <text x="494.0" y="108.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#2B2B2B" text-anchor="start">Unmet deficit</text>
+  <text x="82.0" y="128.0" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#2B2B2B" text-anchor="start">A1. District Overall: Weekly Validated Demand vs. Lab Throughput</text>
+  <rect x="82.0" y="136.0" width="520.0" height="175.0" fill="#FAFBFD" stroke="#D4DAE0" stroke-width="1" />
+  <line x1="82.0" y1="311.0" x2="602.0" y2="311.0" stroke="#8C96A0" stroke-width="1" />
+  <text x="74.0" y="315.0" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="normal" fill="#5A6570" text-anchor="end">0</text>
+  <line x1="82.0" y1="267.2" x2="602.0" y2="267.2" stroke="#E8ECEF" stroke-width="1" />
+  <text x="74.0" y="271.2" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="normal" fill="#5A6570" text-anchor="end">60</text>
+  <line x1="82.0" y1="223.5" x2="602.0" y2="223.5" stroke="#E8ECEF" stroke-width="1" />
+  <text x="74.0" y="227.5" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="normal" fill="#5A6570" text-anchor="end">120</text>
+  <line x1="82.0" y1="179.8" x2="602.0" y2="179.8" stroke="#E8ECEF" stroke-width="1" />
+  <text x="74.0" y="183.8" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="normal" fill="#5A6570" text-anchor="end">180</text>
+  <line x1="82.0" y1="136.0" x2="602.0" y2="136.0" stroke="#E8ECEF" stroke-width="1" />
+  <text x="74.0" y="140.0" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="normal" fill="#5A6570" text-anchor="end">240</text>
+  <polygon points="82.0,303.0 100.6,284.8 100.6,299.3 82.0,311.0" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="100.6,284.8 119.1,278.9 119.1,289.9 100.6,299.3" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="119.1,278.9 137.7,285.5 137.7,288.4 119.1,289.9" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="137.7,285.5 156.3,283.3 156.3,283.3 137.7,288.4" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="156.3,283.3 174.9,289.9 174.9,291.3 156.3,283.3" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="174.9,289.9 193.4,288.4 193.4,290.6 174.9,291.3" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="193.4,288.4 212.0,285.5 212.0,285.5 193.4,290.6" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="249.1,286.9 267.7,281.8 267.7,289.1 249.1,287.7" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="304.9,279.6 323.4,275.3 323.4,281.1 304.9,286.2" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="379.1,269.4 397.7,266.5 397.7,276.7 379.1,285.5" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="397.7,266.5 416.3,262.9 416.3,266.5 397.7,276.7" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="453.4,249.8 472.0,250.5 472.0,262.1 453.4,256.3" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="472.0,250.5 490.6,235.2 490.6,251.2 472.0,262.1" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="490.6,235.2 509.1,231.5 509.1,247.6 490.6,251.2" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="509.1,231.5 527.7,209.6 527.7,225.7 509.1,247.6" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="527.7,209.6 546.3,205.3 546.3,243.2 527.7,225.7" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="546.3,205.3 564.9,192.9 564.9,210.4 546.3,243.2" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="564.9,192.9 583.4,172.5 583.4,211.8 564.9,210.4" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="583.4,172.5 602.0,206.0 602.0,242.5 583.4,211.8" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polyline points="82.0,303.0 100.6,284.8 119.1,278.9 137.7,285.5 156.3,283.3 174.9,289.9 193.4,288.4 212.0,285.5 230.6,285.5 249.1,286.9 267.7,281.8 286.3,287.7 304.9,279.6 323.4,275.3 342.0,281.8 360.6,286.2 379.1,269.4 397.7,266.5 416.3,262.9 434.9,270.2 453.4,249.8 472.0,250.5 490.6,235.2 509.1,231.5 527.7,209.6 546.3,205.3 564.9,192.9 583.4,172.5 602.0,206.0" fill="none" stroke="#D55E00" stroke-width="2.3" />
+  <polyline points="82.0,311.0 100.6,299.3 119.1,289.9 137.7,288.4 156.3,283.3 174.9,291.3 193.4,290.6 212.0,285.5 230.6,284.0 249.1,287.7 267.7,289.1 286.3,278.2 304.9,286.2 323.4,281.1 342.0,280.4 360.6,283.3 379.1,285.5 397.7,276.7 416.3,266.5 434.9,269.4 453.4,256.3 472.0,262.1 490.6,251.2 509.1,247.6 527.7,225.7 546.3,243.2 564.9,210.4 583.4,211.8 602.0,242.5" fill="none" stroke="#0072B2" stroke-width="2.3" />
+  <line x1="527.7" y1="136.0" x2="527.7" y2="311.0" stroke="#2B2B2B" stroke-width="1.2" stroke-dasharray="4,3" />
+  <text x="523.7" y="150.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#2B2B2B" text-anchor="end">Tracing launch</text>
+  <line x1="82.0" y1="311.0" x2="82.0" y2="315.0" stroke="#8C96A0" stroke-width="1" />
+  <text x="82.0" y="327.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#5A6570" text-anchor="middle">06-22</text>
+  <line x1="156.3" y1="311.0" x2="156.3" y2="315.0" stroke="#8C96A0" stroke-width="1" />
+  <text x="156.3" y="327.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#5A6570" text-anchor="middle">07-20</text>
+  <line x1="230.6" y1="311.0" x2="230.6" y2="315.0" stroke="#8C96A0" stroke-width="1" />
+  <text x="230.6" y="327.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#5A6570" text-anchor="middle">08-17</text>
+  <line x1="304.9" y1="311.0" x2="304.9" y2="315.0" stroke="#8C96A0" stroke-width="1" />
+  <text x="304.9" y="327.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#5A6570" text-anchor="middle">09-14</text>
+  <line x1="379.1" y1="311.0" x2="379.1" y2="315.0" stroke="#8C96A0" stroke-width="1" />
+  <text x="379.1" y="327.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#5A6570" text-anchor="middle">10-12</text>
+  <line x1="453.4" y1="311.0" x2="453.4" y2="315.0" stroke="#8C96A0" stroke-width="1" />
+  <text x="453.4" y="327.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#5A6570" text-anchor="middle">11-09</text>
+  <line x1="527.7" y1="311.0" x2="527.7" y2="315.0" stroke="#8C96A0" stroke-width="1" />
+  <text x="527.7" y="327.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#5A6570" text-anchor="middle">12-07</text>
+  <line x1="602.0" y1="311.0" x2="602.0" y2="315.0" stroke="#8C96A0" stroke-width="1" />
+  <text x="602.0" y="327.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#5A6570" text-anchor="middle">01-04</text>
+  <text x="82.0" y="360.0" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#2B2B2B" text-anchor="start">A2. Surte (Largest Backlog): Weekly Demand vs. Throughput Ceiling</text>
+  <rect x="82.0" y="368.0" width="520.0" height="175.0" fill="#FAFBFD" stroke="#D4DAE0" stroke-width="1" />
+  <line x1="82.0" y1="543.0" x2="602.0" y2="543.0" stroke="#8C96A0" stroke-width="1" />
+  <text x="74.0" y="547.0" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="normal" fill="#5A6570" text-anchor="end">0</text>
+  <line x1="82.0" y1="499.2" x2="602.0" y2="499.2" stroke="#E8ECEF" stroke-width="1" />
+  <text x="74.0" y="503.2" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="normal" fill="#5A6570" text-anchor="end">20</text>
+  <line x1="82.0" y1="455.5" x2="602.0" y2="455.5" stroke="#E8ECEF" stroke-width="1" />
+  <text x="74.0" y="459.5" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="normal" fill="#5A6570" text-anchor="end">40</text>
+  <line x1="82.0" y1="411.8" x2="602.0" y2="411.8" stroke="#E8ECEF" stroke-width="1" />
+  <text x="74.0" y="415.8" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="normal" fill="#5A6570" text-anchor="end">60</text>
+  <line x1="82.0" y1="368.0" x2="602.0" y2="368.0" stroke="#E8ECEF" stroke-width="1" />
+  <text x="74.0" y="372.0" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="normal" fill="#5A6570" text-anchor="end">80</text>
+  <polygon points="82.0,538.6 100.6,529.9 100.6,536.4 82.0,543.0" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="100.6,529.9 119.1,521.1 119.1,529.9 100.6,536.4" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="119.1,521.1 137.7,521.1 137.7,529.9 119.1,529.9" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="174.9,529.9 193.4,536.4 193.4,538.6 174.9,534.2" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="267.7,525.5 286.3,527.7 286.3,527.7 267.7,529.9" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="286.3,527.7 304.9,521.1 304.9,523.3 286.3,527.7" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="304.9,521.1 323.4,510.2 323.4,532.1 304.9,523.3" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="323.4,510.2 342.0,512.4 342.0,521.1 323.4,532.1" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="379.1,501.4 397.7,479.6 397.7,514.6 379.1,508.0" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="472.0,483.9 490.6,459.9 490.6,479.6 472.0,490.5" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="490.6,459.9 509.1,451.1 509.1,475.2 490.6,479.6" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="509.1,451.1 527.7,459.9 527.7,475.2 509.1,475.2" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="527.7,459.9 546.3,442.4 546.3,486.1 527.7,475.2" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="546.3,442.4 564.9,424.9 564.9,466.4 546.3,486.1" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="564.9,424.9 583.4,400.8 583.4,483.9 564.9,466.4" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polygon points="583.4,400.8 602.0,451.1 602.0,486.1 583.4,483.9" fill="#D55E00" fill-opacity="0.18" stroke="none" />
+  <polyline points="82.0,538.6 100.6,529.9 119.1,521.1 137.7,521.1 156.3,529.9 174.9,529.9 193.4,536.4 212.0,536.4 230.6,527.7 249.1,536.4 267.7,525.5 286.3,527.7 304.9,521.1 323.4,510.2 342.0,512.4 360.6,518.9 379.1,501.4 397.7,479.6 416.3,494.9 434.9,488.3 453.4,477.4 472.0,483.9 490.6,459.9 509.1,451.1 527.7,459.9 546.3,442.4 564.9,424.9 583.4,400.8 602.0,451.1" fill="none" stroke="#D55E00" stroke-width="2.3" />
+  <polyline points="82.0,543.0 100.6,536.4 119.1,529.9 137.7,529.9 156.3,521.1 174.9,534.2 193.4,538.6 212.0,527.7 230.6,534.2 249.1,529.9 267.7,529.9 286.3,527.7 304.9,523.3 323.4,532.1 342.0,521.1 360.6,510.2 379.1,508.0 397.7,514.6 416.3,490.5 434.9,497.1 453.4,475.2 472.0,490.5 490.6,479.6 509.1,475.2 527.7,475.2 546.3,486.1 564.9,466.4 583.4,483.9 602.0,486.1" fill="none" stroke="#0072B2" stroke-width="2.3" />
+  <line x1="527.7" y1="368.0" x2="527.7" y2="543.0" stroke="#2B2B2B" stroke-width="1.2" stroke-dasharray="4,3" />
+  <text x="523.7" y="382.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#2B2B2B" text-anchor="end">Tracing launch</text>
+  <line x1="82.0" y1="543.0" x2="82.0" y2="547.0" stroke="#8C96A0" stroke-width="1" />
+  <text x="82.0" y="559.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#5A6570" text-anchor="middle">06-22</text>
+  <line x1="156.3" y1="543.0" x2="156.3" y2="547.0" stroke="#8C96A0" stroke-width="1" />
+  <text x="156.3" y="559.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#5A6570" text-anchor="middle">07-20</text>
+  <line x1="230.6" y1="543.0" x2="230.6" y2="547.0" stroke="#8C96A0" stroke-width="1" />
+  <text x="230.6" y="559.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#5A6570" text-anchor="middle">08-17</text>
+  <line x1="304.9" y1="543.0" x2="304.9" y2="547.0" stroke="#8C96A0" stroke-width="1" />
+  <text x="304.9" y="559.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#5A6570" text-anchor="middle">09-14</text>
+  <line x1="379.1" y1="543.0" x2="379.1" y2="547.0" stroke="#8C96A0" stroke-width="1" />
+  <text x="379.1" y="559.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#5A6570" text-anchor="middle">10-12</text>
+  <line x1="453.4" y1="543.0" x2="453.4" y2="547.0" stroke="#8C96A0" stroke-width="1" />
+  <text x="453.4" y="559.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#5A6570" text-anchor="middle">11-09</text>
+  <line x1="527.7" y1="543.0" x2="527.7" y2="547.0" stroke="#8C96A0" stroke-width="1" />
+  <text x="527.7" y="559.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#5A6570" text-anchor="middle">12-07</text>
+  <line x1="602.0" y1="543.0" x2="602.0" y2="547.0" stroke="#8C96A0" stroke-width="1" />
+  <text x="602.0" y="559.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#5A6570" text-anchor="middle">01-04</text>
+  <text x="342.0" y="578.0" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#2B2B2B" text-anchor="middle">ISO Week Start (MM-DD, 2026–2027)</text>
+  <rect x="710.0" y="136.0" width="473.0" height="407.0" fill="#FAFBFD" stroke="#D4DAE0" stroke-width="1" />
+  <text x="710.0" y="92.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" fill="#2B2B2B" text-anchor="start">B. Censoring-Free &lt;=3d Testing Rate &amp; Backlog Wait</text>
+  <rect x="710.0" y="100.0" width="11.0" height="11.0" fill="#009E73" stroke="none" stroke-width="1" rx="2" />
+  <text x="726.0" y="110.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#2B2B2B" text-anchor="start">Tested &lt;=3d (95% CI)</text>
+  <rect x="885.0" y="100.0" width="11.0" height="11.0" fill="#D55E00" stroke="none" stroke-width="1" rx="2" />
+  <text x="901.0" y="110.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#2B2B2B" text-anchor="start">Still untested (elig. cohort)</text>
+  <line x1="710.0" y1="136.0" x2="710.0" y2="543.0" stroke="#8C96A0" stroke-width="1" />
+  <text x="710.0" y="561.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#5A6570" text-anchor="middle">0%</text>
+  <line x1="793.0" y1="136.0" x2="793.0" y2="543.0" stroke="#E8ECEF" stroke-width="1" />
+  <text x="793.0" y="561.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#5A6570" text-anchor="middle">20%</text>
+  <line x1="876.0" y1="136.0" x2="876.0" y2="543.0" stroke="#E8ECEF" stroke-width="1" />
+  <text x="876.0" y="561.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#5A6570" text-anchor="middle">40%</text>
+  <line x1="959.0" y1="136.0" x2="959.0" y2="543.0" stroke="#E8ECEF" stroke-width="1" />
+  <text x="959.0" y="561.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#5A6570" text-anchor="middle">60%</text>
+  <line x1="1042.0" y1="136.0" x2="1042.0" y2="543.0" stroke="#E8ECEF" stroke-width="1" />
+  <text x="1042.0" y="561.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#5A6570" text-anchor="middle">80%</text>
+  <line x1="1125.0" y1="136.0" x2="1125.0" y2="543.0" stroke="#E8ECEF" stroke-width="1" />
+  <text x="1125.0" y="561.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#5A6570" text-anchor="middle">100%</text>
+  <text x="917.5" y="581.0" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#2B2B2B" text-anchor="middle">% of Validated Alerts Reported &gt;=3 Days Before Cutoff</text>
+  <text x="700.0" y="167.9" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" fill="#2B2B2B" text-anchor="end">Bartebar</text>
+  <text x="700.0" y="181.9" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#5A6570" text-anchor="end">pend=10</text>
+  <rect x="710.0" y="153.4" width="395.2" height="13.0" fill="#009E73" stroke="none" stroke-width="1" rx="1.5" fill-opacity="0.88" />
+  <line x1="1089.5" y1="159.9" x2="1114.2" y2="159.9" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="1089.5" y1="156.9" x2="1089.5" y2="162.9" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="1114.2" y1="156.9" x2="1114.2" y2="162.9" stroke="#2B2B2B" stroke-width="1.4" />
+  <text x="1120.2" y="163.4" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="bold" fill="#2B2B2B" text-anchor="start">95.2%</text>
+  <rect x="710.0" y="175.4" width="5.9" height="11.0" fill="#D55E00" stroke="none" stroke-width="1" rx="1.5" fill-opacity="0.88" />
+  <text x="723.9" y="184.4" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#5A6570" text-anchor="start">untested 1.4% | wait med 1.5d (max 4d)</text>
+  <text x="700.0" y="235.7" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" fill="#2B2B2B" text-anchor="end">Lova</text>
+  <text x="700.0" y="249.7" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#5A6570" text-anchor="end">pend=5</text>
+  <rect x="710.0" y="221.2" width="415.0" height="13.0" fill="#009E73" stroke="none" stroke-width="1" rx="1.5" fill-opacity="0.88" />
+  <line x1="1119.9" y1="227.7" x2="1125.0" y2="227.7" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="1119.9" y1="224.7" x2="1119.9" y2="230.7" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="1125.0" y1="224.7" x2="1125.0" y2="230.7" stroke="#2B2B2B" stroke-width="1.4" />
+  <text x="1131.0" y="231.2" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="bold" fill="#2B2B2B" text-anchor="start">100.0%</text>
+  <text x="720.0" y="252.2" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#5A6570" text-anchor="start">untested 0.0% | wait med 0.5d (max 1d)</text>
+  <text x="700.0" y="303.6" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" fill="#2B2B2B" text-anchor="end">Selteli</text>
+  <text x="700.0" y="317.6" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#5A6570" text-anchor="end">pend=6</text>
+  <rect x="710.0" y="289.1" width="415.0" height="13.0" fill="#009E73" stroke="none" stroke-width="1" rx="1.5" fill-opacity="0.88" />
+  <line x1="1115.4" y1="295.6" x2="1125.0" y2="295.6" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="1115.4" y1="292.6" x2="1115.4" y2="298.6" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="1125.0" y1="292.6" x2="1125.0" y2="298.6" stroke="#2B2B2B" stroke-width="1.4" />
+  <text x="1131.0" y="299.1" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="bold" fill="#2B2B2B" text-anchor="start">100.0%</text>
+  <text x="720.0" y="320.1" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#5A6570" text-anchor="start">untested 0.0% | wait med 1.0d (max 1d)</text>
+  <text x="700.0" y="371.4" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" fill="#2B2B2B" text-anchor="end">Surte</text>
+  <text x="700.0" y="385.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#D55E00" text-anchor="end">pend=99</text>
+  <rect x="710.0" y="356.9" width="277.9" height="13.0" fill="#009E73" stroke="none" stroke-width="1" rx="1.5" fill-opacity="0.88" />
+  <line x1="969.5" y1="363.4" x2="1005.1" y2="363.4" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="969.5" y1="360.4" x2="969.5" y2="366.4" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="1005.1" y1="360.4" x2="1005.1" y2="366.4" stroke="#2B2B2B" stroke-width="1.4" />
+  <text x="1011.1" y="366.9" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="bold" fill="#2B2B2B" text-anchor="start">67.0%</text>
+  <rect x="710.0" y="378.9" width="63.2" height="11.0" fill="#D55E00" stroke="none" stroke-width="1" rx="1.5" fill-opacity="0.88" />
+  <text x="781.2" y="387.9" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#5A6570" text-anchor="start">untested 15.2% | wait med 7.0d (max 43d)</text>
+  <text x="700.0" y="439.2" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" fill="#2B2B2B" text-anchor="end">Tesasa</text>
+  <text x="700.0" y="453.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#5A6570" text-anchor="end">pend=5</text>
+  <rect x="710.0" y="424.8" width="410.4" height="13.0" fill="#009E73" stroke="none" stroke-width="1" rx="1.5" fill-opacity="0.88" />
+  <line x1="1113.4" y1="431.2" x2="1123.2" y2="431.2" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="1113.4" y1="428.2" x2="1113.4" y2="434.2" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="1123.2" y1="428.2" x2="1123.2" y2="434.2" stroke="#2B2B2B" stroke-width="1.4" />
+  <text x="1129.2" y="434.8" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="bold" fill="#2B2B2B" text-anchor="start">98.9%</text>
+  <text x="720.0" y="455.8" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#5A6570" text-anchor="start">untested 0.0% | wait med 1.0d (max 2d)</text>
+  <line x1="710.0" y1="475.2" x2="1183.0" y2="475.2" stroke="#8C96A0" stroke-width="1" stroke-dasharray="4,3" />
+  <text x="700.0" y="507.1" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#2B2B2B" text-anchor="end">Overall</text>
+  <text x="700.0" y="521.1" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#D55E00" text-anchor="end">pend=125</text>
+  <rect x="710.0" y="492.6" width="369.2" height="13.0" fill="#009E73" stroke="none" stroke-width="1" rx="1.5" fill-opacity="0.88" />
+  <line x1="1072.2" y1="499.1" x2="1085.4" y2="499.1" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="1072.2" y1="496.1" x2="1072.2" y2="502.1" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="1085.4" y1="496.1" x2="1085.4" y2="502.1" stroke="#2B2B2B" stroke-width="1.4" />
+  <text x="1091.4" y="502.6" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="bold" fill="#2B2B2B" text-anchor="start">89.0%</text>
+  <rect x="710.0" y="514.6" width="20.1" height="11.0" fill="#D55E00" stroke="none" stroke-width="1" rx="1.5" fill-opacity="0.88" />
+  <text x="738.1" y="523.6" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#5A6570" text-anchor="start">untested 4.9% | wait med 5.0d (max 43d)</text>
+  <text x="28.0" y="626.0" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="normal" fill="#5A6570" text-anchor="start">Note: Tested-only median turnaround hides pending backlogs (Surte: tested-only med 2.0d vs backlog med 7.0d, max 43d).</text>
+</svg>

@@ -1,0 +1,65 @@
+section,sub_county,week_start,tested_n,tested_med_d,tested_iqr_d,tested_p90_d,tested_pre_med_d,tested_post_med_d,backlog_n,backlog_share_pct,oldest_pending_report_date,backlog_wait_med_d,backlog_wait_max_d,backlog_wait_gt3_n,backlog_wait_gt7_n,elig_rep_le_cut3_n,censoring_free_le3_pct,censoring_free_le3_ci_95,elig_still_untested_pct,elig_still_untested_ci_95,weekly_validated_alerts,weekly_tests_completed,net_weekly_gap,notes
+area_lab_summary,Bartebar,,209,1.0,2.0,2.0,1.0,2.0,10,8.0,2027-01-04,1.5,4,2,0,210,95.2,91.5–97.4,1.4,0.5–4.1,31,29,2,Weekly columns show peak week; recent 4-wk mean demand=24.0/wk vs throughput=19.8/wk
+area_lab_summary,Lova,,312,1.0,2.0,2.0,1.0,1.0,5,4.0,2027-01-07,0.5,1,0,0,307,100.0,98.8–100.0,0.0,0.0–1.2,33,38,-5,Weekly columns show peak week; recent 4-wk mean demand=26.8/wk vs throughput=27.2/wk
+area_lab_summary,Selteli,,170,1.0,2.0,2.0,1.0,1.0,6,4.8,2027-01-07,1.0,1,0,0,163,100.0,97.7–100.0,0.0,0.0–2.3,35,19,16,Weekly columns show peak week; recent 4-wk mean demand=28.8/wk vs throughput=16.5/wk
+area_lab_summary,Surte,,391,2.0,2.0,6.0,1.0,3.0,99,79.2,2026-11-26,7.0,43,61,43,460,67.0,62.5–71.1,15.2,12.2–18.8,65,35,30,Weekly columns show peak week; recent 4-wk mean demand=51.8/wk vs throughput=28.5/wk
+area_lab_summary,Tesasa,,373,1.0,2.0,2.0,1.0,1.0,5,4.0,2027-01-06,1.0,2,0,0,364,98.9,97.2–99.6,0.0,0.0–1.0,33,31,2,Weekly columns show peak week; recent 4-wk mean demand=29.0/wk vs throughput=23.2/wk
+area_lab_summary,Overall,,1455,1.0,2.0,3.0,1.0,2.0,125,100.0,2026-11-26,5.0,43,63,43,1504,89.0,87.3–90.4,4.9,3.9–6.1,190,138,52,Weekly columns show peak week; recent 4-wk mean demand=160.2/wk vs throughput=115.2/wk
+weekly_throughput_vs_demand,Overall,2026-06-22,,,,,,,,,,,,,,,,,,,11,0,11,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-06-22,,,,,,,,,,,,,,,,,,,2,0,2,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-06-29,,,,,,,,,,,,,,,,,,,36,16,20,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-06-29,,,,,,,,,,,,,,,,,,,6,3,3,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-07-06,,,,,,,,,,,,,,,,,,,44,29,15,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-07-06,,,,,,,,,,,,,,,,,,,10,6,4,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-07-13,,,,,,,,,,,,,,,,,,,35,31,4,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-07-13,,,,,,,,,,,,,,,,,,,10,6,4,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-07-20,,,,,,,,,,,,,,,,,,,38,38,0,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-07-20,,,,,,,,,,,,,,,,,,,6,10,-4,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-07-27,,,,,,,,,,,,,,,,,,,29,27,2,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-07-27,,,,,,,,,,,,,,,,,,,6,4,2,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-08-03,,,,,,,,,,,,,,,,,,,31,28,3,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-08-03,,,,,,,,,,,,,,,,,,,3,2,1,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-08-10,,,,,,,,,,,,,,,,,,,35,35,0,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-08-10,,,,,,,,,,,,,,,,,,,3,7,-4,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-08-17,,,,,,,,,,,,,,,,,,,35,37,-2,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-08-17,,,,,,,,,,,,,,,,,,,7,4,3,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-08-24,,,,,,,,,,,,,,,,,,,33,32,1,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-08-24,,,,,,,,,,,,,,,,,,,3,6,-3,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-08-31,,,,,,,,,,,,,,,,,,,40,30,10,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-08-31,,,,,,,,,,,,,,,,,,,8,6,2,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-09-07,,,,,,,,,,,,,,,,,,,32,45,-13,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-09-07,,,,,,,,,,,,,,,,,,,7,7,0,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-09-14,,,,,,,,,,,,,,,,,,,43,34,9,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-09-14,,,,,,,,,,,,,,,,,,,10,9,1,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-09-21,,,,,,,,,,,,,,,,,,,49,41,8,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-09-21,,,,,,,,,,,,,,,,,,,15,5,10,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-09-28,,,,,,,,,,,,,,,,,,,40,42,-2,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-09-28,,,,,,,,,,,,,,,,,,,14,10,4,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-10-05,,,,,,,,,,,,,,,,,,,34,38,-4,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-10-05,,,,,,,,,,,,,,,,,,,11,15,-4,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-10-12,,,,,,,,,,,,,,,,,,,57,35,22,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-10-12,,,,,,,,,,,,,,,,,,,19,16,3,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-10-19,,,,,,,,,,,,,,,,,,,61,47,14,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-10-19,,,,,,,,,,,,,,,,,,,29,13,16,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-10-26,,,,,,,,,,,,,,,,,,,66,61,5,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-10-26,,,,,,,,,,,,,,,,,,,22,24,-2,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-11-02,,,,,,,,,,,,,,,,,,,56,57,-1,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-11-02,,,,,,,,,,,,,,,,,,,25,21,4,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-11-09,,,,,,,,,,,,,,,,,,,84,75,9,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-11-09,,,,,,,,,,,,,,,,,,,30,31,-1,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-11-16,,,,,,,,,,,,,,,,,,,83,67,16,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-11-16,,,,,,,,,,,,,,,,,,,27,24,3,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-11-23,,,,,,,,,,,,,,,,,,,104,82,22,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-11-23,,,,,,,,,,,,,,,,,,,38,29,9,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-11-30,,,,,,,,,,,,,,,,,,,109,87,22,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-11-30,,,,,,,,,,,,,,,,,,,42,31,11,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-12-07,,,,,,,,,,,,,,,,,,,139,117,22,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-12-07,,,,,,,,,,,,,,,,,,,38,31,7,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-12-14,,,,,,,,,,,,,,,,,,,145,93,52,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-12-14,,,,,,,,,,,,,,,,,,,46,26,20,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-12-21,,,,,,,,,,,,,,,,,,,162,138,24,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-12-21,,,,,,,,,,,,,,,,,,,54,35,19,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2026-12-28,,,,,,,,,,,,,,,,,,,190,136,54,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2026-12-28,,,,,,,,,,,,,,,,,,,65,27,38,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Overall,2027-01-04,,,,,,,,,,,,,,,,,,,144,94,50,Weekly incoming validated alerts vs lab tests completed
+weekly_throughput_vs_demand,Surte,2027-01-04,,,,,,,,,,,,,,,,,,,42,26,16,Weekly incoming validated alerts vs lab tests completed

@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="620" viewBox="0 0 1240 620">
+  <rect x="0" y="0" width="1240" height="620" fill="#FFFFFF" />
+  <text x="28.0" y="34.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#2B2B2B" text-anchor="start">Figure 4. Disaggregated Contact-Tracing Reach and Epidemiological Case Coverage</text>
+  <text x="28.0" y="56.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" fill="#5A6570" text-anchor="start">Settled post-intervention contacts (index reported &lt;= 2027-01-03, N=2,660) and post-intervention named active case coverage (cutoff 2027-01-08)</text>
+  <rect x="115.0" y="136.0" width="460.0" height="400.0" fill="#FAFBFD" stroke="#D4DAE0" stroke-width="1" />
+  <text x="115.0" y="90.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" fill="#2B2B2B" text-anchor="start">A. Settled Post-Intervention Contact Outcomes (Disaggregated)</text>
+  <rect x="115.0" y="98.0" width="10.0" height="10.0" fill="#0072B2" stroke="none" stroke-width="0.6" rx="1.5" />
+  <text x="129.0" y="107.0" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="normal" fill="#2B2B2B" text-anchor="start">UF (traced)</text>
+  <rect x="233.0" y="98.0" width="10.0" height="10.0" fill="#009E73" stroke="none" stroke-width="0.6" rx="1.5" />
+  <text x="247.0" y="107.0" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="normal" fill="#2B2B2B" text-anchor="start">Case (traced)</text>
+  <rect x="363.0" y="98.0" width="10.0" height="10.0" fill="#E69F00" stroke="none" stroke-width="0.6" rx="1.5" />
+  <text x="377.0" y="107.0" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="normal" fill="#2B2B2B" text-anchor="start">UF (no date_traced)</text>
+  <rect x="115.0" y="116.0" width="10.0" height="10.0" fill="#CC79A7" stroke="none" stroke-width="0.6" rx="1.5" />
+  <text x="129.0" y="125.0" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="normal" fill="#2B2B2B" text-anchor="start">Case (untraced)</text>
+  <rect x="233.0" y="116.0" width="10.0" height="10.0" fill="#D55E00" stroke="none" stroke-width="0.6" rx="1.5" />
+  <text x="247.0" y="125.0" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="normal" fill="#2B2B2B" text-anchor="start">Lost to followup</text>
+  <rect x="363.0" y="116.0" width="10.0" height="10.0" fill="#D4DAE0" stroke="#5A6570" stroke-width="0.6" rx="1.5" />
+  <text x="377.0" y="125.0" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="normal" fill="#2B2B2B" text-anchor="start">Unknown/pending</text>
+  <line x1="115.0" y1="136.0" x2="115.0" y2="536.0" stroke="#8C96A0" stroke-width="1" />
+  <text x="115.0" y="554.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#5A6570" text-anchor="middle">0%</text>
+  <line x1="207.0" y1="136.0" x2="207.0" y2="536.0" stroke="#E8ECEF" stroke-width="1" />
+  <text x="207.0" y="554.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#5A6570" text-anchor="middle">20%</text>
+  <line x1="299.0" y1="136.0" x2="299.0" y2="536.0" stroke="#E8ECEF" stroke-width="1" />
+  <text x="299.0" y="554.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#5A6570" text-anchor="middle">40%</text>
+  <line x1="391.0" y1="136.0" x2="391.0" y2="536.0" stroke="#E8ECEF" stroke-width="1" />
+  <text x="391.0" y="554.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#5A6570" text-anchor="middle">60%</text>
+  <line x1="483.0" y1="136.0" x2="483.0" y2="536.0" stroke="#E8ECEF" stroke-width="1" />
+  <text x="483.0" y="554.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#5A6570" text-anchor="middle">80%</text>
+  <line x1="575.0" y1="136.0" x2="575.0" y2="536.0" stroke="#E8ECEF" stroke-width="1" />
+  <text x="575.0" y="554.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#5A6570" text-anchor="middle">100%</text>
+  <text x="345.0" y="574.0" font-family="Arial, Helvetica, sans-serif" font-size="11.2" font-weight="bold" fill="#2B2B2B" text-anchor="middle">Share of Settled Post-Intervention Contacts (%)</text>
+  <text x="105.0" y="167.3" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" fill="#2B2B2B" text-anchor="end">Bartebar</text>
+  <text x="105.0" y="181.3" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#5A6570" text-anchor="end">(n=414)</text>
+  <rect x="115.0" y="155.3" width="236.7" height="28.0" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.6" />
+  <text x="233.3" y="173.3" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">51%</text>
+  <rect x="351.7" y="155.3" width="36.7" height="28.0" fill="#009E73" stroke="#FFFFFF" stroke-width="0.6" />
+  <rect x="388.3" y="155.3" width="17.8" height="28.0" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.6" />
+  <rect x="406.1" y="155.3" width="34.4" height="28.0" fill="#CC79A7" stroke="#FFFFFF" stroke-width="0.6" />
+  <rect x="440.6" y="155.3" width="125.6" height="28.0" fill="#D55E00" stroke="#FFFFFF" stroke-width="0.6" />
+  <text x="503.3" y="173.3" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">27%</text>
+  <rect x="566.1" y="155.3" width="8.9" height="28.0" fill="#D4DAE0" stroke="#FFFFFF" stroke-width="0.6" />
+  <text x="583.0" y="167.3" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="bold" fill="#0072B2" text-anchor="start">Traced: 59.4%</text>
+  <text x="583.0" y="180.3" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#5A6570" text-anchor="start">(54.6–64.0%)</text>
+  <text x="105.0" y="234.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" fill="#2B2B2B" text-anchor="end">Lova</text>
+  <text x="105.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#5A6570" text-anchor="end">(n=473)</text>
+  <rect x="115.0" y="222.0" width="244.1" height="28.0" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.6" />
+  <text x="237.1" y="240.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">53%</text>
+  <rect x="359.1" y="222.0" width="27.2" height="28.0" fill="#009E73" stroke="#FFFFFF" stroke-width="0.6" />
+  <rect x="386.3" y="222.0" width="22.4" height="28.0" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.6" />
+  <rect x="408.7" y="222.0" width="31.1" height="28.0" fill="#CC79A7" stroke="#FFFFFF" stroke-width="0.6" />
+  <rect x="439.8" y="222.0" width="131.3" height="28.0" fill="#D55E00" stroke="#FFFFFF" stroke-width="0.6" />
+  <text x="505.5" y="240.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">29%</text>
+  <rect x="571.1" y="222.0" width="3.9" height="28.0" fill="#D4DAE0" stroke="#FFFFFF" stroke-width="0.6" />
+  <text x="583.0" y="234.0" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="bold" fill="#0072B2" text-anchor="start">Traced: 59.0%</text>
+  <text x="583.0" y="247.0" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#5A6570" text-anchor="start">(54.5–63.3%)</text>
+  <text x="105.0" y="300.7" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" fill="#2B2B2B" text-anchor="end">Selteli</text>
+  <text x="105.0" y="314.7" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#5A6570" text-anchor="end">(n=281)</text>
+  <rect x="115.0" y="288.7" width="204.6" height="28.0" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.6" />
+  <text x="217.3" y="306.7" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">44%</text>
+  <rect x="319.6" y="288.7" width="24.6" height="28.0" fill="#009E73" stroke="#FFFFFF" stroke-width="0.6" />
+  <rect x="344.2" y="288.7" width="45.8" height="28.0" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.6" />
+  <text x="367.1" y="306.7" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#2B2B2B" text-anchor="middle">10%</text>
+  <rect x="390.0" y="288.7" width="40.9" height="28.0" fill="#CC79A7" stroke="#FFFFFF" stroke-width="0.6" />
+  <rect x="430.9" y="288.7" width="129.3" height="28.0" fill="#D55E00" stroke="#FFFFFF" stroke-width="0.6" />
+  <text x="495.6" y="306.7" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">28%</text>
+  <rect x="560.3" y="288.7" width="14.7" height="28.0" fill="#D4DAE0" stroke="#FFFFFF" stroke-width="0.6" />
+  <text x="583.0" y="300.7" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="bold" fill="#0072B2" text-anchor="start">Traced: 49.8%</text>
+  <text x="583.0" y="313.7" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#5A6570" text-anchor="start">(44.0–55.6%)</text>
+  <text x="105.0" y="367.3" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" fill="#2B2B2B" text-anchor="end">Surte</text>
+  <text x="105.0" y="381.3" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#5A6570" text-anchor="end">(n=1192)</text>
+  <rect x="115.0" y="355.3" width="235.0" height="28.0" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.6" />
+  <text x="232.5" y="373.3" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">51%</text>
+  <rect x="350.0" y="355.3" width="23.9" height="28.0" fill="#009E73" stroke="#FFFFFF" stroke-width="0.6" />
+  <rect x="373.9" y="355.3" width="41.3" height="28.0" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.6" />
+  <rect x="415.2" y="355.3" width="32.4" height="28.0" fill="#CC79A7" stroke="#FFFFFF" stroke-width="0.6" />
+  <rect x="447.7" y="355.3" width="116.5" height="28.0" fill="#D55E00" stroke="#FFFFFF" stroke-width="0.6" />
+  <text x="505.9" y="373.3" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">25%</text>
+  <rect x="564.2" y="355.3" width="10.8" height="28.0" fill="#D4DAE0" stroke="#FFFFFF" stroke-width="0.6" />
+  <text x="583.0" y="367.3" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="bold" fill="#0072B2" text-anchor="start">Traced: 56.3%</text>
+  <text x="583.0" y="380.3" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#5A6570" text-anchor="start">(53.5–59.1%)</text>
+  <text x="105.0" y="434.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" fill="#2B2B2B" text-anchor="end">Tesasa</text>
+  <text x="105.0" y="448.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#5A6570" text-anchor="end">(n=300)</text>
+  <rect x="115.0" y="422.0" width="246.9" height="28.0" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.6" />
+  <text x="238.4" y="440.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">54%</text>
+  <rect x="361.9" y="422.0" width="24.5" height="28.0" fill="#009E73" stroke="#FFFFFF" stroke-width="0.6" />
+  <rect x="386.4" y="422.0" width="13.8" height="28.0" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.6" />
+  <rect x="400.2" y="422.0" width="29.1" height="28.0" fill="#CC79A7" stroke="#FFFFFF" stroke-width="0.6" />
+  <rect x="429.3" y="422.0" width="139.5" height="28.0" fill="#D55E00" stroke="#FFFFFF" stroke-width="0.6" />
+  <text x="499.1" y="440.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">30%</text>
+  <rect x="568.9" y="422.0" width="6.1" height="28.0" fill="#D4DAE0" stroke="#FFFFFF" stroke-width="0.6" />
+  <text x="583.0" y="434.0" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="bold" fill="#0072B2" text-anchor="start">Traced: 59.0%</text>
+  <text x="583.0" y="447.0" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#5A6570" text-anchor="start">(53.4–64.4%)</text>
+  <line x1="115.0" y1="469.3" x2="575.0" y2="469.3" stroke="#8C96A0" stroke-width="1" stroke-dasharray="4,3" />
+  <text x="105.0" y="500.7" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#2B2B2B" text-anchor="end">Overall</text>
+  <text x="105.0" y="514.7" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#5A6570" text-anchor="end">(n=2660)</text>
+  <rect x="115.0" y="488.7" width="235.0" height="28.0" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.6" />
+  <text x="232.5" y="506.7" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">51%</text>
+  <rect x="350.0" y="488.7" width="26.6" height="28.0" fill="#009E73" stroke="#FFFFFF" stroke-width="0.6" />
+  <rect x="376.6" y="488.7" width="31.6" height="28.0" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.6" />
+  <rect x="408.3" y="488.7" width="33.0" height="28.0" fill="#CC79A7" stroke="#FFFFFF" stroke-width="0.6" />
+  <rect x="441.3" y="488.7" width="124.5" height="28.0" fill="#D55E00" stroke="#FFFFFF" stroke-width="0.6" />
+  <text x="503.6" y="506.7" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">27%</text>
+  <rect x="565.8" y="488.7" width="9.2" height="28.0" fill="#D4DAE0" stroke="#FFFFFF" stroke-width="0.6" />
+  <text x="583.0" y="500.7" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="bold" fill="#0072B2" text-anchor="start">Traced: 56.9%</text>
+  <text x="583.0" y="513.7" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#5A6570" text-anchor="start">(55.0–58.8%)</text>
+  <rect x="775.0" y="136.0" width="425.0" height="400.0" fill="#FAFBFD" stroke="#D4DAE0" stroke-width="1" />
+  <text x="775.0" y="90.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" fill="#2B2B2B" text-anchor="start">B. Epidemiological Case Coverage (% with 95% CI)</text>
+  <rect x="775.0" y="102.0" width="11.0" height="11.0" fill="#56B4E9" stroke="none" stroke-width="1" rx="2" />
+  <text x="791.0" y="112.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#2B2B2B" text-anchor="start">Previously listed contact</text>
+  <rect x="960.0" y="102.0" width="11.0" height="11.0" fill="#0072B2" stroke="none" stroke-width="1" rx="2" />
+  <text x="976.0" y="112.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#2B2B2B" text-anchor="start">Documented traced contact</text>
+  <line x1="775.0" y1="136.0" x2="775.0" y2="536.0" stroke="#8C96A0" stroke-width="1" />
+  <text x="775.0" y="554.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#5A6570" text-anchor="middle">0%</text>
+  <line x1="860.0" y1="136.0" x2="860.0" y2="536.0" stroke="#E8ECEF" stroke-width="1" />
+  <text x="860.0" y="554.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#5A6570" text-anchor="middle">20%</text>
+  <line x1="945.0" y1="136.0" x2="945.0" y2="536.0" stroke="#E8ECEF" stroke-width="1" />
+  <text x="945.0" y="554.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#5A6570" text-anchor="middle">40%</text>
+  <line x1="1030.0" y1="136.0" x2="1030.0" y2="536.0" stroke="#E8ECEF" stroke-width="1" />
+  <text x="1030.0" y="554.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#5A6570" text-anchor="middle">60%</text>
+  <line x1="1115.0" y1="136.0" x2="1115.0" y2="536.0" stroke="#E8ECEF" stroke-width="1" />
+  <text x="1115.0" y="554.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#5A6570" text-anchor="middle">80%</text>
+  <line x1="1200.0" y1="136.0" x2="1200.0" y2="536.0" stroke="#E8ECEF" stroke-width="1" />
+  <text x="1200.0" y="554.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#5A6570" text-anchor="middle">100%</text>
+  <text x="987.5" y="574.0" font-family="Arial, Helvetica, sans-serif" font-size="11.2" font-weight="bold" fill="#2B2B2B" text-anchor="middle">% of Post-Intervention Named Active Cases</text>
+  <text x="765.0" y="167.3" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" fill="#2B2B2B" text-anchor="end">Bartebar</text>
+  <text x="765.0" y="181.3" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#5A6570" text-anchor="end">(n=73)</text>
+  <rect x="775.0" y="151.8" width="326.0" height="13.0" fill="#56B4E9" stroke="none" stroke-width="1" rx="1.5" fill-opacity="0.90" />
+  <line x1="1054.8" y1="158.3" x2="1135.9" y2="158.3" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="1054.8" y1="155.3" x2="1054.8" y2="161.3" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="1135.9" y1="155.3" x2="1135.9" y2="161.3" stroke="#2B2B2B" stroke-width="1.4" />
+  <text x="1141.9" y="161.8" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#2B2B2B" text-anchor="start">76.7%</text>
+  <rect x="775.0" y="173.8" width="168.8" height="13.0" fill="#0072B2" stroke="none" stroke-width="1" rx="1.5" fill-opacity="0.90" />
+  <line x1="899.5" y1="180.3" x2="992.6" y2="180.3" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="899.5" y1="177.3" x2="899.5" y2="183.3" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="992.6" y1="177.3" x2="992.6" y2="183.3" stroke="#2B2B2B" stroke-width="1.4" />
+  <text x="998.6" y="183.8" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#2B2B2B" text-anchor="start">39.7%</text>
+  <text x="765.0" y="234.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" fill="#2B2B2B" text-anchor="end">Lova</text>
+  <text x="765.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#5A6570" text-anchor="end">(n=88)</text>
+  <rect x="775.0" y="218.5" width="270.5" height="13.0" fill="#56B4E9" stroke="none" stroke-width="1" rx="1.5" fill-opacity="0.90" />
+  <line x1="1001.1" y1="225.0" x2="1084.9" y2="225.0" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="1001.1" y1="222.0" x2="1001.1" y2="228.0" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="1084.9" y1="222.0" x2="1084.9" y2="228.0" stroke="#2B2B2B" stroke-width="1.4" />
+  <text x="1090.9" y="228.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#2B2B2B" text-anchor="start">63.6%</text>
+  <rect x="775.0" y="240.5" width="130.4" height="13.0" fill="#0072B2" stroke="none" stroke-width="1" rx="1.5" fill-opacity="0.90" />
+  <line x1="868.6" y1="247.0" x2="949.1" y2="247.0" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="868.6" y1="244.0" x2="868.6" y2="250.0" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="949.1" y1="244.0" x2="949.1" y2="250.0" stroke="#2B2B2B" stroke-width="1.4" />
+  <text x="955.1" y="250.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#2B2B2B" text-anchor="start">30.7%</text>
+  <text x="765.0" y="300.7" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" fill="#2B2B2B" text-anchor="end">Selteli</text>
+  <text x="765.0" y="314.7" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#5A6570" text-anchor="end">(n=58)</text>
+  <rect x="775.0" y="285.2" width="212.5" height="13.0" fill="#56B4E9" stroke="none" stroke-width="1" rx="1.5" fill-opacity="0.90" />
+  <line x1="934.5" y1="291.7" x2="1040.5" y2="291.7" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="934.5" y1="288.7" x2="934.5" y2="294.7" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="1040.5" y1="288.7" x2="1040.5" y2="294.7" stroke="#2B2B2B" stroke-width="1.4" />
+  <text x="1046.5" y="295.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#2B2B2B" text-anchor="start">50.0%</text>
+  <rect x="775.0" y="307.2" width="80.6" height="13.0" fill="#0072B2" stroke="none" stroke-width="1" rx="1.5" fill-opacity="0.90" />
+  <line x1="821.5" y1="313.7" x2="906.1" y2="313.7" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="821.5" y1="310.7" x2="821.5" y2="316.7" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="906.1" y1="310.7" x2="906.1" y2="316.7" stroke="#2B2B2B" stroke-width="1.4" />
+  <text x="912.1" y="317.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#2B2B2B" text-anchor="start">19.0%</text>
+  <text x="765.0" y="367.3" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" fill="#2B2B2B" text-anchor="end">Surte</text>
+  <text x="765.0" y="381.3" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#5A6570" text-anchor="end">(n=201)</text>
+  <rect x="775.0" y="351.8" width="255.8" height="13.0" fill="#56B4E9" stroke="none" stroke-width="1" rx="1.5" fill-opacity="0.90" />
+  <line x1="1001.5" y1="358.3" x2="1058.5" y2="358.3" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="1001.5" y1="355.3" x2="1001.5" y2="361.3" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="1058.5" y1="355.3" x2="1058.5" y2="361.3" stroke="#2B2B2B" stroke-width="1.4" />
+  <text x="1064.5" y="361.8" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#2B2B2B" text-anchor="start">60.2%</text>
+  <rect x="775.0" y="373.8" width="97.3" height="13.0" fill="#0072B2" stroke="none" stroke-width="1" rx="1.5" fill-opacity="0.90" />
+  <line x1="849.9" y1="380.3" x2="899.0" y2="380.3" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="849.9" y1="377.3" x2="849.9" y2="383.3" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="899.0" y1="377.3" x2="899.0" y2="383.3" stroke="#2B2B2B" stroke-width="1.4" />
+  <text x="905.0" y="383.8" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#2B2B2B" text-anchor="start">22.9%</text>
+  <text x="765.0" y="434.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" fill="#2B2B2B" text-anchor="end">Tesasa</text>
+  <text x="765.0" y="448.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#5A6570" text-anchor="end">(n=54)</text>
+  <rect x="775.0" y="418.5" width="306.9" height="13.0" fill="#56B4E9" stroke="none" stroke-width="1" rx="1.5" fill-opacity="0.90" />
+  <line x1="1026.2" y1="425.0" x2="1125.1" y2="425.0" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="1026.2" y1="422.0" x2="1026.2" y2="428.0" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="1125.1" y1="422.0" x2="1125.1" y2="428.0" stroke="#2B2B2B" stroke-width="1.4" />
+  <text x="1131.1" y="428.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#2B2B2B" text-anchor="start">72.2%</text>
+  <rect x="775.0" y="440.5" width="149.5" height="13.0" fill="#0072B2" stroke="none" stroke-width="1" rx="1.5" fill-opacity="0.90" />
+  <line x1="876.2" y1="447.0" x2="981.2" y2="447.0" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="876.2" y1="444.0" x2="876.2" y2="450.0" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="981.2" y1="444.0" x2="981.2" y2="450.0" stroke="#2B2B2B" stroke-width="1.4" />
+  <text x="987.2" y="450.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#2B2B2B" text-anchor="start">35.2%</text>
+  <line x1="775.0" y1="469.3" x2="1200.0" y2="469.3" stroke="#8C96A0" stroke-width="1" stroke-dasharray="4,3" />
+  <text x="765.0" y="500.7" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#2B2B2B" text-anchor="end">Overall</text>
+  <text x="765.0" y="514.7" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#5A6570" text-anchor="end">(n=474)</text>
+  <rect x="775.0" y="485.2" width="269.9" height="13.0" fill="#56B4E9" stroke="none" stroke-width="1" rx="1.5" fill-opacity="0.90" />
+  <line x1="1026.1" y1="491.7" x2="1062.8" y2="491.7" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="1026.1" y1="488.7" x2="1026.1" y2="494.7" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="1062.8" y1="488.7" x2="1062.8" y2="494.7" stroke="#2B2B2B" stroke-width="1.4" />
+  <text x="1068.8" y="495.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#2B2B2B" text-anchor="start">63.5%</text>
+  <rect x="775.0" y="507.2" width="118.4" height="13.0" fill="#0072B2" stroke="none" stroke-width="1" rx="1.5" fill-opacity="0.90" />
+  <line x1="877.0" y1="513.7" x2="911.2" y2="513.7" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="877.0" y1="510.7" x2="877.0" y2="516.7" stroke="#2B2B2B" stroke-width="1.4" />
+  <line x1="911.2" y1="510.7" x2="911.2" y2="516.7" stroke="#2B2B2B" stroke-width="1.4" />
+  <text x="917.2" y="517.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#2B2B2B" text-anchor="start">27.8%</text>
+  <text x="28.0" y="606.0" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="normal" fill="#5A6570" text-anchor="start">Note: Among traced secondary cases with onset dates (n=132), 74.2% (95% CI 66.2–80.9%) were quarantined on/before onset (median lead 2.0d).</text>
+</svg>
